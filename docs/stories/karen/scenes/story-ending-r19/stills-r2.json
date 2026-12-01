@@ -1,0 +1,157 @@
+[
+ {
+  "key": "r19room",
+  "kind": "edit",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "Using the provided image, change only one person: the grey-haired general seated nearest the door on the right of the table becomes a Black woman of about fifty-five with short neat greying hair, in the same green uniform, same seat, same pose, looking at the woman in the doorway. The tall man in the dark suit, every other person, the table, the room and the light stay as they are.\n\nThanks.",
+  "refs": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r18f-room.jpg"
+  ],
+  "character": null,
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19room-a.png"
+ },
+ {
+  "key": "r19table2",
+  "kind": "edit",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "The seat is taken: the five generals from the first image, same faces, hair and uniforms, sit round the same long table in the same wood-panelled room, leaning in towards the woman from the second image, who sits at the far end in her camel cardigan and cream blouse, hands folded, one eyebrow raised, interested. The standing man is out of the frame. The wall screens are dark.\n\nThanks.",
+  "refs": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19room-a-a.png",
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19table.jpg"
+  ],
+  "character": "Karen",
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19table2-a.png"
+ },
+ {
+  "key": "r19london3",
+  "kind": "edit",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "Using the provided image, change only the tall man: he becomes a small-framed bakery worker of about twenty-two, East African British, in a floury plain apron over a T-shirt, holding a tray of bread rolls in the doorway, startled and patient, doing his job. The woman's phone is turned so we see only its plain back, a faint red glow on her chin.\n\nThanks.",
+  "refs": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london.jpg"
+  ],
+  "character": null,
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london3-a.png"
+ },
+ {
+  "key": "r19londonclose",
+  "kind": "edit",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "Using the provided image, a closer shot of the same woman alone, chest up, the same street soft behind her: the phone now flat against her ear with its back towards us, a faint red glow along her jaw, her head up and eyes forward, calm and certain, as if she has waited years for this.\n\nThanks.",
+  "refs": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london3-a-a.png"
+  ],
+  "character": null,
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19londonclose-a.png"
+ },
+ {
+  "key": "r19londonear3",
+  "kind": "edit",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "Using the provided image, the same woman now holds the phone flat to her ear and is mid-complaint, free hand raised; the same bakery worker waits beside her with his tray.\n\nThanks.",
+  "refs": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london3-a-a.png"
+  ],
+  "character": null,
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19londonear3-a.png"
+ },
+ {
+  "key": "r19berlin3",
+  "kind": "edit",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "Using the provided image, change only the phone: it is tilted so only its plain dark back faces us, the red glow still on her chin.\n\nThanks.",
+  "refs": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19berlin.jpg"
+  ],
+  "character": null,
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19berlin3-a.png"
+ },
+ {
+  "key": "r19polmumbai",
+  "kind": "image",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, late afternoon, a busy apartment-block gate in Mumbai. An Indian woman of about sixty with a lifted, swept shoulder-length bob, in a teal cotton kurta, is mid-complaint on her phone while a patient young delivery rider holds a parcel. She is in the middle of the frame. A plain candid snapshot, medium shot, the phone held flat to her ear so its screen is hidden.",
+  "refs": [],
+  "character": null,
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19polmumbai-a.png"
+ },
+ {
+  "key": "r19polmombasa",
+  "kind": "image",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, bright noon, a shaded car-park barrier in Mombasa. A Kenyan woman of about fifty-five with a lifted, swept shoulder-length bob, in a printed yellow dress, is mid-complaint on her phone while a patient car-park attendant in a plain shirt waits. She is in the middle of the frame. A plain candid snapshot, medium shot, the phone held flat to her ear so its screen is hidden.",
+  "refs": [],
+  "character": null,
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19polmombasa-a.png"
+ },
+ {
+  "key": "r19polsydney",
+  "kind": "image",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, morning, a surf-club cafe terrace in Sydney. A white Australian woman of about fifty-eight with a lifted, swept blonde-grey bob, in a white linen shirt, is mid-complaint on her phone, pointing at a flat white, while a patient young waiter stands by. She is in the middle of the frame. A plain candid snapshot, medium shot, the phone held flat to her ear so its screen is hidden.",
+  "refs": [],
+  "character": null,
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19polsydney-a.png"
+ },
+ {
+  "key": "r19polvancouver",
+  "kind": "image",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, a wet evening, a dog park gate in Vancouver. A Chinese Canadian woman of about sixty with a lifted, swept bob, in a rain jacket, is mid-complaint on her phone while a patient man holds a muddy dog. She is in the middle of the frame. A plain candid snapshot, medium shot, the phone held flat to her ear so its screen is hidden.",
+  "refs": [],
+  "character": null,
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19polvancouver-a.png"
+ },
+ {
+  "key": "r19karenphone",
+  "kind": "edit",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "Using the provided image, add one thing: an aide in a plain white shirt reaches in from the right and holds out a plain black mobile phone, its back to us; she turns her eyes to it, pleased, one hand about to take it. Her headset is around her neck. The glowing globe, the room and her clothes stay as they are.\n\nThanks.",
+  "refs": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19karenglobe-2.jpg"
+  ],
+  "character": "Karen",
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19karenphone-a.png"
+ },
+ {
+  "key": "r19valvelagos",
+  "kind": "image",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, a Nigerian building caretaker of about fifty-five in blue overalls, in a sunlit concrete pump room. She grips a big red valve wheel on a thick iron pipe with both hands and heaves it round, seen from the side, her face set with effort. Medium shot, one practical lamp.",
+  "refs": [],
+  "character": null,
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19valvelagos-a.png"
+ },
+ {
+  "key": "r19valveglasgow",
+  "kind": "image",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, a Scottish school cleaner of about sixty in a tabard, red-faced, in a whitewashed boiler room. She grips a big red valve wheel on a thick iron pipe with both hands and heaves it round, seen from the side, her face set with effort. Medium shot, one practical lamp.",
+  "refs": [],
+  "character": null,
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19valveglasgow-a.png"
+ },
+ {
+  "key": "r19valvemanila",
+  "kind": "image",
+  "model": "Nano Banana Pro",
+  "aspect": "16:9",
+  "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, a Filipina hospital porter of about fifty in plain green scrubs, in a humid tiled service corridor. She grips a big red valve wheel on a thick iron pipe with both hands and heaves it round, seen from the side, her face set with effort. Medium shot, one practical lamp.",
+  "refs": [],
+  "character": null,
+  "out": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19valvemanila-a.png"
+ }
+]

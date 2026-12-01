@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-room-r19room.mp4",
+ "made": "2026-12-01T16:00:00+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. The tall man in the dark suit standing on the left gestures with an open hand towards the empty chair at the near end of the table, inviting the woman in the camel cardigan in. She stands in the doorway, takes the room in, and gives one small nod. The officers at the table watch her; the Black woman in green raises her eyebrows in recognition. Sound: a quiet room, a chair creaking. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19room.jpg",
+ "why": "Kai storyboard r1 frame 2: one general recast",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19room.jpg",
+  "character": "Karen",
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "room",
+  "frame": 2,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T15:47:20.242Z"
+ }
+}

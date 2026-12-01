@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19londonear-2.jpg",
+ "made": "2026-12-01T13:59:11+00:00",
+ "by": "claude",
+ "kind": "image",
+ "engine": "post",
+ "tool": "Pillow (crop, jpg)",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19londonear-a-a.png",
+ "why": "Kai 2026-12-01: the r19 ending as an official storyboard"
+}

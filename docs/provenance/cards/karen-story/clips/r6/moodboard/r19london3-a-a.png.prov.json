@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london3-a-a.png",
+ "made": "2026-12-01T15:07:18.768Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the tall man: he becomes a small-framed bakery worker of about twenty-two, East African British, in a floury plain apron over a T-shirt, holding a tray of bread rolls in the doorway, startled and patient, doing his job. The woman's phone is turned so we see only its plain back, a faint red glow on her chin.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai storyboard r1, frame 5, 2026-12-01",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london.jpg",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "445d383e-ca41-4664-bbda-c3cbef54a2fb"
+}

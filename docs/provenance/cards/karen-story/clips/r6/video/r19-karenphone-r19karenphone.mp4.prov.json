@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-karenphone-r19karenphone.mp4",
+ "made": "2026-12-01T16:00:00+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. The aide lets go of the black phone; the woman in the camel cardigan takes it, weighs it in her hand with real satisfaction, and lifts it to her ear with a small smile. The aide steps back out of the frame on the right. Behind them the operators keep working and the red lights on the globe shimmer. The phone's back stays towards us. Sound: a low hum, many murmured voices. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19karenphone.jpg",
+ "why": "Kai storyboard r1 frame 19: Karen gets a phone back",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19karenphone.jpg",
+  "character": "Karen",
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "karenphone",
+  "frame": 19,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T15:46:14.013Z"
+ }
+}

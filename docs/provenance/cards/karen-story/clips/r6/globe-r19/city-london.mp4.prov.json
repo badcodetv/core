@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/globe-r19/city-london.mp4",
+ "made": "2026-12-01T16:53:17+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "code",
+ "tool": "scripts/karen/globe-r19.py",
+ "why": "r19 globe; Natural Earth data (public domain)"
+}

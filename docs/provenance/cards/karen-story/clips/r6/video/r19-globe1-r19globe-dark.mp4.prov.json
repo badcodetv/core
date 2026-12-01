@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-globe1-r19globe-dark.mp4",
+ "made": "2026-12-01T16:00:45+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. The woman in the camel cardigan stands still at the rail with her back to us, both hands resting on it, breathing. Around the ring of desks the operators work: they type, turn to each other, reach for papers, adjust their headsets. The great dark globe hangs perfectly still. Sound: a low hum, murmured voices, keyboards. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19globe-dark.jpg",
+ "why": "Kai storyboard r1 frame 4/10: the control room, world animated (globe replaced in post)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19globe-dark.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "globe1",
+  "frame": 4,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T15:46:26.267Z"
+ }
+}

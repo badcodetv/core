@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19lclose2-a-c.png",
+ "made": "2026-12-01T15:33:35.671Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Move in on the woman from this picture: head and shoulders in profile to camera right, the wet street and a blank-plated black taxi soft behind. Her round, full-cheeked face, snub nose and ash-brown bob; a plain black phone at her far ear, only its edge showing; a breath of red light on her cheek. She looks straight ahead, mouth shut, calm as a soldier taking an order.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "QA: the first London close-up was flagged as an actress's likeness",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london4-a-b.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london4-a-b.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 3
+ },
+ "source_id": "05617ff9-a67e-4b95-8a86-d095a32db543"
+}

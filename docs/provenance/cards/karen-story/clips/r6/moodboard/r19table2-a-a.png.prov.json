@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19table2-a-a.png",
+ "made": "2026-12-01T11:52:18.447Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nNight, present day, a dark wood-panelled meeting room, one warm lamp, plain dark wall screens. @Karen in her camel cardigan and cream blouse sits at the head of a long polished table at the far end, facing us, hands folded, one eyebrow raised, interested. Down each long side of the table sit generals in dark dress uniforms with smooth plain fronts and gold braid at the cuff, seen in profile, every one of them seated and turned fully toward Karen at the head, looking straight at her: on the left a Black woman, a grey-haired white man; on the right a South Asian man, a Latina woman, an East Asian man. The grey-haired general leans forward with his hands open, asking her for help.",
+ "model": "Nano Banana Pro",
+ "why": "Round 2: all the generals look at Karen; no foreground man to pull their eyes (row 2)",
+ "inputs": {
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "3ec93136-119c-4e30-b3d8-0d8acf56cdb1"
+}

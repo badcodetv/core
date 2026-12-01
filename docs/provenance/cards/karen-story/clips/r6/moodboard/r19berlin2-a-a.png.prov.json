@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19berlin2-a-a.png",
+ "made": "2026-12-01T11:51:29.438Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, low autumn sun, the courtyard of an old Berlin apartment block, ochre plaster, parked bicycles, plain wheelie bins with yellow, blue and brown lids, the tall television tower with its steel ball far off above the roofs. On the left a Turkish-German woman of about fifty-five, lines round her eyes, a shoulder-length, swept, lifted bob of dark chestnut hair, a mustard raincoat. Her left hand holds her phone low in front of her chest, its back to us, its screen tilted up at her face and throwing strong red light on it; her head is bent and her eyes are down on that screen, her face still and purposeful. Her right arm reaches out toward the man with one finger straight up, the gesture for 'one moment'. On the right, facing her, a young bearded man in a dark jacket stands holding a black bin bag in front of him with both hands, waiting, mouth shut. A brown glass bottle with a bare plain surface stands on the bin lid between them. Medium shot.",
+ "model": "Nano Banana Pro",
+ "why": "Round 2: Berlin from words; she looks at her own phone, the neighbour's hands simple (row 4)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "57d9e9c4-61a2-4f40-954d-ce3ed84ae4b4"
+}

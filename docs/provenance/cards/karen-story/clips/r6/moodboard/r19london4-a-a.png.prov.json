@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london4-a-a.png",
+ "made": "2026-12-01T15:23:33.633Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the phone and its light: the phone in her lower hand is a plain black handset held upright, its matte black back towards us and its front towards her face; the red on her chin is softer and spreads gently over her face and collar. The baker, the queue, the taxi and the street are untouched.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai storyboard r1, frames 5-6: London, no phone screen",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london3-a-a.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london3-a-a.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "3b0336c7-6097-467f-aba2-81cabafd75f1"
+}

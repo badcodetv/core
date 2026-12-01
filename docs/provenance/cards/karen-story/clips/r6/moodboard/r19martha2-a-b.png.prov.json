@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19martha2-a-b.png",
+ "made": "2026-12-01T11:57:10.032Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only this: every sheet of paper on the partitions and the counter becomes smooth blank cream paper, and the lanyard strap becomes plain black. Keep everything else in the image exactly the same, preserving the original style, lighting, and composition.",
+ "model": "Nano Banana Pro",
+ "why": "Round 3: blank notices at Martha's desk (row 11)",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19martha-a-a.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19martha-a-a.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "a7a08052-5b4c-4bd0-96f1-8dc14868617a"
+}

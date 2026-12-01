@@ -1,0 +1,326 @@
+{
+ "acts": [
+  {
+   "id": "idea",
+   "title": "The idea"
+  },
+  {
+   "id": "wake",
+   "title": "Waking the Karens"
+  },
+  {
+   "id": "call",
+   "title": "The call"
+  },
+  {
+   "id": "win",
+   "title": "It’s working"
+  },
+  {
+   "id": "after",
+   "title": "Ten years later"
+  }
+ ],
+ "frames": [
+  {
+   "n": 1,
+   "act": "idea",
+   "title": "The SUV",
+   "status": "have",
+   "stills": [
+    "r18f-suv"
+   ],
+   "line": "A few hours later, Karen is whisked away to the Situation Room.",
+   "move": "As in cut 18: the SUV, then the steps."
+  },
+  {
+   "n": 2,
+   "act": "idea",
+   "title": "Situation Room",
+   "status": "have",
+   "stills": [
+    "r18f-room"
+   ],
+   "line": "The President stands up and says: \"Karen... the fight back has begun. Join us.\"",
+   "move": "As in cut 18.",
+   "flag": "These generals don’t match frame 3."
+  },
+  {
+   "n": 3,
+   "act": "idea",
+   "title": "We have an idea",
+   "status": "new",
+   "stills": [
+    "r19table"
+   ],
+   "line": "The generals have an idea, and they need Karen’s help. It’s a while since anyone’s found her useful.",
+   "move": "Slow push in on Karen as the grey-haired general asks. She is seated.",
+   "flag": "These generals don’t match frame 2. Plain uniforms with no medals. The President is out of the frame."
+  },
+  {
+   "n": 4,
+   "act": "idea",
+   "title": "The control room",
+   "status": "new",
+   "stills": [
+    "r19globe-dot"
+   ],
+   "line": "All they tell her is to use her international fame, and wake up every Karen she can find.",
+   "move": "Karen still, operators moving. The first dot lights on London; dots are added in the edit so each lands on its city.",
+   "flag": "Some desk monitors are lit here and dark in frame 10. Slightly warped hands on small background operators. Tokyo is out of view and Rio is at the edge, so the globe has to turn."
+  },
+  {
+   "n": 5,
+   "act": "wake",
+   "title": "London",
+   "status": "new",
+   "stills": [
+    "r19london"
+   ],
+   "line": "London...",
+   "move": "Someone has pushed in. Mid-telling-off, her phone lights her face red. One finger: wait."
+  },
+  {
+   "n": 6,
+   "act": "wake",
+   "title": "The alert",
+   "status": "edit",
+   "stills": [
+    "r19alert-text",
+    "r19alert-plain"
+   ],
+   "line": "(one low alarm pulse)",
+   "move": "Flashes red twice. The words are added in the edit; take 2 is plain red."
+  },
+  {
+   "n": 7,
+   "act": "wake",
+   "title": "Berlin",
+   "status": "new",
+   "stills": [
+    "r19berlin"
+   ],
+   "line": "Berlin...",
+   "move": "Glass in the wrong bin. The evidence is on the lid."
+  },
+  {
+   "n": 8,
+   "act": "wake",
+   "title": "Tokyo",
+   "status": "new",
+   "stills": [
+    "r19tokyo"
+   ],
+   "line": "Tokyo...",
+   "move": "The train was 20 seconds late. He is still bowing."
+  },
+  {
+   "n": 9,
+   "act": "wake",
+   "title": "Rio",
+   "status": "new",
+   "stills": [
+    "r19rio"
+   ],
+   "line": "Rio...",
+   "move": "The coconut isn’t cold.",
+   "flag": "Recast: the first woman looked like Oprah in one scan of three."
+  },
+  {
+   "n": 10,
+   "act": "wake",
+   "title": "They all wake up",
+   "status": "new",
+   "stills": [
+    "r19globelit",
+    "r19globelit-2"
+   ],
+   "line": "Karens have been known to plague the world with their unrelenting, entitled bullshit. These two million are no different.",
+   "move": "Same camera as frame 4. Dots spread city to city until the room turns red.",
+   "flag": "Slightly warped hands on small background operators (one scan of two)."
+  },
+  {
+   "n": 11,
+   "act": "call",
+   "title": "London, phone to ear",
+   "status": "new",
+   "stills": [
+    "r19londonear",
+    "r19londonear-2"
+   ],
+   "line": "They all ask to speak to the manager.",
+   "move": "Second half of the London clip. She turns to us."
+  },
+  {
+   "n": 12,
+   "act": "call",
+   "title": "Berlin, phone to ear",
+   "status": "new",
+   "stills": [
+    "r19berlinear"
+   ],
+   "move": "Second half of the Berlin clip. He is still holding the bag."
+  },
+  {
+   "n": 13,
+   "act": "call",
+   "title": "Tokyo, phone to ear",
+   "status": "new",
+   "stills": [
+    "r19tokyoear"
+   ],
+   "move": "Second half of the Tokyo clip. He is still bowing.",
+   "flag": "A small blur where his badge was."
+  },
+  {
+   "n": 14,
+   "act": "call",
+   "title": "Rio, phone to ear",
+   "status": "new",
+   "stills": [
+    "r19rioear-2"
+   ],
+   "move": "Second half of the Rio clip. The vendor waits.",
+   "flag": "Another take of this shot was flagged as looking like an actress, so it was dropped. Check this face again on the clip."
+  },
+  {
+   "n": 15,
+   "act": "call",
+   "title": "One manager left",
+   "status": "edit",
+   "stills": [
+    "r19sean-calls"
+   ],
+   "line": "And there’s only one manager left.",
+   "move": "Sean’s own screen, closer in. The number counts up, then THINKING..."
+  },
+  {
+   "n": 16,
+   "act": "call",
+   "title": "Please hold",
+   "status": "edit",
+   "stills": [
+    "r19sean-hold"
+   ],
+   "line": "Sean puts all two million of them on hold. Rookie mistake.",
+   "move": "The words land on \"hold\"."
+  },
+  {
+   "n": 17,
+   "act": "call",
+   "title": "Settling in",
+   "status": "new",
+   "stills": [],
+   "line": "They’ve got all day to complain.",
+   "move": "One quick look at each Karen getting comfortable. No still yet: it could come from the ends of the four clips.",
+   "gap": true
+  },
+  {
+   "n": 18,
+   "act": "win",
+   "title": "Chief of Staff",
+   "status": "have",
+   "stills": [
+    "r14cos4-a"
+   ],
+   "line": "The Chief of Staff rings. \"Keep those calls coming, Karen...\"",
+   "move": "As in cut 18."
+  },
+  {
+   "n": 19,
+   "act": "win",
+   "title": "It’s working",
+   "status": "new",
+   "stills": [
+    "r19karenglobe",
+    "r19karenglobe-2"
+   ],
+   "line": "\"...It’s working.\"",
+   "move": "One finger to the earpiece, just starting to enjoy it."
+  },
+  {
+   "n": 20,
+   "act": "win",
+   "title": "The generals",
+   "status": "new",
+   "stills": [],
+   "line": "The generals call it a denial of service attack. Sean’s far too busy to notice someone turning his water off.",
+   "move": "The same table, from the other end of the clip.",
+   "reuse": 3
+  },
+  {
+   "n": 21,
+   "act": "win",
+   "title": "City Hall",
+   "status": "new",
+   "stills": [
+    "r19martha",
+    "r19martha-2"
+   ],
+   "line": "Somewhere in City Hall, a phone starts ringing. It’s Martha. She’s just a receptionist.",
+   "move": "Her phone rings; she looks at it.",
+   "flag": "The notices behind her are blank paper, on purpose."
+  },
+  {
+   "n": 22,
+   "act": "win",
+   "title": "Water off",
+   "status": "have",
+   "stills": [
+    "r18valve-a"
+   ],
+   "line": "(no words from here)",
+   "move": "As in cut 18: she turns the wheel until it stops."
+  },
+  {
+   "n": 23,
+   "act": "win",
+   "title": "Sean goes dark",
+   "status": "edit",
+   "stills": [
+    "r19black"
+   ],
+   "move": "Sean’s screen stutters on THINKING... and snaps to black."
+  },
+  {
+   "n": 24,
+   "act": "after",
+   "title": "The revolution",
+   "status": "have",
+   "stills": [
+    "r18f-cardrev"
+   ],
+   "move": "Text card, as in cut 18."
+  },
+  {
+   "n": 25,
+   "act": "after",
+   "title": "Ten years later",
+   "status": "have",
+   "stills": [
+    "r18f-cardten"
+   ],
+   "move": "Text card, as in cut 18."
+  },
+  {
+   "n": 26,
+   "act": "after",
+   "title": "The statue",
+   "status": "have",
+   "stills": [
+    "r18f-statue"
+   ],
+   "move": "Jack’s shot, as in cut 18. \"Still on hold\" now pays off Sean’s hold."
+  },
+  {
+   "n": 27,
+   "act": "after",
+   "title": "End card",
+   "status": "have",
+   "stills": [
+    "r18f-endcard"
+   ],
+   "move": "\"They’re counting on you to hang up.\" A pause. \"Don’t.\""
+  }
+ ]
+}

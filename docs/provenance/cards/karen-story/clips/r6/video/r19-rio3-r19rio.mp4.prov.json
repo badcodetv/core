@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-rio3-r19rio.mp4",
+ "made": "2026-12-01T16:27:00+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. The woman in the red top reads her phone with her mouth closed; she slowly lowers her raised hand to her side and straightens her back, her gaze steady. The seller keeps both arms resting on the counter and watches her; the coconut stays where it is. Wind moves her hair; waves roll in far behind. Sound: sea. Nobody speaks. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19rio.jpg",
+ "why": "Rio re-roll: the first take's face morphed into a gasp and a coconut multiplied",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19rio.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "rio3",
+  "frame": 9,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T16:24:20.717Z"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-tokyo-r19tokyo.mp4",
+ "made": "2026-12-01T15:50:32+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. The woman in the pale raincoat keeps one finger raised at the bowing train guard while she looks at her phone; her expression hardens and she slowly lowers the finger. The guard stays bowed, then bows a little deeper. Rain runs down the glass. The train stands still. Sound: rain, a station hum. Nobody speaks. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19tokyo.jpg",
+ "why": "Kai storyboard r1 frame 8",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19tokyo.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "tokyo",
+  "frame": 8,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T15:47:39.370Z"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19globe2-a-b.png",
+ "made": "2026-12-01T11:47:22.674Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nNight, present day, a vast dark round operations hall. Low medium shot of @Karen in her camel cardigan and cream blouse, telephone headset on, standing at the rail of the top tier, chin up, one finger pressed to the earpiece, the beginning of a satisfied look. Behind her, huge and slightly out of focus, hangs an enormous globe of the Earth, deep blue, its continents covered in thousands of glowing red points of light so that it shines like an ember. Red light rims her hair and shoulder, a warm desk lamp lights her face. Operators in headsets small and soft below.",
+ "model": "Nano Banana Pro",
+ "why": "Kai 2026-12-01: look and feel stills for ending-r19; the globe alight with red dots, Karen's face (rows 5 and 9)",
+ "inputs": {
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "0b23bd88-68b5-4f6c-84e8-1dbca3df0431"
+}

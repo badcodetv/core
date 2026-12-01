@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r20table-a-a.png",
+ "made": "2026-12-01T17:09:39.569Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the first image's room, table, lamp and all five officers. Recast the woman at the head of the table as @Karen, the woman of the second image: her exact face, age and swept hair, camel cardigan, cream blouse, hands folded, intrigued.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai r19 at7998: not our Karen at the table",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19table2.jpg",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19table2.jpg",
+   "/home/kai/projects/badcode/badcode/docs/stories/karen/characters/img/karen-portrait.png"
+  ],
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 3
+ },
+ "source_id": "774cf721-fa6b-4fef-b355-129ed07a8aa6"
+}

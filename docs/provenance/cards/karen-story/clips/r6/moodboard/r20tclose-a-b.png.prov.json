@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r20tclose-a-b.png",
+ "made": "2026-12-01T17:15:05.822Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A new closer shot at the second image's table at night: @Karen, the woman of the first image, chest up at the head of the table, camel cardigan and cream blouse, hands folded on the polished wood, the warm lamp glowing behind her shoulder. One eyebrow is raised and the corner of her mouth is just starting to curl. At each edge of the frame, the blurred near shoulder of an officer in dark cloth. The same grainy film look.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai r19 at7998: a closer look at our Karen at the table",
+ "parent": "/home/kai/projects/badcode/badcode/docs/stories/karen/characters/img/karen-portrait.png",
+ "inputs": {
+  "references": [
+   "/home/kai/projects/badcode/badcode/docs/stories/karen/characters/img/karen-portrait.png",
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19table2.jpg"
+  ],
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 3
+ },
+ "source_id": "75668441-9c85-4ea8-96de-3526e139f1c1"
+}

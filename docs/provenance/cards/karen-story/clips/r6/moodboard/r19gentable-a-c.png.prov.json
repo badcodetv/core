@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19gentable-a-c.png",
+ "made": "2026-12-01T15:27:17.223Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the second image as the shot: that table, lamp, panelled wall, camera and film grain, with @Karen in the same seat, same clothes, hands folded, one eyebrow a little raised, interested. Replace the five officers round her with the five officers of image one, carrying over their faces, hair and uniforms, the cloth plain over the pockets: to Karen's one hand the brown-haired woman in navy and the brown-haired man in green; to her other the Black woman in green closest to her, then the silver-haired man in black, then the white-haired man in dark blue closest to the camera. They lean in, all looking at her face.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai storyboard r1, frames 2-3: the generals match",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19room-a-b.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19room-a-b.png",
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19table.jpg"
+  ],
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 4
+ },
+ "source_id": "f5baff4f-c199-4a4e-b653-d3cc1654d25d"
+}

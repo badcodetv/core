@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19room-a-b.png",
+ "made": "2026-12-01T15:06:49.960Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only one person: the grey-haired general seated nearest the door on the right of the table becomes a Black woman of about fifty-five with short neat greying hair, in the same green uniform, same seat, same pose, looking at the woman in the doorway. The tall man in the dark suit, every other person, the table, the room and the light stay as they are.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai storyboard r1, frame 2, 2026-12-01",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r18f-room.jpg",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r18f-room.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "28931ae0-3d2e-4a43-bb63-51ef60c6cf27"
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19baker-a-a.png",
+ "made": "2026-12-01T15:33:11.629Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Swap one person in this picture: the baker with the tray is now a round-faced British Bangladeshi lad of nineteen, soft build, curly black hair under a plain paper hat, same apron, T-shirt, tray and spot in the doorway, startled but polite. The woman, her phone, the queue, taxi and street are untouched.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "QA: the first baker was flagged as an actor's likeness",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london4-a-b.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london4-a-b.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "7b9d3ad2-7075-4212-b532-e7fbc45ed1f6"
+}

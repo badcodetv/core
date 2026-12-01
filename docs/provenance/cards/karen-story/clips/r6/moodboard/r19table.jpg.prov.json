@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19table.jpg",
+ "made": "2026-12-01T12:08:36+00:00",
+ "by": "claude",
+ "kind": "image",
+ "engine": "post",
+ "tool": "Pillow (crop, blur, text, dot)",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19table3-a-a.png",
+ "why": "Kai 2026-12-01: look-and-feel slides for ending-r19"
+}

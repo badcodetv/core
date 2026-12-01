@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19rio4-a-b.png",
+ "made": "2026-12-01T12:09:25.273Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, golden late afternoon beside the sand on a Rio de Janeiro beach, a footpath of black and white wave-pattern stone, sea and two steep rounded peaks behind, sunbathers soft in the distance. A small coconut kiosk of bare weathered planks on the left. On the right a thin brown-skinned Brazilian woman of sixty-five, long narrow face, freckles, round tortoiseshell glasses, a shoulder-length, swept, lifted bob of grey-streaked dark hair, a coral-red linen dress. Her right hand holds her phone low in front of her chest, its back to us, its screen tilted up at her face and throwing strong red light on it; her head is bent and her eyes are down on that screen, her face still and resolute. Her other arm reaches across the counter toward the vendor with one finger straight up, the gesture for 'one moment'. Behind the counter a weary young vendor in a plain white vest waits, mouth shut, a green coconut with a straw in front of him. Medium shot, eye level.",
+ "model": "Nano Banana Pro",
+ "why": "Recast Rio: the scanner saw a celebrity likeness; car-free beach path (row 4)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 3
+ },
+ "source_id": "ffedbe46-4ef7-4802-8651-6af61da99f0f"
+}

@@ -1,0 +1,20 @@
+{
+  "story": "karen",
+  "scene": "story-ending-r19",
+  "prefix": "r19",
+  "title": "Karen Ending",
+  "heading": "Karen <span class=\"tri\">▲</span> the Karens ending",
+  "storyboard_intro": "Every shot from the Situation Room to the end card, in order, with what we hear. Press Present to go one frame at a time. Pick a take where there are two, and leave a note on any frame.",
+  "media": "/mnt/d/badcode-videos/karen-story/clips/r6",
+  "flow_project": "da8feea7-0574-437b-8ff9-97da233a0a4f",
+  "video": {
+    "model": "Omni 1.2 Flash",
+    "aspect": "16:9",
+    "mode": "Frames",
+    "duration": 8
+  },
+  "note": "Storyboard of scenes/story/ending-r19.md (the script). The cut itself is scenes/story/.",
+  "boards": {
+    "storyboard": "https://claude.ai/artifact/5sVTgJFvjfGGQBmgNmpm4L"
+  }
+}

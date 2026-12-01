@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19lontell-a-b.png",
+ "made": "2026-12-01T16:12:03.760Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A moment earlier in the same scene, same camera, street and people: she is telling the baker off, mouth open, jabbing one finger towards his tray of rolls, eyes on him; her black phone hangs forgotten in her other hand down by her hip, dark. No red on her skin, only grey daylight. He leans back a little, apologetic. His white paper hat is unmarked and the taxi's plate is a blank white rectangle.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai storyboard r1 frame 5: somebody plainly just doing their job is being told off",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london4.jpg",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london4.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 3
+ },
+ "source_id": "2a63ab7c-efa9-4ead-b2b1-d7567d0e5591"
+}

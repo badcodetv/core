@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19tokyo2-a-b.png",
+ "made": "2026-12-01T11:51:35.288Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, night, an outdoor Tokyo railway platform after rain, a silver commuter train with a plain green stripe, doors open, wet yellow tactile paving, city lights beyond as soft coloured blur. On the left a Japanese woman of sixty, lined face, a few silver strands in a shoulder-length, swept, lifted bob of black hair, a pale grey trench coat and a wristwatch. Her left hand holds her phone low in front of her chest, its back to us, its screen tilted up at her face and throwing strong red light on it; her head is bent and her eyes are down on that screen, her face still and grave. Her right hand is held out toward the man with one finger straight up, the gesture for 'one moment'. On the right a young station attendant in a plain black uniform with a smooth bare chest front, plain cap and white gloves is bowing low to her in apology. Medium shot, eye level.",
+ "model": "Nano Banana Pro",
+ "why": "Round 2: Tokyo older, finger raised, plain uniform (row 4)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "100949e3-2aba-4f5e-9bd8-f9df2582bdbb"
+}

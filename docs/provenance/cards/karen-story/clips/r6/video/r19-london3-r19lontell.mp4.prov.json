@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-london3-r19lontell.mp4",
+ "made": "2026-12-01T16:22:38+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. The woman in the navy quilted jacket is telling the baker off, jabbing her finger at his tray; he leans back, apologetic. Suddenly she stops mid-word: the phone in her lower hand is buzzing. She holds up one finger to silence him, lifts the phone so its black back faces us, and reads it; a soft red light falls on her face and she goes completely still. The black taxi is parked and empty and stays exactly where it is; its plate stays blank. The queue shuffles. Sound: drizzle, a street. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19lontell.jpg",
+ "why": "London re-roll: she is telling the baker off, then stops for the phone (the first take skipped the telling-off and grew a number plate)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19lontell.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "london3",
+  "frame": 5,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T16:20:56.387Z"
+ }
+}

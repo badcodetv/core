@@ -313,10 +313,10 @@
   },
   {
    "id": "pass-through",
-   "q": "Does a body or object pass through something solid (a hand through a glass, a person through a bench)?",
+   "q": "Does a body or object pass through something solid (a hand through a glass, a person through a bench, someone walking through a table)?",
    "fail_if": "any clipping",
    "fix": "simpler action, the object out of the path; re-roll",
-   "source": "'his hand goes through the glass', 'she walks through the bench'"
+   "source": "'his hand goes through the glass', 'she walks through the bench', 'she walks right through the table'"
   },
   {
    "id": "identity",
@@ -446,10 +446,10 @@
   },
   {
    "id": "reference",
-   "q": "If a REFERENCE (the start still or an earlier shot) was given, does the clip change the set, props, layout, light or a character's condition from it?",
+   "q": "If a REFERENCE (the start still or an earlier shot) was given, does the clip change the set, props, layout, light, a character's condition or their face from it (is it still the same person)?",
    "fail_if": "a continuity break",
    "fix": "attach the reference as the start frame; re-roll",
-   "source": "'this arrangement of chairs does not line up', 'we still have dirty Maddy'"
+   "source": "'this arrangement of chairs does not line up', 'we still have dirty Maddy', 'this does not look like our Karen'"
   },
   {
    "id": "end-jump",

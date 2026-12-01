@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19rioear-a-b.png",
+ "made": "2026-12-01T11:58:50.865Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only this: the woman now holds the phone to her ear, her other hand flat on the counter, head up, eyes forward, lips parted to speak, completely determined, the red light gone from her face; the top beam of the kiosk is bare weathered wood; the parked cars have smooth plain fronts and blank plates. Keep the beachfront, the vendor, the coconut, both people's clothes and hair, the framing and the film look exactly the same.",
+ "model": "Nano Banana Pro",
+ "why": "Rio Karen, phone to ear (rows 6 and 8)",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19rio2-a-a.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19rio2-a-a.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "f3da7963-4ec3-486c-9519-77f04a692468"
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19globelit-a-a.png",
+ "made": "2026-12-01T11:58:56.346Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only two things: the globe's land is now covered in thousands of small glowing red points, dense over cities, and their red light spills on the desks, the faces and the edges of the woman's hair; and the desk monitors all become plain dark glass. Keep everything else in the image exactly the same, preserving the original style and composition, and let the picture fill the frame edge to edge.",
+ "model": "Nano Banana Pro",
+ "why": "The globe fully lit, same camera as the dark one (rows 5 and 9)",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19globe3-a-a.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19globe3-a-a.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "d5414ed1-459d-4d24-9243-c363def4d753"
+}

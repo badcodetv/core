@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19rioear4-a-b.png",
+ "made": "2026-12-01T12:11:59.564Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the woman's pose: she now holds the phone to her ear, her other hand resting flat on the kiosk counter, head up, eyes forward, lips parted to speak, completely determined, the red light gone from her face and dress. The vendor waits. Keep the beach, the kiosk, the coconut, both people's clothes, glasses and hair, the framing and the film look exactly the same.",
+ "model": "Nano Banana Pro",
+ "why": "Rio Karen recast, phone to ear (rows 6 and 8)",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19rio4-a-a.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19rio4-a-a.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "1f9c3669-de26-4fc6-966d-be0bdf68a9c3"
+}

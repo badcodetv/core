@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r18f-suv.jpg",
+ "made": "2026-12-01T13:59:13+00:00",
+ "by": "claude",
+ "kind": "image",
+ "engine": "post",
+ "tool": "ffmpeg frame at 315.5s",
+ "parent": "/mnt/d/badcode-videos/karen-story/timeline/cut-r18/preview.mp4",
+ "why": "Kai 2026-12-01: the r19 ending as an official storyboard"
+}

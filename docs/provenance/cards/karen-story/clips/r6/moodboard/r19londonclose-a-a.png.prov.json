@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19londonclose-a-a.png",
+ "made": "2026-12-01T15:23:55.861Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, a closer shot of the same woman alone, chest up, three-quarter view, the same wet street and taxi soft behind her. A plain black phone is pressed flat against her ear, a faint warm red along her jaw; head up, eyes forward past the camera, lips pressed together, calm and certain, as if she has waited years for this.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai storyboard r1, frame 6: narrated over the first Karen",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london3-a-a.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london3-a-a.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "a30d301c-5f4c-41c5-81a9-ba4bbafdb2a8"
+}

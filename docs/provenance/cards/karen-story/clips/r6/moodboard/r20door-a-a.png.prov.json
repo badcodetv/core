@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r20door-a-a.png",
+ "made": "2026-12-01T17:13:43.669Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A new closer shot inside the second image's room at night: @Karen, the woman of the first image, stands in the open doorway, waist up, camel cardigan and cream blouse, pale corridor light behind her, warm lamplight on her face from the left. She looks off to the left at a man we cannot see, chin up, taking in what he has said. Dark wood panelling either side, one out-of-focus agent's shoulder in a black suit. The same grainy film look, soft deep blacks.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai r19 at7754: a closer look at our Karen in the Situation Room",
+ "parent": "/home/kai/projects/badcode/badcode/docs/stories/karen/characters/img/karen-portrait.png",
+ "inputs": {
+  "references": [
+   "/home/kai/projects/badcode/badcode/docs/stories/karen/characters/img/karen-portrait.png",
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19room.jpg"
+  ],
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 3
+ },
+ "source_id": "c5a28e81-8c1d-46f4-9aff-4b53b3793e84"
+}

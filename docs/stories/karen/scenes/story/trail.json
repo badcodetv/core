@@ -238,5 +238,24 @@
   "url": "http://localhost:8765/t/karen/story/",
   "what": "cut r18: Kai's 8 notes on r17's ending; 7:07; local timeline",
   "rebuild": "KAREN_SEG=~/.cache/karen-seg-r18 python3 scripts/karen/story-cut-r18.py"
+ },
+ {
+  "at": "2026-12-01T16:53:16+00:00",
+  "stage": "timeline",
+  "round": 19,
+  "url": "http://localhost:8765/t/karen/story/",
+  "what": "cut r19: the Karens ending (ending-r19.md draft 2, Kai's 18 storyboard notes); 8:00; local timeline",
+  "rebuild": "KAREN_SEG=~/.cache/karen-seg-r19 python3 scripts/karen/story-cut-r19.py"
+ },
+ {
+  "at": "2026-12-01T17:45:17+00:00",
+  "stage": "timeline",
+  "round": 20,
+  "url": "http://localhost:8765/t/karen/story/",
+  "what": "cut r20: Kai's 10 notes on r19 (feedback/timeline-local/cut-r19); 7:42; local timeline",
+  "rebuild": "KAREN_SEG=~/.cache/karen-seg-r20 python3 scripts/karen/story-cut-r20.py",
+  "decided": [
+   "phone in water back 'at least two seconds'; 'does not look like our Karen'; 'she walks right through the table'; drop 'all it needs is a Karen'; 'needs to take half the time'; 'Karen has two million Karens all asking to speak to the manager'; text shaking"
+  ]
  }
 ]

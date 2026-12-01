@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19table-a-a.png",
+ "made": "2026-12-01T11:48:01.258Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nNight, present day, a dark wood-panelled meeting room with a long polished table, one warm lamp in the corner, plain dark wall screens. @Karen in her camel cardigan and cream blouse sits in a chair at the middle of the far side of the table, hands folded, facing us. Around her five generals in dark dress uniforms with plain gold braid and plain coloured ribbon bars sit and lean in close towards her: a Black woman in her fifties, a grey-haired white man, a South Asian man, a Latina woman, an East Asian man. They look at her as if she is the only person who can help. In the near foreground, out of focus, the back of the head and broad shoulders of a standing Black man with close-cropped grey hair in a dark suit, facing away from us. Karen raises one eyebrow, interested.",
+ "model": "Nano Banana Pro",
+ "why": "Kai 2026-12-01: look and feel stills for ending-r19; the generals have an idea, Karen seated, the man in the suit from behind (row 2)",
+ "inputs": {
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "cb68579a-c680-4806-a80c-c2fadca3ad40"
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19lonpol-a-a.png",
+ "made": "2026-12-01T15:45:10.364Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "The same two people a minute later, same spot, same street, same film: she has turned to face more towards us, the black phone against her ear, mouth open mid-complaint, her free hand resting on her hip, plain grey daylight on her skin. The lad in the plain white paper hat, unmarked, still holds his tray and looks at her.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai storyboard r1, frame 17 polaroids: London with the recast baker",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19baker-a-a.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19baker-a-a.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 3
+ },
+ "source_id": "8ec2a13b-6d1a-49a5-b3cd-31103706c275"
+}

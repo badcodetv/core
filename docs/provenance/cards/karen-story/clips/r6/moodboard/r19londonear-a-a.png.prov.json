@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19londonear-a-a.png",
+ "made": "2026-12-01T11:57:45.988Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the woman's pose: she now stands straight with her chin up, facing the camera in three-quarter view, the phone held to her ear and her other hand relaxed at her side, lips parted to speak, completely determined, the red light gone from her face. The man watches her. Keep the street, the taxi, the queue, both people's clothes and hair, the framing and the film look exactly the same.",
+ "model": "Nano Banana Pro",
+ "why": "London Karen, phone to ear (rows 6 and 8)",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london2-a-b.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london2-a-b.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "dfb631ed-1edb-431c-8d05-88cc48cc56d5"
+}

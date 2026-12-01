@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19london-a-a.png",
+ "made": "2026-12-01T11:46:53.342Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, a grey drizzly London morning, a queue along the pavement outside a small bakery in a terrace of brown brick houses, its window and fascia plain painted wood, a black London cab passing on the left side of the road. A white British woman of about sixty with a shoulder-length, swept, lifted bob of ash-brown hair, in a navy quilted jacket, has turned on a tall young man in a suit who has pushed in front of her. She holds one finger up to stop him speaking, and has broken off to look down at the phone in her other hand. The phone's whole screen is one solid glowing red that lights her chin and hand. Her face has gone still and serious, as if she has waited years for this. He waits with his mouth shut. Medium shot, eye level.",
+ "model": "Nano Banana Pro",
+ "why": "Kai 2026-12-01: look and feel stills for ending-r19; the London Karen stops mid-complaint, her phone glowing red (row 4)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "e977f249-9e3b-4735-8bdf-ebd4d4ea692b"
+}

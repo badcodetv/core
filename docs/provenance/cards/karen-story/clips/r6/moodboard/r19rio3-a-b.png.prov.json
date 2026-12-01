@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19rio3-a-b.png",
+ "made": "2026-12-01T11:57:23.430Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only this: the top beam of the kiosk becomes bare weathered wood, and the fronts of the parked cars become plain with smooth grilles and blank plates. Keep everything else in the image exactly the same, preserving the original style, lighting, and composition.",
+ "model": "Nano Banana Pro",
+ "why": "Round 3: plain kiosk beam and plain cars (row 4)",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19rio2-a-a.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19rio2-a-a.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "fe1a3a40-a316-4ebd-a3e1-504d55698dbf"
+}

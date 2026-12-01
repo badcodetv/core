@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19tokyoear-a-b.png",
+ "made": "2026-12-01T11:58:34.248Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only this: the woman now holds the phone to her ear with one hand, the other arm lowered, head up, eyes forward, lips parted to speak, completely determined, the red light gone from her face; the attendant, still bowing, has a plain smooth black chest; the distant lit signs are soft plain blocks of coloured light. Keep the platform, the train, both people's clothes and hair, the framing and the film look exactly the same.",
+ "model": "Nano Banana Pro",
+ "why": "Tokyo Karen, phone to ear (rows 6 and 8)",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19tokyo2-a-a.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r19tokyo2-a-a.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "cfe69001-8caf-465a-9cdc-651ec05e486d"
+}

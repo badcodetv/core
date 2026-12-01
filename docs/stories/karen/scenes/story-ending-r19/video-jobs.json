@@ -1,0 +1,188 @@
+{
+ "extra": [
+  {
+   "key": "globe1",
+   "n": 4,
+   "still": "r19globe-dark",
+   "character": null,
+   "why": "Kai storyboard r1 frame 4/10: the control room, world animated (globe replaced in post)",
+   "motion": "The camera does not move. The woman in the camel cardigan stands still at the rail with her back to us, both hands resting on it, breathing. Around the ring of desks the operators work: they type, turn to each other, reach for papers, adjust their headsets. The great dark globe hangs perfectly still. Sound: a low hum, murmured voices, keyboards. No music.\n\nThanks."
+  },
+  {
+   "key": "globe2",
+   "n": 10,
+   "still": "r19globe-dark",
+   "character": null,
+   "why": "Kai storyboard r1 frame 10: second take for the whole globe lighting",
+   "motion": "The camera does not move. The woman in the camel cardigan keeps her hands on the rail, back to us, and lifts her chin slightly to look up at the globe. The operators at the desks stop what they are doing one after another and look up at it too. The great dark globe hangs perfectly still. Sound: a low hum, the murmur dying away. No music.\n\nThanks."
+  },
+  {
+   "key": "room",
+   "n": 2,
+   "still": "r19room",
+   "character": "Karen",
+   "why": "Kai storyboard r1 frame 2: one general recast",
+   "motion": "The camera does not move. The tall man in the dark suit standing on the left gestures with an open hand towards the empty chair at the near end of the table, inviting the woman in the camel cardigan in. She stands in the doorway, takes the room in, and gives one small nod. The officers at the table watch her; the Black woman in green raises her eyebrows in recognition. Sound: a quiet room, a chair creaking. No music.\n\nThanks."
+  },
+  {
+   "key": "table",
+   "n": 3,
+   "still": "r19table2",
+   "character": "Karen",
+   "why": "Kai storyboard r1 frame 3: the same generals",
+   "motion": "The camera does not move. The officer in green on the left explains something quietly with one hand; the others lean in. The woman in the camel cardigan at the head of the table listens, hands folded, then slowly raises one eyebrow and begins to smile. Sound: a low murmur, leather creaking. No music.\n\nThanks."
+  },
+  {
+   "key": "london",
+   "n": 5,
+   "still": "r19london4",
+   "character": null,
+   "why": "Kai storyboard r1 frame 5",
+   "motion": "The camera does not move. The woman in the navy quilted jacket keeps one finger raised to silence the baker while she reads her phone; her face goes still and serious. The baker waits with his tray, glances at the queue, then back at her. The people queueing shuffle. The taxi passes slowly. The phone's back stays towards us. Sound: drizzle, a street, a taxi engine. Nobody speaks. No music.\n\nThanks."
+  },
+  {
+   "key": "londonclose",
+   "n": 6,
+   "still": "r19londonclose",
+   "character": null,
+   "why": "Kai storyboard r1 frame 6",
+   "motion": "The camera does not move. The woman holds the phone to her ear and listens, eyes forward; she slowly straightens, lifts her chin and gives the faintest nod, as if given an order. Behind her the street goes on out of focus. Her lips stay closed. Sound: drizzle, a distant street. No music.\n\nThanks."
+  },
+  {
+   "key": "berlin",
+   "n": 7,
+   "still": "r19berlin3",
+   "character": null,
+   "why": "Kai storyboard r1 frame 7",
+   "motion": "The camera does not move. The woman in the mustard coat holds her finger up to stop the man, looks at her phone, freezes, and her eyes narrow. The man with the bin bag shifts his weight and waits. Leaves stir. The phone's back stays towards us. Sound: a courtyard, a bicycle bell far off. Nobody speaks. No music.\n\nThanks."
+  },
+  {
+   "key": "tokyo",
+   "n": 8,
+   "still": "r19tokyo",
+   "character": null,
+   "why": "Kai storyboard r1 frame 8",
+   "motion": "The camera does not move. The woman in the pale raincoat keeps one finger raised at the bowing train guard while she looks at her phone; her expression hardens and she slowly lowers the finger. The guard stays bowed, then bows a little deeper. Rain runs down the glass. The train stands still. Sound: rain, a station hum. Nobody speaks. No music.\n\nThanks."
+  },
+  {
+   "key": "rio",
+   "n": 9,
+   "still": "r19rio",
+   "character": null,
+   "why": "Kai storyboard r1 frame 9",
+   "motion": "The camera does not move. The woman in the red top keeps her finger raised at the coconut seller while she looks down at her phone; behind her glasses her eyes widen, then set. The seller waits, one hand on the coconut. Waves roll in far behind. Sound: sea, distant beach voices. Nobody speaks. No music.\n\nThanks."
+  },
+  {
+   "key": "karenphone",
+   "n": 19,
+   "still": "r19karenphone",
+   "character": "Karen",
+   "why": "Kai storyboard r1 frame 19: Karen gets a phone back",
+   "motion": "The camera does not move. The aide lets go of the black phone; the woman in the camel cardigan takes it, weighs it in her hand with real satisfaction, and lifts it to her ear with a small smile. The aide steps back out of the frame on the right. Behind them the operators keep working and the red lights on the globe shimmer. The phone's back stays towards us. Sound: a low hum, many murmured voices. No music.\n\nThanks."
+  },
+  {
+   "key": "martha",
+   "n": 21,
+   "still": "r19martha",
+   "character": null,
+   "why": "Kai storyboard r1 frame 21",
+   "motion": "The camera does not move. The heavy-set woman with grey hair pulled back, in a black blouse and a headset, presses a button on her desk and listens. She frowns, then looks straight up, startled, and slowly takes in what she is being asked to do. Sound: a desk phone ringing twice, then silence. No music.\n\nThanks."
+  },
+  {
+   "key": "vlagos",
+   "n": 22,
+   "still": "r19valvelagos",
+   "character": null,
+   "why": "Kai storyboard r1 frame 22: the Marthas",
+   "motion": "The camera does not move. The woman in blue overalls heaves the red wheel round, hand over hand, a quarter turn at a time, grunting with effort. Dust drifts in the light. Sound: metal squealing, water slowing in a pipe. No music.\n\nThanks."
+  },
+  {
+   "key": "vglasgow",
+   "n": 22,
+   "still": "r19valveglasgow",
+   "character": null,
+   "why": "Kai storyboard r1 frame 22: the Marthas",
+   "motion": "The camera does not move. The woman in the lilac tabard throws her weight on the red wheel and turns it, stops for breath, and turns it again. The bare bulb sways very slightly. Sound: a wheel squeaking, a boiler dying down. No music.\n\nThanks."
+  },
+  {
+   "key": "vmanila",
+   "n": 22,
+   "still": "r19valvemanila",
+   "character": null,
+   "why": "Kai storyboard r1 frame 22: the Marthas",
+   "motion": "The camera does not move. The woman in green scrubs, one foot against the wall, hauls the red wheel round with both arms, cheeks puffed, inch by inch. The strip light flickers once. Sound: rusty metal giving way, dripping. No music.\n\nThanks."
+  },
+  {
+   "key": "london2",
+   "n": 5,
+   "still": "r19lontell",
+   "character": null,
+   "why": "London re-roll: she is telling the baker off, then stops for the phone (the first take skipped the telling-off and grew a number plate)",
+   "motion": "The camera does not move. The woman in the navy quilted jacket is telling the baker off, jabbing her finger at his tray; he leans back, apologetic. Suddenly she stops mid-word: the phone in her lower hand is buzzing. She holds up one finger to silence him, lifts the phone so its black back faces us, and reads it; a soft red light falls on her face and she goes completely still. The black taxi is parked and empty and stays exactly where it is; its plate stays blank. The queue shuffles. Sound: drizzle, a street. No music.\n\nThanks."
+  },
+  {
+   "key": "london3",
+   "n": 5,
+   "still": "r19lontell",
+   "character": null,
+   "why": "London re-roll: she is telling the baker off, then stops for the phone (the first take skipped the telling-off and grew a number plate)",
+   "motion": "The camera does not move. The woman in the navy quilted jacket is telling the baker off, jabbing her finger at his tray; he leans back, apologetic. Suddenly she stops mid-word: the phone in her lower hand is buzzing. She holds up one finger to silence him, lifts the phone so its black back faces us, and reads it; a soft red light falls on her face and she goes completely still. The black taxi is parked and empty and stays exactly where it is; its plate stays blank. The queue shuffles. Sound: drizzle, a street. No music.\n\nThanks."
+  },
+  {
+   "key": "rio2",
+   "n": 9,
+   "still": "r19rio",
+   "character": null,
+   "why": "Rio re-roll: the first take's face morphed into a gasp and a coconut multiplied",
+   "motion": "The camera does not move. The woman in the red top reads her phone with her mouth closed; she slowly lowers her raised hand to her side and straightens her back, her gaze steady. The seller keeps both arms resting on the counter and watches her; the coconut stays where it is. Wind moves her hair; waves roll in far behind. Sound: sea. Nobody speaks. No music.\n\nThanks."
+  },
+  {
+   "key": "rio3",
+   "n": 9,
+   "still": "r19rio",
+   "character": null,
+   "why": "Rio re-roll: the first take's face morphed into a gasp and a coconut multiplied",
+   "motion": "The camera does not move. The woman in the red top reads her phone with her mouth closed; she slowly lowers her raised hand to her side and straightens her back, her gaze steady. The seller keeps both arms resting on the counter and watches her; the coconut stays where it is. Wind moves her hair; waves roll in far behind. Sound: sea. Nobody speaks. No music.\n\nThanks."
+  },
+  {
+   "key": "gencall",
+   "n": 21,
+   "still": "r19gencall",
+   "character": null,
+   "why": "continuity: Karen is in the control room, so the generals make the call without her",
+   "motion": "The camera does not move. The Black woman in green speaks quietly into the receiver, gives one firm nod and lowers it; the other four officers watch her, and the man in green lets out a breath and nods. The empty chair stays empty. Sound: a quiet room. No music.\n\nThanks."
+  },
+  {
+   "key": "room20",
+   "n": 2,
+   "still": "r20room",
+   "character": "Karen",
+   "why": "Kai's r19 notes at7754, at7889, at7998: our Karen, and she must not walk through the table",
+   "motion": "The camera does not move. The tall man in the dark suit finishes standing up straight and lowers his hand to his side. The woman in the camel cardigan stays standing in the doorway, feet still, her smile settling into a serious, curious look. The officers keep their seats and watch her; the agents stand still. Sound: a quiet room, a chair creaking. No music.\n\nThanks."
+  },
+  {
+   "key": "door20",
+   "n": 2,
+   "still": "r20door",
+   "character": "Karen",
+   "why": "Kai's r19 notes at7754, at7889, at7998: our Karen, and she must not walk through the table",
+   "motion": "The camera does not move. The woman in the camel cardigan stands in the doorway and listens to someone off to the left; her eyebrows lift, she breathes in, and she gives one slow, certain nod. The agent beside her stays still. Her mouth stays closed. Sound: a quiet room. No music.\n\nThanks."
+  },
+  {
+   "key": "table20",
+   "n": 3,
+   "still": "r20table",
+   "character": "Karen",
+   "why": "Kai's r19 notes at7754, at7889, at7998: our Karen, and she must not walk through the table",
+   "motion": "The camera does not move. The officer in green on the left explains something quietly with one hand while the others lean in. The woman in the camel cardigan listens, hands folded, looking from one officer to the next. Sound: a low murmur, leather creaking. No music.\n\nThanks."
+  },
+  {
+   "key": "tclose20",
+   "n": 3,
+   "still": "r20tclose",
+   "character": "Karen",
+   "why": "Kai's r19 notes at7754, at7889, at7998: our Karen, and she must not walk through the table",
+   "motion": "The camera does not move. The woman in the camel cardigan listens, hands folded; one eyebrow rises and a slow, pleased smile spreads across her closed mouth. The blurred shoulders on either side shift slightly. Sound: a low murmur. No music.\n\nThanks."
+  }
+ ]
+}

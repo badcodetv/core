@@ -116,7 +116,7 @@ Prompts are signed off `Thanks.` (Jack's habit).
   (Act 3).
 - **Film set, not news** (Kai, 2026-08-19): *actress, crew, camera operator, boom pole, the set*; never
   *news, reporter, broadcast, live, television*. The President is **"a man in a dark suit"**, fictional,
-  non-resembling, shot from behind — no flags, seals or office of state.
+  non-resembling, seen from any side (Kai, 2026-12-01) — no flags, seals or office of state.
 - **Flow's personality field stays empty** on every Character (Kai, 2026-08-11).
 - **Engines:** stills Nano Banana Pro (16:9, 3–4 candidates) for the acts; Nano Banana 2 for the
   2026-10-19 ending; clips Gemini Omni 1.2 Flash (→ Omni 1.2 Flash from 2026-11-09: Fast, Quality and Omni 1.1 leave Flow on 5 Dec; Kai saw no difference in the A/B), **8 s** (Kai, 2026-08-18), camera locked. Fired by hand, not
@@ -146,7 +146,7 @@ Prompts are signed off `Thanks.` (Jack's habit).
 | **Susan** | [`characters/img/susan-portrait.png`](./characters/img/susan-portrait.png) · [`susan-full-body.png`](./characters/img/susan-full-body.png) | `Susan` · id `05d2f68b-a762-476d-b53a-069609fc73f8` · ⚠ references shot as clean e-commerce photography, **not** in the STYLE LOCK — divergence flagged, unruled ([`characters/susan.md`](./characters/susan.md)) |
 | **Aarron** | [`characters/img/aarron-portrait.png`](./characters/img/aarron-portrait.png) · [`aarron-full-body.png`](./characters/img/aarron-full-body.png) | `Aarron` · id `3b541072-9db8-4d3b-96a0-1dd7b6fd3670` ([`characters/aarron.md`](./characters/aarron.md)). Old prompts say *Ari*; he is Aarron |
 | **Sean AI** | none by design | a screen, never a face: minimal fake UI, 8-bit pixel-art moniker, "Sean AI" wordmark; **gold** for the takeover ([`characters/sean-ai.md`](./characters/sean-ai.md)). Nobody ever types |
-| The President | none | "a man in a dark suit", from behind |
+| The President | none | "a man in a dark suit", any side (Kai, 2026-12-01) |
 | Tarquin (ending, 10b) | Camping's `@Tarquin` | see [`../camping/look.md`](../camping/look.md) |
 
 Karen's wardrobe, constant on the walk plates: cream blouse, camel cashmere cardigan, tailored high-waisted
