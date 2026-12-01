@@ -20,7 +20,7 @@
   "stage": "timeline",
   "round": 0,
   "url": "https://claude.ai/artifact/4Haz6YZqwWsCAJSMv5dyAE",
-  "what": "Words re-timed off the render itself (82 lines): the voice files on disk were re-recorded after Jack's cut, so timing from them was up to ~5 s out and six clips came back silent",
+  "what": "Words re-timed off the render itself (82 lines): the voice in-points in the Premiere dump don't match the files (corrected 2026-12-01: 're-recorded' was a guess; every kept line is intact on disk), so timing from them was up to ~5 s out and six clips came back silent",
   "rebuild": "python3 scripts/scene/hear-lines.py '/mnt/d/badcode-videos/camping-story/Camping Video NEW!/camping jack/.bridge/state-0 synced.json' docs/stories/camping/scenes/story --render '/mnt/d/badcode-videos/camping-story/Camping story video.mp4' --hint 'Tarquin, Bob, Waitrose, ayahuasca, BMW, wank tanks.' && python3 scripts/scene/build-timeline.py docs/stories/camping/scenes/story /mnt/d/badcode-videos/camping-story/timeline/page"
  },
  {
@@ -46,5 +46,24 @@
   "url": "http://localhost:8765/t/camping/story/",
   "what": "Cut r1 with the 10 new shots as stills (Nano Banana 2.1, Bob and Tarquin cast, QA-scanned, Claude's picks in r1-shots/picks-r1.json)",
   "rebuild": "python3 scripts/camping/story-cut-r1.py"
+ },
+ {
+  "at": "2026-12-01T15:20:37+00:00",
+  "stage": "dialogue",
+  "round": 1,
+  "url": "http://localhost:8766/",
+  "what": "dialogue page: the trip words (hand-written drafts, local); cut r1 rebuilt: whole-frame timing, colour squeeze removed, grade fitted to Jack's render, flash removed, line tags",
+  "rebuild": "python3 scripts/scene/dialogue-serve.py design/2026-12-01-camping-dialogue-trip; python3 scripts/camping/story-cut-r1.py"
+ },
+ {
+  "at": "2026-12-01T17:43:32+00:00",
+  "stage": "timeline",
+  "round": 3,
+  "url": "http://localhost:8765/t/camping/story/",
+  "what": "cut r2: the 10 new shots animated (Omni 1.2 Flash, 14 clips made, s03r2/s05r3/s09r2 used), loops replaced by slowed shots",
+  "rebuild": "python3 scripts/camping/story-cut-r1.py --out /mnt/d/badcode-videos/camping-story/timeline/cut-r2",
+  "decided": [
+   "I trust you to animate these stills nicely. So let's just jump straight into a final version."
+  ]
  }
 ]

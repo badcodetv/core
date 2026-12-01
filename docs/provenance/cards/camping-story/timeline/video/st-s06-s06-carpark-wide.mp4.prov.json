@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/video/st-s06-s06-carpark-wide.mp4",
+ "made": "2026-12-01T15:36:29+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. An ordinary grey day. The few shoppers walk slowly with their trolleys between the rows. One parked car near the shop pulls out gently. The blue tent's fabric trembles in the wind. Everything else holds still.\n\nSound: wind, a distant trolley rattling, far traffic. No speech, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s06-carpark-wide.jpg",
+ "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s06-carpark-wide.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/story",
+  "key": "s06",
+  "frame": 6,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 5,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T15:33:33.772Z"
+ }
+}

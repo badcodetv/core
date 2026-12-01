@@ -1,0 +1,275 @@
+{
+ "page_title": "Camping Trip Words",
+ "title": "Camping: what Tarquin says in the trip",
+ "about": "Kai, 2026-11-27: the psychedelic sequence at about half its length. In Jack's cut the visions ran 36 s; now 34 s; half is about 18 s. The words are what hold it open: the narrator takes 13 s, Tarquin's plea 19 s. Hand-written drafts (Claude), no ten-writer run. Seconds on current lines are measured; seconds on drafts are estimates from how fast these two voices speak. Nothing here changes the cut until you pick.",
+ "shapes": [],
+ "dialogues": [
+  {
+   "id": "d1",
+   "label": "The plea",
+   "where": "Beat 7 visions, 4:21 to 4:54 in cut r1",
+   "scene": "Camping story film, beat 7",
+   "target": "about 18 s, narrator and Tarquin together",
+   "now_from": "cut r1 (timeline/cut-r1/edl.json)",
+   "now": [
+    {
+     "who": "Narrator",
+     "line": "Tarquin thinks he's pleading his innocence before God. It isn't God. I'd know. It's his conscience. First time they've met.",
+     "s": 13.3,
+     "tags": []
+    },
+    {
+     "who": "Tarquin",
+     "line": "Please.",
+     "s": 1.0,
+     "tags": []
+    },
+    {
+     "who": "Tarquin",
+     "line": "That's not a crime. That's the economy. I did everything right. Good school, good university, good job. And everyone clapped. I didn't crash the bloody market. I just saw it coming. That's not greed. That's foresight.",
+     "s": 17.8,
+     "tags": []
+    }
+   ],
+   "drafts": [
+    {
+     "id": "1A",
+     "name": "Nobody checked",
+     "length": "about 18 s",
+     "total": "~18 s",
+     "bet": "he repeats the opening's own line. The narrator said \"Nobody checks what's inside\"; here he offers it as his defence.",
+     "lines": [
+      {
+       "who": "Narrator",
+       "line": "He thinks he's pleading with God. It isn't God. It's his conscience. First time they've met.",
+       "s": 8,
+       "tags": [
+        "Jack's, shortened"
+       ]
+      },
+      {
+       "who": "Tarquin",
+       "line": "Please. I did everything right. Good school, good job, and everyone clapped.",
+       "s": 5.5,
+       "tags": [
+        "Jack's, shortened"
+       ]
+      },
+      {
+       "who": "Tarquin",
+       "line": "I didn't know what was in them. [beat] Nobody checked.",
+       "s": 4.5,
+       "tags": [
+        "new"
+       ]
+      }
+     ],
+     "notes": [
+      "Fits the new opening, where he is oblivious. The current ending (\"I just saw it coming… foresight\") doesn't: it belongs to the old version where he shorted the crash.",
+      "Needs both voices re-recorded."
+     ]
+    },
+    {
+     "id": "1B",
+     "name": "Jack's words, fewer of them",
+     "length": "about 18 s",
+     "total": "~18 s",
+     "bet": "nothing new is written or recorded; it is cut from the takes we have.",
+     "lines": [
+      {
+       "who": "Narrator",
+       "line": "Tarquin thinks he's pleading his innocence before God. It isn't God. It's his conscience. First time they've met.",
+       "s": 10,
+       "tags": [
+        "Jack's"
+       ]
+      },
+      {
+       "who": "Tarquin",
+       "line": "Please. I did everything right. Good school, good university, good job. And everyone clapped.",
+       "s": 7,
+       "tags": [
+        "Jack's"
+       ]
+      }
+     ],
+     "notes": [
+      "Drops \"I'd know\", a joke that the narrator is a superintelligence.",
+      "Drops \"That's not a crime\": with \"I only wanted to make money\" gone, it has nothing to answer. (The trim I suggested to you in chat today kept it; that was a mistake.)"
+     ]
+    },
+    {
+     "id": "1C",
+     "name": "Who are all these people?",
+     "length": "about 16 s",
+     "total": "~16 s",
+     "bet": "the defence stops because he sees them. It picks up the locksmith line: people losing homes he never thinks about.",
+     "lines": [
+      {
+       "who": "Narrator",
+       "line": "It isn't God. It's his conscience. First time they've met.",
+       "s": 6,
+       "tags": [
+        "Jack's, shortened"
+       ]
+      },
+      {
+       "who": "Tarquin",
+       "line": "Please. I never hurt anybody. I never even met them.",
+       "s": 5.5,
+       "tags": [
+        "Jack's"
+       ]
+      },
+      {
+       "who": "Tarquin",
+       "line": "[small] Who are all these people?",
+       "s": 3,
+       "tags": [
+        "Jack's"
+       ]
+      }
+     ],
+     "notes": [
+      "All words from Jack's 16 Sept script (tarquin-lines.md, second half of the plea), which the file lists as unrendered.",
+      "Lands hardest on a vision with people in it. I have not found one among the trip clips in the cut (fog, trees, snake river, gold river), so it may need a new shot."
+     ]
+    }
+   ],
+   "ranking": []
+  },
+  {
+   "id": "d2",
+   "label": "The kick-in",
+   "where": "Beat 7 retreat, 3:53 to 4:21 in cut r1",
+   "scene": "Camping story film, beat 7",
+   "target": "no cut asked for; 27 s now",
+   "now_from": "cut r1 (timeline/cut-r1/edl.json)",
+   "now": [
+    {
+     "who": "Narrator",
+     "line": "Tarquin, off to do some spiritual work. With drugs, of course.",
+     "s": 5.9,
+     "tags": []
+    },
+    {
+     "who": "Tarquin",
+     "line": "I cannot bloody meditate and I have never sat on a floor before, what am I, a dog? Oh, that's kicked in alright.",
+     "s": 10.0,
+     "tags": []
+    },
+    {
+     "who": "Tarquin",
+     "line": "I can't fucking handle this. I would like to go to bed now, please.",
+     "s": 5.4,
+     "tags": []
+    }
+   ],
+   "drafts": [
+    {
+     "id": "2A",
+     "name": "Light trim",
+     "length": "about 18 s of words",
+     "total": "~18 s",
+     "bet": "keep every joke, lose the line that only sets one up.",
+     "lines": [
+      {
+       "who": "Narrator",
+       "line": "Tarquin, off to do some spiritual work. With drugs, of course.",
+       "s": 5.9,
+       "tags": [
+        "Jack's"
+       ]
+      },
+      {
+       "who": "Tarquin",
+       "line": "I have never sat on a floor before. What am I, a dog?",
+       "s": 4.5,
+       "tags": [
+        "Jack's"
+       ]
+      },
+      {
+       "who": "Tarquin",
+       "line": "Oh, that's kicked in alright.",
+       "s": 2.3,
+       "tags": [
+        "Jack's"
+       ]
+      },
+      {
+       "who": "Tarquin",
+       "line": "I can't fucking handle this. I would like to go to bed now, please.",
+       "s": 5.4,
+       "tags": [
+        "Jack's"
+       ]
+      }
+     ],
+     "notes": [
+      "All from the takes we have."
+     ]
+    },
+    {
+     "id": "2B",
+     "name": "Bone dry",
+     "length": "about 13 s of words",
+     "total": "~13 s",
+     "bet": "three jokes, one line each; the politeness is funnier without the swearing before it.",
+     "lines": [
+      {
+       "who": "Narrator",
+       "line": "Tarquin, off to do some spiritual work. With drugs, of course.",
+       "s": 5.9,
+       "tags": [
+        "Jack's"
+       ]
+      },
+      {
+       "who": "Tarquin",
+       "line": "What am I, a dog?",
+       "s": 1.1,
+       "tags": [
+        "Jack's"
+       ]
+      },
+      {
+       "who": "Tarquin",
+       "line": "Oh, that's kicked in alright.",
+       "s": 2.3,
+       "tags": [
+        "Jack's"
+       ]
+      },
+      {
+       "who": "Tarquin",
+       "line": "I would like to go to bed now, please.",
+       "s": 2.0,
+       "tags": [
+        "Jack's"
+       ]
+      }
+     ],
+     "notes": [
+      "\"What am I, a dog?\" only works if the picture shows him sitting on the floor."
+     ]
+    }
+   ],
+   "ranking": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "text": "What does Tarquin believe he did? The new opening says he was oblivious and helped cause 2008. His current plea says he didn't crash it and saw it coming. Should the plea match the opening?"
+  },
+  {
+   "id": "q2",
+   "text": "Should the narrator's line shrink too? At 13 s it takes most of an 18 s sequence. It is Jack's line, so you may want to ask Jack."
+  },
+  {
+   "id": "q3",
+   "text": "How does the plea end: does he win the argument in his own head, run out of words, or see the people?"
+  }
+ ]
+}

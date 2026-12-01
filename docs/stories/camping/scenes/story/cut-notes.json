@@ -1,6 +1,13 @@
 {
- "round": 2,
+ "round": 3,
  "plan": [
+  {
+   "h": "New in cut r2",
+   "items": [
+    "All 10 new shots are moving clips. The confetti and waking shots were re-made once, the car outside twice.",
+    "No shot plays backwards: the short ones are slowed. The fog shot of Bob and Tarquin runs at about half speed."
+   ]
+  },
   {
    "h": "What's in cut r1 (from your 42 notes)",
    "items": [
@@ -17,21 +24,20 @@
   {
    "h": "Still to come",
    "items": [
-    "11 dark cards with yellow words are new shots still to be made: the City and the NatWest Tower, two trading-floor shots, Tarquin's second angle, the car from outside, the wide car park, Bob looking out at the wank tank, Bob and Tarquin in one frame, and 28 and 67 without the beer.",
-    "The picture is built from Jack's source clips with a light grade towards his render; his own grade and effects come back when it goes into Premiere.",
-    "The trip is shorter but not yet half: the plea still runs nearly whole. Halving it means cutting its words, which you left for next round."
+    "The trip's words (script page, http://localhost:8766/): the visions are still 34 s.",
+    "The ending. Jack's own effects come back when it goes into Premiere."
    ]
   },
   {
    "h": "Your round-1 notes",
    "items": [
-    "Your 42 notes and my answers to each are kept in the repo (feedback/timeline-r1 and cut-notes-r1.json), and stay on the earlier cut's page at /t/camping/story/cut-0-synced/ on the online page. They're left off this page because every moment moved."
+    "Your 42 notes and my answers are in the repo (feedback/timeline-r1 and cut-notes-r1.json). They are left off this page because every moment moved."
    ]
   },
   {
    "h": "You decide",
    "items": [
-    "Note this cut as usual: words, voices, timing. Then I make the 11 new shots for you to pick."
+    "Note this cut as usual."
    ]
   }
  ],

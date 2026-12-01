@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/video/st-s05-s05-car-outside.mp4",
+ "made": "2026-12-01T15:40:17+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The car stands waiting in the road with its engine running, held in place. Rain falls through the orange streetlight and the headlights glow in it. The windscreen wiper sweeps. Behind the side window the dark shape of the driver slowly turns his head towards the pavement. Rain drips from the edge of the bus shelter.\n\nSound: steady rain, an idling engine, a wiper. No speech, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s05-car-outside.jpg",
+ "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s05-car-outside.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/story",
+  "key": "s05",
+  "frame": 5,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 10,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T15:33:02.339Z"
+ }
+}

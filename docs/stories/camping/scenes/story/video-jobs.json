@@ -1,0 +1,130 @@
+{
+ "extra": [
+  {
+   "key": "s01",
+   "n": 1,
+   "still": "s01-city-tower",
+   "duration": 5,
+   "character": null,
+   "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+   "motion": "One continuous shot. The camera glides slowly and steadily forward through the air towards the dark tower, which grows in the middle of the frame while the dome slides out at the lower left. The buildings hold their shape. Thin cloud drifts over the far roofs.\n\nSound: high wind, the city's low hum far below. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s02",
+   "n": 2,
+   "still": "s02-floor-desk",
+   "duration": 10,
+   "character": null,
+   "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+   "motion": "The camera does not move. One continuous shot. The man standing over the desks stays planted on the desk and roars with joy, pumping the telephone handset above his head so the coiled cord swings. The man on the left stares up at him, then starts to laugh. The man on the right grins and keeps talking into his phone. People far behind keep working.\n\nSound: a roaring trading floor, phones ringing. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s03",
+   "n": 3,
+   "still": "s03-floor-confetti",
+   "duration": 10,
+   "character": null,
+   "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+   "motion": "The camera does not move. One continuous shot. The laughing man keeps his arms up and shakes with laughter, head tipped back. The paper scraps drift down around him and settle on his shoulders. The colleague beside him slaps the desk with his open palm and laughs. People far behind stay on their phones.\n\nSound: laughter, a palm slapping a desk, a busy trading floor. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s04",
+   "n": 4,
+   "still": "s04-car-angle",
+   "duration": 5,
+   "character": null,
+   "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+   "motion": "The camera does not move. One continuous shot. The man drives with both hands on the wheel, his mouth closed. His eyes flick sideways to the window for a moment, then return to the road, and his brow tightens. Orange streetlights slide past outside and their light moves across his face.\n\nSound: tyres on a wet road, a quiet engine. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s05",
+   "n": 5,
+   "still": "s05-car-outside",
+   "duration": 10,
+   "character": null,
+   "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+   "motion": "The camera does not move. One continuous shot. The car stands waiting in the road with its engine running, held in place. Rain falls through the orange streetlight and the headlights glow in it. The windscreen wiper sweeps. Behind the side window the dark shape of the driver slowly turns his head towards the pavement. Rain drips from the edge of the bus shelter.\n\nSound: steady rain, an idling engine, a wiper. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s06",
+   "n": 6,
+   "still": "s06-carpark-wide",
+   "duration": 5,
+   "character": null,
+   "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+   "motion": "The camera does not move. One continuous shot. An ordinary grey day. The few shoppers walk slowly with their trolleys between the rows. One parked car near the shop pulls out gently. The blue tent's fabric trembles in the wind. Everything else holds still.\n\nSound: wind, a distant trolley rattling, far traffic. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s07",
+   "n": 7,
+   "still": "s07-bob-tent",
+   "duration": 9,
+   "character": null,
+   "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+   "motion": "The camera does not move. One continuous shot. The man in the woollen hat sits looking out at the car, mouth closed, breathing slowly. After a while he lowers his eyes and his shoulders sink. The tent fabric stirs in the wind. Rain runs down the side of the car, which stays parked.\n\nSound: rain on tent fabric, wind. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s08",
+   "n": 8,
+   "still": "s08-aerial-two",
+   "duration": 4,
+   "character": null,
+   "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+   "motion": "The camera does not move. One continuous shot. The standing man looks down at the man sitting at the tent's mouth. The sitting man slowly lifts his head to look up at him. Neither man steps. Light rain makes rings on the wet tarmac and the red tail lights shimmer in it.\n\nSound: light rain, distant traffic. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s09",
+   "n": 9,
+   "still": "s09-wake-pov",
+   "duration": 5,
+   "character": null,
+   "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+   "motion": "The camera does not move. One continuous shot. Seen through the eyes of a man waking in the tent: his hand clenches the quilt hard and jerks it upward in fright, and the knees under it draw in. Outside, the flames in the barrel leap and rain falls. The hooded figure by the fire stays standing with its back to us.\n\nSound: a sharp frightened breath, rain on the tent, fire crackling. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s10",
+   "n": 10,
+   "still": "s10-tent-sit",
+   "duration": 4,
+   "character": null,
+   "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+   "motion": "The camera does not move. One continuous shot. The man in the tent clutches the blanket to his chest with both hands, breathing hard, eyes wide, and looks from side to side. The firelight flickers over the tent wall. The tall shadow on the tent wall stays still. Rain falls.\n\nSound: fast frightened breathing, fire crackling, rain. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s03r2",
+   "n": 3,
+   "still": "s03-floor-confetti",
+   "duration": 10,
+   "character": null,
+   "why": "take 1: energy died after 5 s, paper vanished in the air",
+   "motion": "The camera does not move. One continuous shot. The man keeps both arms raised the whole time, rocking with laughter at the ceiling. A steady snow of small paper scraps keeps falling past him from above the frame and drops out of the bottom. The colleague beside him keeps one hand on the desk and laughs.\n\nSound: laughter, a busy trading floor. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s05r2",
+   "n": 5,
+   "still": "s05-car-outside",
+   "duration": 10,
+   "character": null,
+   "why": "take 1: headlights turned from gold to white; story rule is gold headlights; wiper left the screen",
+   "motion": "The camera does not move. One continuous shot. Night rain falls steadily on the empty street. The black car waits, fixed in place, its headlights a constant warm gold from first to last. Raindrops ring in the puddles and run off the bus shelter roof. Thin exhaust vapour drifts behind the car.\n\nSound: steady rain, an idling engine. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s09r2",
+   "n": 9,
+   "still": "s09-wake-pov",
+   "duration": 5,
+   "character": null,
+   "why": "take 1: bare knees came up like two bald heads",
+   "motion": "The camera does not move. One continuous shot. The hand grips the quilt tighter, knuckles whitening, and trembles with each fast breath. The legs stay flat and covered under the bedding. Outside, the flames in the barrel leap and rain falls. The hooded figure by the fire stays standing.\n\nSound: a sharp frightened breath, rain on the tent, fire crackling. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s05r3",
+   "n": 5,
+   "still": "s05-car-outside",
+   "duration": 10,
+   "character": null,
+   "why": "take 2: exhaust puffed out of the front of the car and the headlights flickered",
+   "motion": "The camera does not move. One continuous shot. Rain falls through the orange streetlight. The parked car and its lights stay exactly as they are, lit the same warm gold throughout. Raindrops ring in the puddles on the pavement and the orange reflections ripple.\n\nSound: steady rain. No speech, no music.\n\nThanks."
+  }
+ ]
+}

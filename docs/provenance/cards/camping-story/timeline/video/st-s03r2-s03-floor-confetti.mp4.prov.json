@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/video/st-s03r2-s03-floor-confetti.mp4",
+ "made": "2026-12-01T17:10:51+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The man keeps both arms raised the whole time, rocking with laughter at the ceiling. A steady snow of small paper scraps keeps falling past him from above the frame and drops out of the bottom. The colleague beside him keeps one hand on the desk and laughs.\n\nSound: laughter, a busy trading floor. No speech, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s03-floor-confetti.jpg",
+ "why": "take 1: energy died after 5 s, paper vanished in the air",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s03-floor-confetti.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/story",
+  "key": "s03r2",
+  "frame": 3,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 10,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T17:09:06.974Z"
+ }
+}

@@ -11,7 +11,7 @@ crash's cost landed on the wrong man, and it is coming for the other one too. Tw
 film and a music video. **Don't carry one part's look or sound into the other.**
 
 ## Parts
-- **Story film** — `scenes/story/` — Jack's cut, Premiere `0 synced` (Kai: the latest). Timeline page https://claude.ai/artifact/4Haz6YZqwWsCAJSMv5dyAE. Open: Tarquin's ending (he may wake as a banker with a changed mission; which film and what happens to beats 10–12 not said).
+- **Story film** — `scenes/story/` — ▶ 2026-12-01: animated cut **r2** on the local timeline http://localhost:8765/t/camping/story/ (`scripts/camping/story-cut-r1.py --out …/cut-r2`), not in Premiere yet; trip words on the script page (`design/2026-12-01-camping-dialogue-trip`). Before that: Jack's cut, Premiere `0 synced` (Kai: the latest). Timeline page https://claude.ai/artifact/4Haz6YZqwWsCAJSMv5dyAE. Open: Tarquin's ending (he may wake as a banker with a changed mission; which film and what happens to beats 10–12 not said).
 - **Music video** — ▶ 2026-12-01: **new song** `camping-v2.mpeg` (201.6 s); **DONE, Kai 2026-12-01 ("Literally perfect, no changes")**: `cut-v2-r3` (Kai's rules and state: `mv-song3/edit-plan.md`; `cut-v2-r1` = the plain re-time) on the local timeline http://localhost:8765/t/camping/music-video/ (`scenes/music-video/`, `mv-song3/`); remake previews with `python3 scripts/camping/mv-rebuild.py r3` (also `r2`, `r1`, `beat9`); upload file made by `mv-master.py` (`master/`), on YouTube private https://youtu.be/KhGLjvpDpYk. Not in Premiere. Before that — `mv-song2/` (with `mv-balaclava/`, `mv-action/`, `mv-r10/`) — Premiere `camping song 2 beat 9`, built, awaiting Jack. Timeline page https://claude.ai/artifact/WbEmR8LxhyoT4LSjL1nbjM
 
 ## Story film

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/video/st-s02-s02-floor-desk.mp4",
+ "made": "2026-12-01T15:38:19+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The man standing over the desks stays planted on the desk and roars with joy, pumping the telephone handset above his head so the coiled cord swings. The man on the left stares up at him, then starts to laugh. The man on the right grins and keeps talking into his phone. People far behind keep working.\n\nSound: a roaring trading floor, phones ringing. No speech, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s02-floor-desk.jpg",
+ "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s02-floor-desk.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/story",
+  "key": "s02",
+  "frame": 2,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 10,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T15:32:46.210Z"
+ }
+}

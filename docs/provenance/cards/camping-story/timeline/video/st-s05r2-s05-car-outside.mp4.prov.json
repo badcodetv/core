@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/video/st-s05r2-s05-car-outside.mp4",
+ "made": "2026-12-01T17:12:29+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. Night rain falls steadily on the empty street. The black car waits, fixed in place, its headlights a constant warm gold from first to last. Raindrops ring in the puddles and run off the bus shelter roof. Thin exhaust vapour drifts behind the car.\n\nSound: steady rain, an idling engine. No speech, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s05-car-outside.jpg",
+ "why": "take 1: headlights turned from gold to white; story rule is gold headlights; wiper left the screen",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s05-car-outside.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/story",
+  "key": "s05r2",
+  "frame": 5,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 10,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T17:09:20.446Z"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/video/st-s04-s04-car-angle.mp4",
+ "made": "2026-12-01T15:43:13+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The man drives with both hands on the wheel, his mouth closed. His eyes flick sideways to the window for a moment, then return to the road, and his brow tightens. Orange streetlights slide past outside and their light moves across his face.\n\nSound: tyres on a wet road, a quiet engine. No speech, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s04-car-angle.jpg",
+ "why": "Kai 2026-12-01: \"I trust you to animate these stills nicely\"",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s04-car-angle.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/story",
+  "key": "s04",
+  "frame": 4,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 5,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T15:33:05.329Z"
+ }
+}

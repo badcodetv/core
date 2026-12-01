@@ -6,8 +6,8 @@
 
 With --render (use it whenever the page plays a render): hears the render itself, so every word is timed to the
 video Kai watches, and gives each word to the voice-track clip it falls in. Without it: plays each clip's own
-file from inPoint to outPoint. 🔴 That goes wrong when a voice file was re-recorded after the cut (Camping,
-2026-11-27: words up to ~5 s out, and clips that came back silent), so prefer --render. Each sentence is a
+file from inPoint to outPoint. 🔴 That goes wrong when the voice in-points in a Premiere dump don't match the files (Camping,
+2026-11-27: words up to ~5 s out, and clips that came back silent; cause not known), so prefer --render. Each sentence is a
 line at its time in the cut. Who speaks comes from the clip's file path (a folder or file named after
 the character, e.g. narration/tarquin/3.wav, narration/bob 2.wav, narration/nell-kore-narrator/1.wav).
 
