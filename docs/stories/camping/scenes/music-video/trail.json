@@ -1,0 +1,37 @@
+[
+ {
+  "at": "2026-12-01T10:10:21+00:00",
+  "stage": "timeline",
+  "round": 1,
+  "url": "http://localhost:8765/t/camping/music-video/",
+  "what": "camping song 2 beat 9 re-timed onto camping-v2.mpeg, best effort (lyric words + drops + beat grid)",
+  "rebuild": "see scene.json cut.script and note"
+ },
+ {
+  "at": "2026-12-01T15:03:31+00:00",
+  "stage": "timeline",
+  "round": 2,
+  "url": "http://localhost:8765/t/camping/music-video/",
+  "what": "rule-built edit r2 (edit2.py)",
+  "rebuild": "scene.json cut.script"
+ },
+ {
+  "at": "2026-12-01T15:58:16+00:00",
+  "stage": "timeline",
+  "round": 3,
+  "url": "http://localhost:8765/t/camping/music-video/",
+  "what": "r3: Kai's 18 notes on r2, cuts moved to kick drums (edit3.py, merge.py)",
+  "rebuild": "scene.json cut.script"
+ },
+ {
+  "at": "2026-12-01T16:58:56+00:00",
+  "stage": "timeline",
+  "round": 3,
+  "url": "http://localhost:8765/t/camping/music-video/",
+  "what": "r3 signed off",
+  "rebuild": "python3 scripts/camping/mv-rebuild.py r3",
+  "decided": [
+   "Kai: literally perfect, no changes"
+  ]
+ }
+]

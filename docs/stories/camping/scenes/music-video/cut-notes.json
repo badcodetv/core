@@ -1,0 +1,60 @@
+{
+ "round": 3,
+ "hide_record": true,
+ "plan": [
+  {
+   "h": "Round 3: cuts on the beat",
+   "items": [
+    "The fault: r2's cuts snapped to any drum sound. Only 25 of 84 verse cuts landed on a kick drum.",
+    "Now 67 of 90 do. The rest sit where the drums stop, and follow words or gaps.",
+    "Measured, not heard: please judge the feel."
+   ]
+  },
+  {
+   "h": "Done",
+   "items": [
+    "Kai, 2026-12-01: \"Literally perfect, no changes\". The wine bottle stays as the still with a push-in."
+   ]
+  }
+ ],
+ "replies": {
+  "at186": "Done. 7.2 to 10.9 s is now a fast-cut build like the one before it, quickening to the kick where the masked man comes in.",
+  "at237": "Done: that shot is out. I also took that same stadium shot out of the choruses, as it's the same crowd.",
+  "at260": "Done. Bob running is out, a mixed crowd shot is in. The masked man now lands on the kick at 10.87 s (was 11.36), just before his first word.",
+  "at384": "Done. It was one stray frame of Bob at his tent. I checked the whole cut for others: one more (M3, 1:45) is gone too.",
+  "at505": "Done. Masked man shorter, PLEASE HELP now sits on \"I'm just poor\" just before, and Waitrose starts on \"you keep on walking\" (19.32 s, was 19.88).",
+  "at939": "Done. Swapped for him coming in through the doors, walking forwards.",
+  "at1120": "Done. The gutter shot is out: Bob, hands on his head, under a second, on \"insane\".",
+  "at1232": "Done. The gate is out: Bob hammering in the tent peg.",
+  "at1626": "Done. Swapped for the rave under the bridge. I also removed the other shot from that same clip at 2:19.",
+  "at1693": "Done. Those seconds of the clip are out everywhere; only its mixed opening seconds are used.",
+  "at1881": "Done. The cardboard is out: a shouting face, then faster and faster crowd cuts on the drum fill into Tarquin.",
+  "at2448": "Done. Helicopter out: Tarquin on the treadmill, on the phone, on \"I work hard\".",
+  "at2760": "Done. Speedboat out: Tarquin raising a cocktail on the beach on \"you could have plenty\".",
+  "at3471": "Done. Skip out: Tarquin throwing money off the balcony.",
+  "at3599": "Done from existing clips. Bob and gaffer-tape man, then Tarquin and tweed man, cut back and forth; each real man then dissolves into his mask with the heads lined up. Say if you want more or longer.",
+  "at3712": "New still made: downing red wine from the bottle in a cheap pizza place. In the cut now as a still with a push-in (two takes in D:/badcode-videos/camping-music/r3-shots). Pick one and I'll animate it.",
+  "at3815": "Done. AI screens first, then both of them land together on 152.27 s. No shot before it shows both masked men.",
+  "at4216": "Done. Swapped for the grey, gritty tent city outside Waitrose that we already had."
+ },
+ "kai_round2": {
+  "at4216": "I think this shot just looks a bit too cartoony, uh, can we recut it with a bit more of a gritty film? Thank you.",
+  "at3471": "This shot of him throwing this chair in the skip doesn't make sense, can we please use a different shot, thank you.",
+  "at2760": "Equally, this shot of him in a speedboat, let's just use a different shot of Tarkin, please.",
+  "at1693": "This crowd suffers from a lack of diversity.",
+  "at237": "I think this crowd suffers from a lack of diversity. I think we should cut this scene out because it's just too many white people.",
+  "at1626": "This shot looks really weird. It looks like there's a big version of him stood behind a little version of him. Can we recut this? Maybe let's just use a completely different shot, please.",
+  "at186": "I think we should use the same quick cut mechanism we used just now, and the build up to where Bob starts wrapping.",
+  "at384": "There's a very, very quick split-second flash of another frame before we cut in here. Let's remove that.",
+  "at939": "He's walking backwards through the door here.",
+  "at505": "The timing here is slightly off, it feels like we should have the, you keep on walking through the waitress door in a bit earlier, and possibly the balaclava guy wrapped a bit too long and we should shift the please help sign to just before there, thank you.",
+  "at3712": "I think we need to recut Tarquin drinking, like, maybe lots of wine, so this could be a play on his Chateau Neuf Dupat, but he's sort of, like, downing it from the bottle would be better than this shot, so he could still be in a restaurant of some kind, but maybe a less good restaurant, like a Pizza Express or something, and he should be drinking, like, out of the bottle.",
+  "at3599": "So, I really think we need to lean hard into cutting between Bob and the gaffer tape balaclava, and then Tarquin and the tweed balaclava, and then merging the two together. This is our real chance to get that integration of the two characters, or the four characters into two on the screen, especially as we build up to then where they're both wrapping together.",
+  "at1120": "It feels like this shots. This is this shot is on the screen for too long And also it kind of is a bit I'm gonna try to say Anticlimactic to the build-up",
+  "at260": "I think we should not have Bob running away, and also it cuts in just a bit too late. So it's a bit out of context of Bob running away just before we cut into the balaclava wrapping. And also, yeah, like I say, it's just too late, the balaclava cut. So let's swap Bob for another crowd shot.",
+  "at1232": "This is a bit of a weird shot to have here. Let's not use this issue something else, please",
+  "at3815": "This drop here needs to be the previous scene where they're both singing together, and that's the first time we should see them both singing together. So maybe we just switch these screens with the scene before. If we switch the order then it feels like it's going the right way round. Because seeing them both wrapped together, it's the first time we've seen it and it's a big drop.",
+  "at1881": "If there's that we should use a more exciting clip than Bob stamping on cardboard here because it's like the build-up to the Tarquin's intro",
+  "at2448": "I'm not convinced by this shot of Tarquin like getting out of a helicopter. It's a bit too action movie. Can we use a different one? Please? Thank you"
+ }
+}

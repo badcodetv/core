@@ -245,6 +245,13 @@
    "fail_if": "a distracting extra thing",
    "fix": "leave it out of the prompt or name the clear space; re-roll",
    "source": "'the trolley with the clothes needs to go away', 'remove the bubbles'"
+  },
+  {
+   "id": "crowd-diversity",
+   "q": "If there is a crowd, are the visible faces nearly all white?",
+   "fail_if": "a crowd with little or no mix of ethnicities",
+   "fix": "name a mixed London crowd (Black, South Asian, East Asian and white faces, all ages); re-roll",
+   "source": "Kai 2026-12-01: 'This crowd suffers from a lack of diversity'"
   }
  ],
  "clip": [
@@ -506,6 +513,13 @@
    "fail_if": "a frozen tail",
    "fix": "a longer clip or a cutaway",
    "source": "'we just sort of paused it'"
+  },
+  {
+   "id": "walking-backwards",
+   "q": "Does anyone walk backwards (moving away from the way they face) when they should walk forwards?",
+   "fail_if": "a person gliding or walking backwards",
+   "fix": "re-roll, naming the direction of travel",
+   "source": "Kai 2026-12-01: 'He's walking backwards through the door here'"
   }
  ]
 }

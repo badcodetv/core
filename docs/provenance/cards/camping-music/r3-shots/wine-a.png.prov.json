@@ -1,0 +1,23 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/r3-shots/wine-a.png",
+ "made": "2026-12-01T15:46:33.163Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_edit_image",
+ "prompt": "Using the man in the provided image as the only character reference (same face, same short dark hair, same dark leather jacket over a grey T-shirt), make a completely new photograph. A cheap high-street pizza restaurant late at night, nearly empty: marble-effect tables, a half-eaten pizza on a plate in front of him, two empty dark green red-wine bottles on the table. He sits alone, slumped side-on at the table, head thrown right back, downing red wine straight from a dark green wine bottle gripped in one fist, the bottle tipped almost vertical at his lips, a thread of red wine running down his chin onto the T-shirt. His eyes are shut. In the blurred background one tired young waiter stacks chairs. Harsh overhead strip and pendant light, cold rain on the dark window, muted colour, fine 35mm grain, a documentary press photograph, 50mm lens at table height, his head and the bottle filling the right half of the frame. Plain bottles with blank cream labels. No readable text, no logos, no signs. Compose for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "parent": "/mnt/d/badcode-videos/camping-music/r3-shots/tarquin-ref.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/camping-music/r3-shots/tarquin-ref.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "8ae90357-1be2-4a78-bbfe-c3c64538571f"
+}

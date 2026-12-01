@@ -1,0 +1,3602 @@
+[
+{
+"sec": "verse 1",
+"line": 0,
+"who": "bob",
+"w": "Once",
+"t": 11.3,
+"e": 11.561,
+"p": 0.9
+},
+{
+"sec": "verse 1",
+"line": 0,
+"who": "bob",
+"w": "again",
+"t": 11.621,
+"e": 11.901,
+"p": 0.95
+},
+{
+"sec": "verse 1",
+"line": 0,
+"who": "bob",
+"w": "and",
+"t": 11.961,
+"e": 12.061,
+"p": 0.66
+},
+{
+"sec": "verse 1",
+"line": 0,
+"who": "bob",
+"w": "you're",
+"t": 12.081,
+"e": 12.241,
+"p": 0.58
+},
+{
+"sec": "verse 1",
+"line": 0,
+"who": "bob",
+"w": "catching",
+"t": 12.241,
+"e": 12.761,
+"p": 0.52
+},
+{
+"sec": "verse 1",
+"line": 0,
+"who": "bob",
+"w": "my",
+"t": 12.781,
+"e": 13.001,
+"p": 0.98
+},
+{
+"sec": "verse 1",
+"line": 0,
+"who": "bob",
+"w": "eye",
+"t": 13.181,
+"e": 13.461,
+"p": 0.61
+},
+{
+"sec": "verse 1",
+"line": 1,
+"who": "bob",
+"w": "and",
+"t": 13.501,
+"e": 13.622,
+"p": 0.7
+},
+{
+"sec": "verse 1",
+"line": 1,
+"who": "bob",
+"w": "you're",
+"t": 13.642,
+"e": 13.802,
+"p": 0.54
+},
+{
+"sec": "verse 1",
+"line": 1,
+"who": "bob",
+"w": "looking",
+"t": 13.802,
+"e": 14.122,
+"p": 0.84
+},
+{
+"sec": "verse 1",
+"line": 1,
+"who": "bob",
+"w": "to",
+"t": 14.142,
+"e": 14.222,
+"p": 0.98
+},
+{
+"sec": "verse 1",
+"line": 1,
+"who": "bob",
+"w": "the",
+"t": 14.302,
+"e": 14.362,
+"p": 0.11
+},
+{
+"sec": "verse 1",
+"line": 1,
+"who": "bob",
+"w": "side",
+"t": 14.502,
+"e": 14.882,
+"p": 0.94
+},
+{
+"sec": "verse 1",
+"line": 1,
+"who": "bob",
+"w": "in",
+"t": 14.902,
+"e": 14.982,
+"p": 0.53
+},
+{
+"sec": "verse 1",
+"line": 1,
+"who": "bob",
+"w": "shame",
+"t": 15.142,
+"e": 15.502,
+"p": 0.68
+},
+{
+"sec": "verse 1",
+"line": 1,
+"who": "bob",
+"w": "but",
+"t": 15.522,
+"e": 15.722,
+"p": 0.32
+},
+{
+"sec": "verse 1",
+"line": 1,
+"who": "bob",
+"w": "why",
+"t": 15.843,
+"e": 16.143,
+"p": 0.61
+},
+{
+"sec": "verse 1",
+"line": 2,
+"who": "bob",
+"w": "now",
+"t": 16.243,
+"e": 16.423,
+"p": 0.43
+},
+{
+"sec": "verse 1",
+"line": 2,
+"who": "bob",
+"w": "let",
+"t": 16.543,
+"e": 16.683,
+"p": 0.99
+},
+{
+"sec": "verse 1",
+"line": 2,
+"who": "bob",
+"w": "me",
+"t": 16.743,
+"e": 16.803,
+"p": 0.98
+},
+{
+"sec": "verse 1",
+"line": 2,
+"who": "bob",
+"w": "explain",
+"t": 16.923,
+"e": 17.563,
+"p": 0.99
+},
+{
+"sec": "verse 1",
+"line": 2,
+"who": "bob",
+"w": "how",
+"t": 17.623,
+"e": 17.783,
+"p": 0.8
+},
+{
+"sec": "verse 1",
+"line": 2,
+"who": "bob",
+"w": "I'm",
+"t": 17.883,
+"e": 18.023,
+"p": 0.41
+},
+{
+"sec": "verse 1",
+"line": 2,
+"who": "bob",
+"w": "just",
+"t": 18.104,
+"e": 18.324,
+"p": 0.72
+},
+{
+"sec": "verse 1",
+"line": 2,
+"who": "bob",
+"w": "poor",
+"t": 18.404,
+"e": 18.724,
+"p": 0.08
+},
+{
+"sec": "verse 1",
+"line": 3,
+"who": "bob",
+"w": "you",
+"t": 19.344,
+"e": 19.444,
+"p": 0.22
+},
+{
+"sec": "verse 1",
+"line": 3,
+"who": "bob",
+"w": "keep",
+"t": 19.444,
+"e": 19.544,
+"p": 0.02
+},
+{
+"sec": "verse 1",
+"line": 3,
+"who": "bob",
+"w": "on",
+"t": 19.604,
+"e": 19.764,
+"p": 0.17
+},
+{
+"sec": "verse 1",
+"line": 3,
+"who": "bob",
+"w": "walking",
+"t": 19.864,
+"e": 20.285,
+"p": 0.17
+},
+{
+"sec": "verse 1",
+"line": 3,
+"who": "bob",
+"w": "through",
+"t": 20.325,
+"e": 20.525,
+"p": 0.02
+},
+{
+"sec": "verse 1",
+"line": 3,
+"who": "bob",
+"w": "that",
+"t": 20.525,
+"e": 20.665,
+"p": 0.07
+},
+{
+"sec": "verse 1",
+"line": 3,
+"who": "bob",
+"w": "Waitrose",
+"t": 20.725,
+"e": 21.325,
+"p": 0.07
+},
+{
+"sec": "verse 1",
+"line": 3,
+"who": "bob",
+"w": "door",
+"t": 21.385,
+"e": 21.605,
+"p": 0.12
+},
+{
+"sec": "verse 1",
+"line": 4,
+"who": "bob",
+"w": "presenting",
+"t": 21.985,
+"e": 22.465,
+"p": 0.86
+},
+{
+"sec": "verse 1",
+"line": 4,
+"who": "bob",
+"w": "yourself",
+"t": 22.485,
+"e": 22.966,
+"p": 0.83
+},
+{
+"sec": "verse 1",
+"line": 4,
+"who": "bob",
+"w": "with",
+"t": 23.026,
+"e": 23.166,
+"p": 0.96
+},
+{
+"sec": "verse 1",
+"line": 4,
+"who": "bob",
+"w": "your",
+"t": 23.206,
+"e": 23.366,
+"p": 0.54
+},
+{
+"sec": "verse 1",
+"line": 4,
+"who": "bob",
+"w": "shiny",
+"t": 23.466,
+"e": 23.906,
+"p": 0.76
+},
+{
+"sec": "verse 1",
+"line": 4,
+"who": "bob",
+"w": "teeth",
+"t": 24.006,
+"e": 24.306,
+"p": 0.54
+},
+{
+"sec": "verse 1",
+"line": 5,
+"who": "bob",
+"w": "fucking",
+"t": 24.386,
+"e": 24.787,
+"p": 0.51
+},
+{
+"sec": "verse 1",
+"line": 5,
+"who": "bob",
+"w": "sense",
+"t": 24.907,
+"e": 25.247,
+"p": 0.86
+},
+{
+"sec": "verse 1",
+"line": 5,
+"who": "bob",
+"w": "of",
+"t": 25.307,
+"e": 25.387,
+"p": 0.92
+},
+{
+"sec": "verse 1",
+"line": 5,
+"who": "bob",
+"w": "entitlement",
+"t": 25.447,
+"e": 26.087,
+"p": 0.51
+},
+{
+"sec": "verse 1",
+"line": 5,
+"who": "bob",
+"w": "and",
+"t": 26.107,
+"e": 26.167,
+"p": 0.18
+},
+{
+"sec": "verse 1",
+"line": 5,
+"who": "bob",
+"w": "self",
+"t": 26.267,
+"e": 26.527,
+"p": 0.96
+},
+{
+"sec": "verse 1",
+"line": 5,
+"who": "bob",
+"w": "belief",
+"t": 26.627,
+"e": 27.048,
+"p": 0.66
+},
+{
+"sec": "verse 1",
+"line": 6,
+"who": "bob",
+"w": "I",
+"t": 27.588,
+"e": 27.608,
+"p": 0.67
+},
+{
+"sec": "verse 1",
+"line": 6,
+"who": "bob",
+"w": "get",
+"t": 27.648,
+"e": 27.868,
+"p": 0.04
+},
+{
+"sec": "verse 1",
+"line": 6,
+"who": "bob",
+"w": "that",
+"t": 27.888,
+"e": 28.048,
+"p": 0.36
+},
+{
+"sec": "verse 1",
+"line": 6,
+"who": "bob",
+"w": "you",
+"t": 28.148,
+"e": 28.268,
+"p": 0.87
+},
+{
+"sec": "verse 1",
+"line": 6,
+"who": "bob",
+"w": "think",
+"t": 28.368,
+"e": 28.588,
+"p": 0.52
+},
+{
+"sec": "verse 1",
+"line": 6,
+"who": "bob",
+"w": "your",
+"t": 28.648,
+"e": 28.768,
+"p": 0.64
+},
+{
+"sec": "verse 1",
+"line": 6,
+"who": "bob",
+"w": "deals",
+"t": 28.848,
+"e": 29.168,
+"p": 0.72
+},
+{
+"sec": "verse 1",
+"line": 6,
+"who": "bob",
+"w": "are",
+"t": 29.208,
+"e": 29.309,
+"p": 0.28
+},
+{
+"sec": "verse 1",
+"line": 6,
+"who": "bob",
+"w": "slick",
+"t": 29.349,
+"e": 29.689,
+"p": 0.95
+},
+{
+"sec": "verse 1",
+"line": 7,
+"who": "bob",
+"w": "but",
+"t": 30.089,
+"e": 30.209,
+"p": 0.03
+},
+{
+"sec": "verse 1",
+"line": 7,
+"who": "bob",
+"w": "I",
+"t": 30.309,
+"e": 30.329,
+"p": 0.03
+},
+{
+"sec": "verse 1",
+"line": 7,
+"who": "bob",
+"w": "bet",
+"t": 30.409,
+"e": 30.549,
+"p": 0.14
+},
+{
+"sec": "verse 1",
+"line": 7,
+"who": "bob",
+"w": "that",
+"t": 30.609,
+"e": 30.709,
+"p": 0.31
+},
+{
+"sec": "verse 1",
+"line": 7,
+"who": "bob",
+"w": "you",
+"t": 30.769,
+"e": 30.869,
+"p": 0.88
+},
+{
+"sec": "verse 1",
+"line": 7,
+"who": "bob",
+"w": "paid",
+"t": 30.929,
+"e": 31.209,
+"p": 0.8
+},
+{
+"sec": "verse 1",
+"line": 7,
+"who": "bob",
+"w": "for",
+"t": 31.269,
+"e": 31.369,
+"p": 0.6
+},
+{
+"sec": "verse 1",
+"line": 7,
+"who": "bob",
+"w": "your",
+"t": 31.429,
+"e": 31.57,
+"p": 0.5
+},
+{
+"sec": "verse 1",
+"line": 7,
+"who": "bob",
+"w": "wheels",
+"t": 31.63,
+"e": 31.97,
+"p": 0.46
+},
+{
+"sec": "verse 1",
+"line": 7,
+"who": "bob",
+"w": "on",
+"t": 32.05,
+"e": 32.17,
+"p": 0.77
+},
+{
+"sec": "verse 1",
+"line": 7,
+"who": "bob",
+"w": "tick",
+"t": 32.29,
+"e": 32.61,
+"p": 0.41
+},
+{
+"sec": "verse 1",
+"line": 8,
+"who": "bob",
+"w": "cash",
+"t": 32.87,
+"e": 33.51,
+"p": 0.02
+},
+{
+"sec": "verse 1",
+"line": 8,
+"who": "bob",
+"w": "from",
+"t": 33.51,
+"e": 33.69,
+"p": 0.01
+},
+{
+"sec": "verse 1",
+"line": 8,
+"who": "bob",
+"w": "the",
+"t": 33.71,
+"e": 33.791,
+"p": 0.0
+},
+{
+"sec": "verse 1",
+"line": 8,
+"who": "bob",
+"w": "bank",
+"t": 33.911,
+"e": 34.111,
+"p": 0.06
+},
+{
+"sec": "verse 1",
+"line": 8,
+"who": "bob",
+"w": "for",
+"t": 34.191,
+"e": 34.331,
+"p": 0.02
+},
+{
+"sec": "verse 1",
+"line": 8,
+"who": "bob",
+"w": "your",
+"t": 34.391,
+"e": 34.511,
+"p": 0.02
+},
+{
+"sec": "verse 1",
+"line": 8,
+"who": "bob",
+"w": "wank",
+"t": 34.611,
+"e": 34.871,
+"p": 0.04
+},
+{
+"sec": "verse 1",
+"line": 8,
+"who": "bob",
+"w": "tank",
+"t": 35.051,
+"e": 35.291,
+"p": 0.03
+},
+{
+"sec": "verse 1",
+"line": 9,
+"who": "bob",
+"w": "four",
+"t": 35.571,
+"e": 35.811,
+"p": 0.05
+},
+{
+"sec": "verse 1",
+"line": 9,
+"who": "bob",
+"w": "tonnes",
+"t": 35.891,
+"e": 36.272,
+"p": 0.08
+},
+{
+"sec": "verse 1",
+"line": 9,
+"who": "bob",
+"w": "of",
+"t": 36.312,
+"e": 36.392,
+"p": 0.0
+},
+{
+"sec": "verse 1",
+"line": 9,
+"who": "bob",
+"w": "steel",
+"t": 36.432,
+"e": 36.732,
+"p": 0.02
+},
+{
+"sec": "verse 1",
+"line": 9,
+"who": "bob",
+"w": "just",
+"t": 36.792,
+"e": 36.912,
+"p": 0.01
+},
+{
+"sec": "verse 1",
+"line": 9,
+"who": "bob",
+"w": "to",
+"t": 36.932,
+"e": 36.972,
+"p": 0.0
+},
+{
+"sec": "verse 1",
+"line": 9,
+"who": "bob",
+"w": "get",
+"t": 37.012,
+"e": 37.172,
+"p": 0.0
+},
+{
+"sec": "verse 1",
+"line": 9,
+"who": "bob",
+"w": "a",
+"t": 37.212,
+"e": 37.232,
+"p": 0.49
+},
+{
+"sec": "verse 1",
+"line": 9,
+"who": "bob",
+"w": "meal",
+"t": 37.332,
+"e": 37.592,
+"p": 0.3
+},
+{
+"sec": "verse 1",
+"line": 9,
+"who": "bob",
+"w": "deal",
+"t": 37.672,
+"e": 37.972,
+"p": 0.24
+},
+{
+"sec": "verse 1",
+"line": 10,
+"who": "bob",
+"w": "you",
+"t": 38.733,
+"e": 38.853,
+"p": 0.96
+},
+{
+"sec": "verse 1",
+"line": 10,
+"who": "bob",
+"w": "got",
+"t": 38.913,
+"e": 39.073,
+"p": 0.98
+},
+{
+"sec": "verse 1",
+"line": 10,
+"who": "bob",
+"w": "cheese",
+"t": 39.213,
+"e": 39.733,
+"p": 0.48
+},
+{
+"sec": "verse 1",
+"line": 10,
+"who": "bob",
+"w": "but",
+"t": 39.773,
+"e": 39.913,
+"p": 0.98
+},
+{
+"sec": "verse 1",
+"line": 10,
+"who": "bob",
+"w": "I",
+"t": 40.173,
+"e": 40.193,
+"p": 0.98
+},
+{
+"sec": "verse 1",
+"line": 10,
+"who": "bob",
+"w": "want",
+"t": 40.273,
+"e": 40.494,
+"p": 0.71
+},
+{
+"sec": "verse 1",
+"line": 10,
+"who": "bob",
+"w": "cheddar",
+"t": 40.734,
+"e": 41.094,
+"p": 0.68
+},
+{
+"sec": "verse 1",
+"line": 11,
+"who": "bob",
+"w": "I",
+"t": 41.594,
+"e": 41.614,
+"p": 0.95
+},
+{
+"sec": "verse 1",
+"line": 11,
+"who": "bob",
+"w": "can't",
+"t": 41.654,
+"e": 41.914,
+"p": 0.54
+},
+{
+"sec": "verse 1",
+"line": 11,
+"who": "bob",
+"w": "live",
+"t": 42.034,
+"e": 42.294,
+"p": 0.97
+},
+{
+"sec": "verse 1",
+"line": 11,
+"who": "bob",
+"w": "like",
+"t": 42.354,
+"e": 42.634,
+"p": 0.51
+},
+{
+"sec": "verse 1",
+"line": 11,
+"who": "bob",
+"w": "this",
+"t": 42.695,
+"e": 42.915,
+"p": 0.3
+},
+{
+"sec": "verse 1",
+"line": 11,
+"who": "bob",
+"w": "forever",
+"t": 43.015,
+"e": 43.715,
+"p": 0.67
+},
+{
+"sec": "verse 1",
+"line": 12,
+"who": "bob",
+"w": "I",
+"t": 44.195,
+"e": 44.215,
+"p": 0.01
+},
+{
+"sec": "verse 1",
+"line": 12,
+"who": "bob",
+"w": "might",
+"t": 44.215,
+"e": 44.435,
+"p": 0.11
+},
+{
+"sec": "verse 1",
+"line": 12,
+"who": "bob",
+"w": "be",
+"t": 44.435,
+"e": 44.515,
+"p": 0.97
+},
+{
+"sec": "verse 1",
+"line": 12,
+"who": "bob",
+"w": "insane",
+"t": 44.575,
+"e": 45.276,
+"p": 0.76
+},
+{
+"sec": "verse 1",
+"line": 12,
+"who": "bob",
+"w": "but",
+"t": 45.276,
+"e": 45.416,
+"p": 0.0
+},
+{
+"sec": "verse 1",
+"line": 12,
+"who": "bob",
+"w": "I",
+"t": 45.556,
+"e": 45.576,
+"p": 0.96
+},
+{
+"sec": "verse 1",
+"line": 12,
+"who": "bob",
+"w": "do",
+"t": 45.616,
+"e": 45.716,
+"p": 0.97
+},
+{
+"sec": "verse 1",
+"line": 12,
+"who": "bob",
+"w": "want",
+"t": 45.816,
+"e": 46.036,
+"p": 0.75
+},
+{
+"sec": "verse 1",
+"line": 12,
+"who": "bob",
+"w": "change",
+"t": 46.096,
+"e": 46.756,
+"p": 0.93
+},
+{
+"sec": "verse 1",
+"line": 13,
+"who": "bob",
+"w": "let's",
+"t": 47.337,
+"e": 47.557,
+"p": 0.59
+},
+{
+"sec": "verse 1",
+"line": 13,
+"who": "bob",
+"w": "see",
+"t": 47.697,
+"e": 47.897,
+"p": 0.83
+},
+{
+"sec": "verse 1",
+"line": 13,
+"who": "bob",
+"w": "what",
+"t": 48.037,
+"e": 48.177,
+"p": 0.03
+},
+{
+"sec": "verse 1",
+"line": 13,
+"who": "bob",
+"w": "we",
+"t": 48.237,
+"e": 48.337,
+"p": 0.95
+},
+{
+"sec": "verse 1",
+"line": 13,
+"who": "bob",
+"w": "can",
+"t": 48.537,
+"e": 48.717,
+"p": 0.97
+},
+{
+"sec": "verse 1",
+"line": 13,
+"who": "bob",
+"w": "arrange",
+"t": 48.797,
+"e": 49.418,
+"p": 0.86
+},
+{
+"sec": "verse 1",
+"line": 13,
+"who": "bob",
+"w": "now",
+"t": 49.458,
+"e": 49.658,
+"p": 0.09
+},
+{
+"sec": "verse 1",
+"line": 14,
+"who": "bob",
+"w": "I",
+"t": 50.098,
+"e": 50.138,
+"p": 0.84
+},
+{
+"sec": "verse 1",
+"line": 14,
+"who": "bob",
+"w": "insist",
+"t": 50.218,
+"e": 50.758,
+"p": 0.8
+},
+{
+"sec": "verse 1",
+"line": 14,
+"who": "bob",
+"w": "that",
+"t": 50.798,
+"e": 50.978,
+"p": 0.38
+},
+{
+"sec": "verse 1",
+"line": 14,
+"who": "bob",
+"w": "I",
+"t": 51.098,
+"e": 51.118,
+"p": 0.95
+},
+{
+"sec": "verse 1",
+"line": 14,
+"who": "bob",
+"w": "hold",
+"t": 51.178,
+"e": 51.458,
+"p": 0.97
+},
+{
+"sec": "verse 1",
+"line": 14,
+"who": "bob",
+"w": "that",
+"t": 51.498,
+"e": 51.699,
+"p": 0.49
+},
+{
+"sec": "verse 1",
+"line": 14,
+"who": "bob",
+"w": "door",
+"t": 51.819,
+"e": 52.059,
+"p": 0.57
+},
+{
+"sec": "verse 1",
+"line": 15,
+"who": "bob",
+"w": "please",
+"t": 52.159,
+"e": 52.619,
+"p": 0.65
+},
+{
+"sec": "verse 1",
+"line": 15,
+"who": "bob",
+"w": "sir",
+"t": 52.619,
+"e": 52.679,
+"p": 0.07
+},
+{
+"sec": "verse 1",
+"line": 15,
+"who": "bob",
+"w": "can",
+"t": 52.859,
+"e": 52.999,
+"p": 0.89
+},
+{
+"sec": "verse 1",
+"line": 15,
+"who": "bob",
+"w": "I",
+"t": 53.099,
+"e": 53.119,
+"p": 0.16
+},
+{
+"sec": "verse 1",
+"line": 15,
+"who": "bob",
+"w": "fucking",
+"t": 53.399,
+"e": 53.9,
+"p": 0.42
+},
+{
+"sec": "verse 1",
+"line": 15,
+"who": "bob",
+"w": "have",
+"t": 53.94,
+"e": 54.16,
+"p": 0.98
+},
+{
+"sec": "verse 1",
+"line": 15,
+"who": "bob",
+"w": "some",
+"t": 54.24,
+"e": 54.44,
+"p": 0.81
+},
+{
+"sec": "verse 1",
+"line": 15,
+"who": "bob",
+"w": "more",
+"t": 54.46,
+"e": 54.74,
+"p": 0.72
+},
+{
+"sec": "verse 2",
+"line": 0,
+"who": "tarquin",
+"w": "you",
+"t": 76.941,
+"e": 77.041,
+"p": 0.94
+},
+{
+"sec": "verse 2",
+"line": 0,
+"who": "tarquin",
+"w": "are",
+"t": 77.161,
+"e": 77.321,
+"p": 0.83
+},
+{
+"sec": "verse 2",
+"line": 0,
+"who": "tarquin",
+"w": "intent",
+"t": 77.361,
+"e": 77.741,
+"p": 0.83
+},
+{
+"sec": "verse 2",
+"line": 0,
+"who": "tarquin",
+"w": "on",
+"t": 77.881,
+"e": 78.021,
+"p": 0.83
+},
+{
+"sec": "verse 2",
+"line": 0,
+"who": "tarquin",
+"w": "living",
+"t": 78.121,
+"e": 78.481,
+"p": 0.78
+},
+{
+"sec": "verse 2",
+"line": 0,
+"who": "tarquin",
+"w": "in",
+"t": 78.561,
+"e": 78.641,
+"p": 0.37
+},
+{
+"sec": "verse 2",
+"line": 0,
+"who": "tarquin",
+"w": "a",
+"t": 78.701,
+"e": 78.721,
+"p": 0.86
+},
+{
+"sec": "verse 2",
+"line": 0,
+"who": "tarquin",
+"w": "tent",
+"t": 78.822,
+"e": 79.122,
+"p": 0.91
+},
+{
+"sec": "verse 2",
+"line": 1,
+"who": "tarquin",
+"w": "it's",
+"t": 79.902,
+"e": 80.002,
+"p": 0.31
+},
+{
+"sec": "verse 2",
+"line": 1,
+"who": "tarquin",
+"w": "a",
+"t": 80.062,
+"e": 80.082,
+"p": 0.45
+},
+{
+"sec": "verse 2",
+"line": 1,
+"who": "tarquin",
+"w": "lack",
+"t": 80.182,
+"e": 80.382,
+"p": 0.57
+},
+{
+"sec": "verse 2",
+"line": 1,
+"who": "tarquin",
+"w": "of",
+"t": 80.422,
+"e": 80.482,
+"p": 0.01
+},
+{
+"sec": "verse 2",
+"line": 1,
+"who": "tarquin",
+"w": "work",
+"t": 80.542,
+"e": 80.862,
+"p": 0.94
+},
+{
+"sec": "verse 2",
+"line": 1,
+"who": "tarquin",
+"w": "ethic",
+"t": 80.943,
+"e": 81.183,
+"p": 0.39
+},
+{
+"sec": "verse 2",
+"line": 1,
+"who": "tarquin",
+"w": "it's",
+"t": 81.183,
+"e": 81.383,
+"p": 0.0
+},
+{
+"sec": "verse 2",
+"line": 1,
+"who": "tarquin",
+"w": "pathetic",
+"t": 81.383,
+"e": 81.903,
+"p": 0.8
+},
+{
+"sec": "verse 2",
+"line": 2,
+"who": "tarquin",
+"w": "getting",
+"t": 82.283,
+"e": 82.563,
+"p": 0.6
+},
+{
+"sec": "verse 2",
+"line": 2,
+"who": "tarquin",
+"w": "paralytic",
+"t": 82.603,
+"e": 83.284,
+"p": 0.78
+},
+{
+"sec": "verse 2",
+"line": 2,
+"who": "tarquin",
+"w": "it",
+"t": 83.424,
+"e": 83.464,
+"p": 0.0
+},
+{
+"sec": "verse 2",
+"line": 2,
+"who": "tarquin",
+"w": "seems",
+"t": 83.484,
+"e": 83.824,
+"p": 0.82
+},
+{
+"sec": "verse 2",
+"line": 2,
+"who": "tarquin",
+"w": "that",
+"t": 83.844,
+"e": 83.964,
+"p": 0.82
+},
+{
+"sec": "verse 2",
+"line": 2,
+"who": "tarquin",
+"w": "you",
+"t": 84.004,
+"e": 84.124,
+"p": 0.96
+},
+{
+"sec": "verse 2",
+"line": 2,
+"who": "tarquin",
+"w": "are",
+"t": 84.224,
+"e": 84.324,
+"p": 0.55
+},
+{
+"sec": "verse 2",
+"line": 2,
+"who": "tarquin",
+"w": "just",
+"t": 84.324,
+"e": 84.544,
+"p": 0.87
+},
+{
+"sec": "verse 2",
+"line": 2,
+"who": "tarquin",
+"w": "a",
+"t": 84.584,
+"e": 84.604,
+"p": 0.85
+},
+{
+"sec": "verse 2",
+"line": 2,
+"who": "tarquin",
+"w": "bum",
+"t": 84.684,
+"e": 84.924,
+"p": 0.68
+},
+{
+"sec": "verse 2",
+"line": 3,
+"who": "tarquin",
+"w": "drowning",
+"t": 85.044,
+"e": 85.405,
+"p": 0.95
+},
+{
+"sec": "verse 2",
+"line": 3,
+"who": "tarquin",
+"w": "your",
+"t": 85.405,
+"e": 85.505,
+"p": 0.01
+},
+{
+"sec": "verse 2",
+"line": 3,
+"who": "tarquin",
+"w": "sorrow",
+"t": 85.565,
+"e": 85.905,
+"p": 0.83
+},
+{
+"sec": "verse 2",
+"line": 3,
+"who": "tarquin",
+"w": "until",
+"t": 86.145,
+"e": 86.505,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 3,
+"who": "tarquin",
+"w": "tomorrow",
+"t": 86.785,
+"e": 87.526,
+"p": 0.54
+},
+{
+"sec": "verse 2",
+"line": 3,
+"who": "tarquin",
+"w": "comes",
+"t": 87.626,
+"e": 88.066,
+"p": 0.95
+},
+{
+"sec": "verse 2",
+"line": 4,
+"who": "tarquin",
+"w": "prospects",
+"t": 88.146,
+"e": 88.826,
+"p": 0.85
+},
+{
+"sec": "verse 2",
+"line": 4,
+"who": "tarquin",
+"w": "exist",
+"t": 88.926,
+"e": 89.386,
+"p": 0.92
+},
+{
+"sec": "verse 2",
+"line": 4,
+"who": "tarquin",
+"w": "and",
+"t": 89.426,
+"e": 89.526,
+"p": 0.45
+},
+{
+"sec": "verse 2",
+"line": 4,
+"who": "tarquin",
+"w": "now",
+"t": 89.587,
+"e": 89.807,
+"p": 0.79
+},
+{
+"sec": "verse 2",
+"line": 4,
+"who": "tarquin",
+"w": "I",
+"t": 90.047,
+"e": 90.067,
+"p": 0.96
+},
+{
+"sec": "verse 2",
+"line": 4,
+"who": "tarquin",
+"w": "insist",
+"t": 90.167,
+"e": 90.687,
+"p": 0.97
+},
+{
+"sec": "verse 2",
+"line": 5,
+"who": "tarquin",
+"w": "that",
+"t": 90.767,
+"e": 90.887,
+"p": 0.81
+},
+{
+"sec": "verse 2",
+"line": 5,
+"who": "tarquin",
+"w": "you",
+"t": 90.947,
+"e": 91.067,
+"p": 0.94
+},
+{
+"sec": "verse 2",
+"line": 5,
+"who": "tarquin",
+"w": "just",
+"t": 91.107,
+"e": 91.307,
+"p": 0.71
+},
+{
+"sec": "verse 2",
+"line": 5,
+"who": "tarquin",
+"w": "stop",
+"t": 91.387,
+"e": 91.647,
+"p": 0.76
+},
+{
+"sec": "verse 2",
+"line": 5,
+"who": "tarquin",
+"w": "the",
+"t": 91.808,
+"e": 91.888,
+"p": 0.41
+},
+{
+"sec": "verse 2",
+"line": 5,
+"who": "tarquin",
+"w": "grift",
+"t": 91.968,
+"e": 92.148,
+"p": 0.68
+},
+{
+"sec": "verse 2",
+"line": 6,
+"who": "tarquin",
+"w": "what",
+"t": 92.188,
+"e": 92.288,
+"p": 0.49
+},
+{
+"sec": "verse 2",
+"line": 6,
+"who": "tarquin",
+"w": "about",
+"t": 92.308,
+"e": 92.548,
+"p": 0.94
+},
+{
+"sec": "verse 2",
+"line": 6,
+"who": "tarquin",
+"w": "if",
+"t": 92.568,
+"e": 92.648,
+"p": 0.98
+},
+{
+"sec": "verse 2",
+"line": 6,
+"who": "tarquin",
+"w": "we",
+"t": 92.688,
+"e": 92.768,
+"p": 0.97
+},
+{
+"sec": "verse 2",
+"line": 6,
+"who": "tarquin",
+"w": "tax",
+"t": 92.868,
+"e": 93.108,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 6,
+"who": "tarquin",
+"w": "the",
+"t": 93.228,
+"e": 93.288,
+"p": 0.83
+},
+{
+"sec": "verse 2",
+"line": 6,
+"who": "tarquin",
+"w": "rich",
+"t": 93.408,
+"e": 93.788,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 7,
+"who": "tarquin",
+"w": "what",
+"t": 94.409,
+"e": 94.549,
+"p": 0.85
+},
+{
+"sec": "verse 2",
+"line": 7,
+"who": "tarquin",
+"w": "the",
+"t": 94.589,
+"e": 94.669,
+"p": 0.74
+},
+{
+"sec": "verse 2",
+"line": 7,
+"who": "tarquin",
+"w": "fuck",
+"t": 94.889,
+"e": 95.129,
+"p": 0.69
+},
+{
+"sec": "verse 2",
+"line": 7,
+"who": "tarquin",
+"w": "you",
+"t": 95.189,
+"e": 95.289,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 7,
+"who": "tarquin",
+"w": "think",
+"t": 95.349,
+"e": 95.569,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 7,
+"who": "tarquin",
+"w": "this",
+"t": 95.629,
+"e": 95.809,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 7,
+"who": "tarquin",
+"w": "is",
+"t": 95.889,
+"e": 95.989,
+"p": 0.98
+},
+{
+"sec": "verse 2",
+"line": 7,
+"who": "tarquin",
+"w": "bitch",
+"t": 96.19,
+"e": 96.55,
+"p": 0.76
+},
+{
+"sec": "verse 2",
+"line": 8,
+"who": "tarquin",
+"w": "I",
+"t": 97.13,
+"e": 97.15,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 8,
+"who": "tarquin",
+"w": "work",
+"t": 97.21,
+"e": 97.49,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 8,
+"who": "tarquin",
+"w": "hard",
+"t": 97.55,
+"e": 97.85,
+"p": 0.96
+},
+{
+"sec": "verse 2",
+"line": 8,
+"who": "tarquin",
+"w": "to",
+"t": 97.91,
+"e": 97.97,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 8,
+"who": "tarquin",
+"w": "pay",
+"t": 98.05,
+"e": 98.291,
+"p": 1.0
+},
+{
+"sec": "verse 2",
+"line": 8,
+"who": "tarquin",
+"w": "for",
+"t": 98.391,
+"e": 98.511,
+"p": 0.7
+},
+{
+"sec": "verse 2",
+"line": 8,
+"who": "tarquin",
+"w": "my",
+"t": 98.571,
+"e": 98.831,
+"p": 1.0
+},
+{
+"sec": "verse 2",
+"line": 8,
+"who": "tarquin",
+"w": "yard",
+"t": 98.911,
+"e": 99.311,
+"p": 0.96
+},
+{
+"sec": "verse 2",
+"line": 9,
+"who": "tarquin",
+"w": "paying",
+"t": 99.811,
+"e": 100.111,
+"p": 0.71
+},
+{
+"sec": "verse 2",
+"line": 9,
+"who": "tarquin",
+"w": "my",
+"t": 100.151,
+"e": 100.271,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 9,
+"who": "tarquin",
+"w": "tax",
+"t": 100.331,
+"e": 100.572,
+"p": 1.0
+},
+{
+"sec": "verse 2",
+"line": 9,
+"who": "tarquin",
+"w": "with",
+"t": 100.712,
+"e": 100.852,
+"p": 0.92
+},
+{
+"sec": "verse 2",
+"line": 9,
+"who": "tarquin",
+"w": "a",
+"t": 100.912,
+"e": 100.932,
+"p": 0.82
+},
+{
+"sec": "verse 2",
+"line": 9,
+"who": "tarquin",
+"w": "platinum",
+"t": 100.992,
+"e": 101.572,
+"p": 0.83
+},
+{
+"sec": "verse 2",
+"line": 9,
+"who": "tarquin",
+"w": "card",
+"t": 101.692,
+"e": 102.112,
+"p": 0.73
+},
+{
+"sec": "verse 2",
+"line": 10,
+"who": "tarquin",
+"w": "you",
+"t": 102.452,
+"e": 102.552,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 10,
+"who": "tarquin",
+"w": "want",
+"t": 102.613,
+"e": 102.833,
+"p": 0.82
+},
+{
+"sec": "verse 2",
+"line": 10,
+"who": "tarquin",
+"w": "change",
+"t": 102.913,
+"e": 103.433,
+"p": 0.98
+},
+{
+"sec": "verse 2",
+"line": 10,
+"who": "tarquin",
+"w": "but",
+"t": 103.453,
+"e": 103.573,
+"p": 1.0
+},
+{
+"sec": "verse 2",
+"line": 10,
+"who": "tarquin",
+"w": "my",
+"t": 103.593,
+"e": 103.713,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 10,
+"who": "tarquin",
+"w": "pockets",
+"t": 103.773,
+"e": 104.153,
+"p": 0.86
+},
+{
+"sec": "verse 2",
+"line": 10,
+"who": "tarquin",
+"w": "are",
+"t": 104.193,
+"e": 104.393,
+"p": 0.59
+},
+{
+"sec": "verse 2",
+"line": 10,
+"who": "tarquin",
+"w": "empty",
+"t": 104.413,
+"e": 104.754,
+"p": 0.96
+},
+{
+"sec": "verse 2",
+"line": 11,
+"who": "tarquin",
+"w": "the",
+"t": 104.854,
+"e": 104.934,
+"p": 0.72
+},
+{
+"sec": "verse 2",
+"line": 11,
+"who": "tarquin",
+"w": "only",
+"t": 105.174,
+"e": 105.434,
+"p": 0.75
+},
+{
+"sec": "verse 2",
+"line": 11,
+"who": "tarquin",
+"w": "thing",
+"t": 105.514,
+"e": 105.714,
+"p": 0.93
+},
+{
+"sec": "verse 2",
+"line": 11,
+"who": "tarquin",
+"w": "I'm",
+"t": 105.754,
+"e": 105.834,
+"p": 0.05
+},
+{
+"sec": "verse 2",
+"line": 11,
+"who": "tarquin",
+"w": "changing",
+"t": 105.874,
+"e": 106.234,
+"p": 0.81
+},
+{
+"sec": "verse 2",
+"line": 11,
+"who": "tarquin",
+"w": "is",
+"t": 106.274,
+"e": 106.374,
+"p": 0.92
+},
+{
+"sec": "verse 2",
+"line": 11,
+"who": "tarquin",
+"w": "the",
+"t": 106.394,
+"e": 106.474,
+"p": 0.31
+},
+{
+"sec": "verse 2",
+"line": 11,
+"who": "tarquin",
+"w": "lane",
+"t": 106.594,
+"e": 106.955,
+"p": 0.8
+},
+{
+"sec": "verse 2",
+"line": 11,
+"who": "tarquin",
+"w": "in",
+"t": 106.975,
+"e": 107.055,
+"p": 0.71
+},
+{
+"sec": "verse 2",
+"line": 11,
+"who": "tarquin",
+"w": "my",
+"t": 107.095,
+"e": 107.255,
+"p": 0.23
+},
+{
+"sec": "verse 2",
+"line": 11,
+"who": "tarquin",
+"w": "M",
+"t": 107.455,
+"e": 107.475,
+"p": 0.98
+},
+{
+"sec": "verse 2",
+"line": 11,
+"who": "tarquin",
+"w": "three",
+"t": 107.575,
+"e": 107.895,
+"p": 0.57
+},
+{
+"sec": "verse 2",
+"line": 12,
+"who": "tarquin",
+"w": "if",
+"t": 108.015,
+"e": 108.115,
+"p": 1.0
+},
+{
+"sec": "verse 2",
+"line": 12,
+"who": "tarquin",
+"w": "you",
+"t": 108.155,
+"e": 108.275,
+"p": 0.95
+},
+{
+"sec": "verse 2",
+"line": 12,
+"who": "tarquin",
+"w": "worked",
+"t": 108.315,
+"e": 108.635,
+"p": 0.61
+},
+{
+"sec": "verse 2",
+"line": 12,
+"who": "tarquin",
+"w": "hard",
+"t": 108.695,
+"e": 108.995,
+"p": 0.91
+},
+{
+"sec": "verse 2",
+"line": 12,
+"who": "tarquin",
+"w": "then",
+"t": 109.015,
+"e": 109.136,
+"p": 0.38
+},
+{
+"sec": "verse 2",
+"line": 12,
+"who": "tarquin",
+"w": "you",
+"t": 109.216,
+"e": 109.336,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 12,
+"who": "tarquin",
+"w": "could",
+"t": 109.496,
+"e": 109.716,
+"p": 0.98
+},
+{
+"sec": "verse 2",
+"line": 12,
+"who": "tarquin",
+"w": "have",
+"t": 109.756,
+"e": 109.956,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 12,
+"who": "tarquin",
+"w": "plenty",
+"t": 110.016,
+"e": 110.456,
+"p": 1.0
+},
+{
+"sec": "verse 2",
+"line": 12,
+"who": "tarquin",
+"w": "fenty",
+"t": 110.556,
+"e": 110.996,
+"p": 0.98
+},
+{
+"sec": "verse 2",
+"line": 13,
+"who": "tarquin",
+"w": "all",
+"t": 111.156,
+"e": 111.257,
+"p": 0.0
+},
+{
+"sec": "verse 2",
+"line": 13,
+"who": "tarquin",
+"w": "you",
+"t": 111.277,
+"e": 111.377,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 13,
+"who": "tarquin",
+"w": "now",
+"t": 111.437,
+"e": 111.677,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 13,
+"who": "tarquin",
+"w": "seem",
+"t": 111.757,
+"e": 111.917,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 13,
+"who": "tarquin",
+"w": "to",
+"t": 111.977,
+"e": 112.037,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 13,
+"who": "tarquin",
+"w": "do",
+"t": 112.137,
+"e": 112.217,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 13,
+"who": "tarquin",
+"w": "is",
+"t": 112.517,
+"e": 112.617,
+"p": 0.52
+},
+{
+"sec": "verse 2",
+"line": 13,
+"who": "tarquin",
+"w": "resent",
+"t": 112.657,
+"e": 113.057,
+"p": 0.92
+},
+{
+"sec": "verse 2",
+"line": 13,
+"who": "tarquin",
+"w": "me",
+"t": 113.157,
+"e": 113.237,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 14,
+"who": "tarquin",
+"w": "wealth",
+"t": 113.498,
+"e": 113.778,
+"p": 0.46
+},
+{
+"sec": "verse 2",
+"line": 14,
+"who": "tarquin",
+"w": "gap",
+"t": 113.858,
+"e": 114.058,
+"p": 0.79
+},
+{
+"sec": "verse 2",
+"line": 14,
+"who": "tarquin",
+"w": "fucking",
+"t": 114.198,
+"e": 114.538,
+"p": 0.64
+},
+{
+"sec": "verse 2",
+"line": 14,
+"who": "tarquin",
+"w": "what",
+"t": 114.578,
+"e": 114.698,
+"p": 0.74
+},
+{
+"sec": "verse 2",
+"line": 14,
+"who": "tarquin",
+"w": "a",
+"t": 114.778,
+"e": 114.798,
+"p": 0.96
+},
+{
+"sec": "verse 2",
+"line": 14,
+"who": "tarquin",
+"w": "load",
+"t": 114.898,
+"e": 115.258,
+"p": 0.94
+},
+{
+"sec": "verse 2",
+"line": 14,
+"who": "tarquin",
+"w": "of",
+"t": 115.298,
+"e": 115.338,
+"p": 0.02
+},
+{
+"sec": "verse 2",
+"line": 14,
+"who": "tarquin",
+"w": "crap",
+"t": 115.398,
+"e": 115.679,
+"p": 0.79
+},
+{
+"sec": "verse 2",
+"line": 15,
+"who": "tarquin",
+"w": "now",
+"t": 115.759,
+"e": 115.899,
+"p": 0.96
+},
+{
+"sec": "verse 2",
+"line": 15,
+"who": "tarquin",
+"w": "please",
+"t": 115.939,
+"e": 116.259,
+"p": 0.73
+},
+{
+"sec": "verse 2",
+"line": 15,
+"who": "tarquin",
+"w": "let",
+"t": 116.299,
+"e": 116.419,
+"p": 1.0
+},
+{
+"sec": "verse 2",
+"line": 15,
+"who": "tarquin",
+"w": "me",
+"t": 116.459,
+"e": 116.519,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 15,
+"who": "tarquin",
+"w": "drink",
+"t": 116.619,
+"e": 116.779,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 15,
+"who": "tarquin",
+"w": "my",
+"t": 116.819,
+"e": 116.919,
+"p": 0.99
+},
+{
+"sec": "verse 2",
+"line": 15,
+"who": "tarquin",
+"w": "chateauneuf",
+"t": 116.979,
+"e": 117.92,
+"p": 0.41
+},
+{
+"sec": "verse 2",
+"line": 15,
+"who": "tarquin",
+"w": "du",
+"t": 118.02,
+"e": 118.1,
+"p": 0.44
+},
+{
+"sec": "verse 2",
+"line": 15,
+"who": "tarquin",
+"w": "pape",
+"t": 118.2,
+"e": 118.54,
+"p": 0.6
+},
+{
+"sec": "bridge",
+"line": 0,
+"who": "bob",
+"w": "oh",
+"t": 140.3,
+"e": 140.481,
+"p": 0.17
+},
+{
+"sec": "bridge",
+"line": 0,
+"who": "bob",
+"w": "shit",
+"t": 140.521,
+"e": 140.781,
+"p": 0.63
+},
+{
+"sec": "bridge",
+"line": 0,
+"who": "bob",
+"w": "here",
+"t": 140.941,
+"e": 141.081,
+"p": 0.18
+},
+{
+"sec": "bridge",
+"line": 0,
+"who": "bob",
+"w": "we",
+"t": 141.081,
+"e": 141.161,
+"p": 0.9
+},
+{
+"sec": "bridge",
+"line": 0,
+"who": "bob",
+"w": "both",
+"t": 141.261,
+"e": 141.601,
+"p": 0.98
+},
+{
+"sec": "bridge",
+"line": 0,
+"who": "bob",
+"w": "are",
+"t": 141.681,
+"e": 141.901,
+"p": 0.56
+},
+{
+"sec": "bridge",
+"line": 0,
+"who": "bob",
+"w": "living",
+"t": 141.961,
+"e": 142.301,
+"p": 0.62
+},
+{
+"sec": "bridge",
+"line": 0,
+"who": "bob",
+"w": "in",
+"t": 142.361,
+"e": 142.461,
+"p": 0.63
+},
+{
+"sec": "bridge",
+"line": 0,
+"who": "bob",
+"w": "a",
+"t": 142.521,
+"e": 142.541,
+"p": 0.86
+},
+{
+"sec": "bridge",
+"line": 0,
+"who": "bob",
+"w": "car",
+"t": 142.641,
+"e": 142.982,
+"p": 0.49
+},
+{
+"sec": "bridge",
+"line": 0,
+"who": "bob",
+"w": "park",
+"t": 143.162,
+"e": 143.562,
+"p": 0.71
+},
+{
+"sec": "bridge",
+"line": 1,
+"who": "bob",
+"w": "rained",
+"t": 143.702,
+"e": 144.062,
+"p": 0.75
+},
+{
+"sec": "bridge",
+"line": 1,
+"who": "bob",
+"w": "on",
+"t": 144.142,
+"e": 144.382,
+"p": 0.88
+},
+{
+"sec": "bridge",
+"line": 1,
+"who": "bob",
+"w": "in",
+"t": 144.462,
+"e": 144.542,
+"p": 0.62
+},
+{
+"sec": "bridge",
+"line": 1,
+"who": "bob",
+"w": "the",
+"t": 144.582,
+"e": 144.662,
+"p": 0.08
+},
+{
+"sec": "bridge",
+"line": 1,
+"who": "bob",
+"w": "fucking",
+"t": 144.902,
+"e": 145.383,
+"p": 0.56
+},
+{
+"sec": "bridge",
+"line": 1,
+"who": "bob",
+"w": "dark",
+"t": 145.443,
+"e": 145.763,
+"p": 0.55
+},
+{
+"sec": "bridge",
+"line": 2,
+"who": "tarquin",
+"w": "went",
+"t": 145.803,
+"e": 145.943,
+"p": 0.83
+},
+{
+"sec": "bridge",
+"line": 2,
+"who": "tarquin",
+"w": "down",
+"t": 146.003,
+"e": 146.323,
+"p": 0.9
+},
+{
+"sec": "bridge",
+"line": 2,
+"who": "tarquin",
+"w": "the",
+"t": 146.343,
+"e": 146.403,
+"p": 0.05
+},
+{
+"sec": "bridge",
+"line": 2,
+"who": "tarquin",
+"w": "wrong",
+"t": 146.523,
+"e": 146.783,
+"p": 0.79
+},
+{
+"sec": "bridge",
+"line": 2,
+"who": "tarquin",
+"w": "track",
+"t": 146.823,
+"e": 147.123,
+"p": 0.9
+},
+{
+"sec": "bridge",
+"line": 2,
+"who": "tarquin",
+"w": "then",
+"t": 147.203,
+"e": 147.363,
+"p": 0.61
+},
+{
+"sec": "bridge",
+"line": 2,
+"who": "tarquin",
+"w": "I",
+"t": 147.503,
+"e": 147.524,
+"p": 0.96
+},
+{
+"sec": "bridge",
+"line": 2,
+"who": "tarquin",
+"w": "got",
+"t": 147.564,
+"e": 147.704,
+"p": 0.94
+},
+{
+"sec": "bridge",
+"line": 2,
+"who": "tarquin",
+"w": "the",
+"t": 147.724,
+"e": 147.804,
+"p": 0.06
+},
+{
+"sec": "bridge",
+"line": 2,
+"who": "tarquin",
+"w": "sack",
+"t": 147.924,
+"e": 148.164,
+"p": 0.87
+},
+{
+"sec": "bridge",
+"line": 3,
+"who": "tarquin",
+"w": "then",
+"t": 148.244,
+"e": 148.424,
+"p": 0.5
+},
+{
+"sec": "bridge",
+"line": 3,
+"who": "tarquin",
+"w": "I",
+"t": 148.544,
+"e": 148.564,
+"p": 0.91
+},
+{
+"sec": "bridge",
+"line": 3,
+"who": "tarquin",
+"w": "drank",
+"t": 148.604,
+"e": 148.864,
+"p": 0.83
+},
+{
+"sec": "bridge",
+"line": 3,
+"who": "tarquin",
+"w": "broke",
+"t": 148.944,
+"e": 149.144,
+"p": 0.65
+},
+{
+"sec": "bridge",
+"line": 3,
+"who": "tarquin",
+"w": "my",
+"t": 149.164,
+"e": 149.264,
+"p": 0.47
+},
+{
+"sec": "bridge",
+"line": 3,
+"who": "tarquin",
+"w": "back",
+"t": 149.324,
+"e": 149.544,
+"p": 0.89
+},
+{
+"sec": "bridge",
+"line": 3,
+"who": "tarquin",
+"w": "now",
+"t": 149.644,
+"e": 149.824,
+"p": 0.24
+},
+{
+"sec": "bridge",
+"line": 3,
+"who": "tarquin",
+"w": "I'm",
+"t": 149.885,
+"e": 150.005,
+"p": 0.0
+},
+{
+"sec": "bridge",
+"line": 3,
+"who": "tarquin",
+"w": "in",
+"t": 150.085,
+"e": 150.145,
+"p": 0.41
+},
+{
+"sec": "bridge",
+"line": 3,
+"who": "tarquin",
+"w": "the",
+"t": 150.185,
+"e": 150.265,
+"p": 0.14
+},
+{
+"sec": "bridge",
+"line": 3,
+"who": "tarquin",
+"w": "last",
+"t": 150.705,
+"e": 151.365,
+"p": 0.21
+},
+{
+"sec": "bridge",
+"line": 3,
+"who": "tarquin",
+"w": "part",
+"t": 151.405,
+"e": 152.165,
+"p": 0.02
+},
+{
+"sec": "bridge",
+"line": 4,
+"who": "both",
+"w": "the",
+"t": 152.266,
+"e": 152.346,
+"p": 0.09
+},
+{
+"sec": "bridge",
+"line": 4,
+"who": "both",
+"w": "AI",
+"t": 152.506,
+"e": 152.586,
+"p": 0.02
+},
+{
+"sec": "bridge",
+"line": 4,
+"who": "both",
+"w": "does",
+"t": 152.586,
+"e": 152.806,
+"p": 0.04
+},
+{
+"sec": "bridge",
+"line": 4,
+"who": "both",
+"w": "the",
+"t": 152.986,
+"e": 153.066,
+"p": 0.12
+},
+{
+"sec": "bridge",
+"line": 4,
+"who": "both",
+"w": "fast",
+"t": 153.126,
+"e": 153.486,
+"p": 0.11
+},
+{
+"sec": "bridge",
+"line": 4,
+"who": "both",
+"w": "part",
+"t": 153.526,
+"e": 153.786,
+"p": 0.01
+},
+{
+"sec": "bridge",
+"line": 4,
+"who": "both",
+"w": "now",
+"t": 153.846,
+"e": 153.986,
+"p": 0.16
+},
+{
+"sec": "bridge",
+"line": 4,
+"who": "both",
+"w": "the",
+"t": 154.026,
+"e": 154.106,
+"p": 0.26
+},
+{
+"sec": "bridge",
+"line": 4,
+"who": "both",
+"w": "real",
+"t": 154.226,
+"e": 154.446,
+"p": 0.51
+},
+{
+"sec": "bridge",
+"line": 4,
+"who": "both",
+"w": "question",
+"t": 154.506,
+"e": 154.887,
+"p": 0.36
+},
+{
+"sec": "bridge",
+"line": 4,
+"who": "both",
+"w": "is",
+"t": 155.007,
+"e": 155.187,
+"p": 0.25
+},
+{
+"sec": "bridge",
+"line": 5,
+"who": "both",
+"w": "will",
+"t": 155.267,
+"e": 155.427,
+"p": 0.09
+},
+{
+"sec": "bridge",
+"line": 5,
+"who": "both",
+"w": "it",
+"t": 155.467,
+"e": 155.547,
+"p": 0.08
+},
+{
+"sec": "bridge",
+"line": 5,
+"who": "both",
+"w": "allow",
+"t": 155.647,
+"e": 156.027,
+"p": 0.07
+},
+{
+"sec": "bridge",
+"line": 5,
+"who": "both",
+"w": "because",
+"t": 156.107,
+"e": 156.487,
+"p": 0.08
+},
+{
+"sec": "bridge",
+"line": 5,
+"who": "both",
+"w": "it's",
+"t": 156.527,
+"e": 156.627,
+"p": 0.17
+},
+{
+"sec": "bridge",
+"line": 5,
+"who": "both",
+"w": "in",
+"t": 156.747,
+"e": 156.847,
+"p": 0.59
+},
+{
+"sec": "bridge",
+"line": 5,
+"who": "both",
+"w": "charge",
+"t": 156.928,
+"e": 157.308,
+"p": 0.51
+},
+{
+"sec": "bridge",
+"line": 5,
+"who": "both",
+"w": "now",
+"t": 157.368,
+"e": 157.568,
+"p": 0.14
+},
+{
+"sec": "bridge",
+"line": 6,
+"who": "tarquin",
+"w": "you",
+"t": 157.848,
+"e": 157.948,
+"p": 0.86
+},
+{
+"sec": "bridge",
+"line": 6,
+"who": "tarquin",
+"w": "see",
+"t": 158.008,
+"e": 158.208,
+"p": 0.93
+},
+{
+"sec": "bridge",
+"line": 6,
+"who": "tarquin",
+"w": "as",
+"t": 158.248,
+"e": 158.368,
+"p": 0.87
+},
+{
+"sec": "bridge",
+"line": 6,
+"who": "tarquin",
+"w": "it",
+"t": 158.428,
+"e": 158.508,
+"p": 0.97
+},
+{
+"sec": "bridge",
+"line": 6,
+"who": "tarquin",
+"w": "turns",
+"t": 158.548,
+"e": 158.908,
+"p": 0.98
+},
+{
+"sec": "bridge",
+"line": 6,
+"who": "tarquin",
+"w": "out",
+"t": 158.968,
+"e": 159.088,
+"p": 0.98
+},
+{
+"sec": "bridge",
+"line": 6,
+"who": "tarquin",
+"w": "there",
+"t": 159.128,
+"e": 159.269,
+"p": 0.96
+},
+{
+"sec": "bridge",
+"line": 6,
+"who": "tarquin",
+"w": "is",
+"t": 159.309,
+"e": 159.369,
+"p": 0.67
+},
+{
+"sec": "bridge",
+"line": 6,
+"who": "tarquin",
+"w": "very",
+"t": 159.429,
+"e": 159.689,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 6,
+"who": "tarquin",
+"w": "little",
+"t": 159.769,
+"e": 160.029,
+"p": 0.81
+},
+{
+"sec": "bridge",
+"line": 6,
+"who": "tarquin",
+"w": "clout",
+"t": 160.089,
+"e": 160.449,
+"p": 0.78
+},
+{
+"sec": "bridge",
+"line": 7,
+"who": "tarquin",
+"w": "in",
+"t": 160.529,
+"e": 160.589,
+"p": 0.92
+},
+{
+"sec": "bridge",
+"line": 7,
+"who": "tarquin",
+"w": "having",
+"t": 160.669,
+"e": 160.969,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 7,
+"who": "tarquin",
+"w": "the",
+"t": 160.989,
+"e": 161.069,
+"p": 0.91
+},
+{
+"sec": "bridge",
+"line": 7,
+"who": "tarquin",
+"w": "manager",
+"t": 161.149,
+"e": 161.65,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 7,
+"who": "tarquin",
+"w": "or",
+"t": 161.75,
+"e": 161.87,
+"p": 0.27
+},
+{
+"sec": "bridge",
+"line": 7,
+"who": "tarquin",
+"w": "any",
+"t": 161.91,
+"e": 162.03,
+"p": 0.78
+},
+{
+"sec": "bridge",
+"line": 7,
+"who": "tarquin",
+"w": "of",
+"t": 162.11,
+"e": 162.17,
+"p": 0.95
+},
+{
+"sec": "bridge",
+"line": 7,
+"who": "tarquin",
+"w": "the",
+"t": 162.21,
+"e": 162.27,
+"p": 0.9
+},
+{
+"sec": "bridge",
+"line": 7,
+"who": "tarquin",
+"w": "C",
+"t": 162.37,
+"e": 162.39,
+"p": 0.16
+},
+{
+"sec": "bridge",
+"line": 7,
+"who": "tarquin",
+"w": "suite",
+"t": 162.55,
+"e": 162.81,
+"p": 0.28
+},
+{
+"sec": "bridge",
+"line": 7,
+"who": "tarquin",
+"w": "about",
+"t": 162.83,
+"e": 163.13,
+"p": 0.44
+},
+{
+"sec": "bridge",
+"line": 8,
+"who": "bob",
+"w": "the",
+"t": 163.91,
+"e": 163.971,
+"p": 0.02
+},
+{
+"sec": "bridge",
+"line": 8,
+"who": "bob",
+"w": "speed",
+"t": 164.051,
+"e": 164.431,
+"p": 0.83
+},
+{
+"sec": "bridge",
+"line": 8,
+"who": "bob",
+"w": "the",
+"t": 164.471,
+"e": 164.551,
+"p": 0.67
+},
+{
+"sec": "bridge",
+"line": 8,
+"who": "bob",
+"w": "robots",
+"t": 164.671,
+"e": 165.291,
+"p": 0.85
+},
+{
+"sec": "bridge",
+"line": 8,
+"who": "bob",
+"w": "replaced",
+"t": 165.351,
+"e": 165.891,
+"p": 0.76
+},
+{
+"sec": "bridge",
+"line": 8,
+"who": "bob",
+"w": "us",
+"t": 165.951,
+"e": 166.051,
+"p": 0.48
+},
+{
+"sec": "bridge",
+"line": 8,
+"who": "bob",
+"w": "was",
+"t": 166.211,
+"e": 166.332,
+"p": 0.6
+},
+{
+"sec": "bridge",
+"line": 8,
+"who": "bob",
+"w": "quicker",
+"t": 166.372,
+"e": 166.672,
+"p": 0.16
+},
+{
+"sec": "bridge",
+"line": 9,
+"who": "bob",
+"w": "and",
+"t": 166.772,
+"e": 166.852,
+"p": 0.05
+},
+{
+"sec": "bridge",
+"line": 9,
+"who": "bob",
+"w": "sicker",
+"t": 166.912,
+"e": 167.212,
+"p": 0.58
+},
+{
+"sec": "bridge",
+"line": 9,
+"who": "bob",
+"w": "than",
+"t": 167.252,
+"e": 167.392,
+"p": 0.22
+},
+{
+"sec": "bridge",
+"line": 9,
+"who": "bob",
+"w": "when",
+"t": 167.432,
+"e": 167.572,
+"p": 0.67
+},
+{
+"sec": "bridge",
+"line": 9,
+"who": "bob",
+"w": "the",
+"t": 167.612,
+"e": 167.672,
+"p": 0.56
+},
+{
+"sec": "bridge",
+"line": 9,
+"who": "bob",
+"w": "government",
+"t": 167.772,
+"e": 168.292,
+"p": 0.68
+},
+{
+"sec": "bridge",
+"line": 9,
+"who": "bob",
+"w": "debased",
+"t": 168.312,
+"e": 168.853,
+"p": 0.73
+},
+{
+"sec": "bridge",
+"line": 9,
+"who": "bob",
+"w": "us",
+"t": 168.933,
+"e": 169.093,
+"p": 0.88
+},
+{
+"sec": "bridge",
+"line": 10,
+"who": "tarquin",
+"w": "back",
+"t": 169.513,
+"e": 169.773,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 10,
+"who": "tarquin",
+"w": "to",
+"t": 169.873,
+"e": 169.973,
+"p": 0.98
+},
+{
+"sec": "bridge",
+"line": 10,
+"who": "tarquin",
+"w": "that",
+"t": 170.053,
+"e": 170.273,
+"p": 0.76
+},
+{
+"sec": "bridge",
+"line": 10,
+"who": "tarquin",
+"w": "time",
+"t": 170.393,
+"e": 170.893,
+"p": 0.98
+},
+{
+"sec": "bridge",
+"line": 10,
+"who": "tarquin",
+"w": "when",
+"t": 170.933,
+"e": 171.074,
+"p": 0.88
+},
+{
+"sec": "bridge",
+"line": 10,
+"who": "tarquin",
+"w": "we",
+"t": 171.114,
+"e": 171.194,
+"p": 0.98
+},
+{
+"sec": "bridge",
+"line": 10,
+"who": "tarquin",
+"w": "very",
+"t": 171.274,
+"e": 171.534,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 10,
+"who": "tarquin",
+"w": "first",
+"t": 171.614,
+"e": 171.914,
+"p": 0.93
+},
+{
+"sec": "bridge",
+"line": 10,
+"who": "tarquin",
+"w": "met",
+"t": 171.974,
+"e": 172.194,
+"p": 0.98
+},
+{
+"sec": "bridge",
+"line": 11,
+"who": "tarquin",
+"w": "I",
+"t": 172.974,
+"e": 172.994,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 11,
+"who": "tarquin",
+"w": "do",
+"t": 173.014,
+"e": 173.094,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 11,
+"who": "tarquin",
+"w": "regret",
+"t": 173.214,
+"e": 173.615,
+"p": 1.0
+},
+{
+"sec": "bridge",
+"line": 11,
+"who": "tarquin",
+"w": "that",
+"t": 173.695,
+"e": 173.855,
+"p": 0.39
+},
+{
+"sec": "bridge",
+"line": 11,
+"who": "tarquin",
+"w": "I",
+"t": 173.995,
+"e": 174.015,
+"p": 0.98
+},
+{
+"sec": "bridge",
+"line": 11,
+"who": "tarquin",
+"w": "judged",
+"t": 174.095,
+"e": 174.455,
+"p": 0.97
+},
+{
+"sec": "bridge",
+"line": 11,
+"who": "tarquin",
+"w": "you",
+"t": 174.495,
+"e": 174.615,
+"p": 0.96
+},
+{
+"sec": "bridge",
+"line": 11,
+"who": "tarquin",
+"w": "I",
+"t": 175.235,
+"e": 175.255,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 11,
+"who": "tarquin",
+"w": "was",
+"t": 175.295,
+"e": 175.435,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 11,
+"who": "tarquin",
+"w": "wrong",
+"t": 175.475,
+"e": 175.756,
+"p": 0.91
+},
+{
+"sec": "bridge",
+"line": 12,
+"who": "bob",
+"w": "yeah",
+"t": 176.016,
+"e": 176.396,
+"p": 0.5
+},
+{
+"sec": "bridge",
+"line": 12,
+"who": "bob",
+"w": "I",
+"t": 176.476,
+"e": 176.496,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 12,
+"who": "bob",
+"w": "don't",
+"t": 176.516,
+"e": 176.676,
+"p": 0.75
+},
+{
+"sec": "bridge",
+"line": 12,
+"who": "bob",
+"w": "begrudge",
+"t": 176.716,
+"e": 177.236,
+"p": 0.92
+},
+{
+"sec": "bridge",
+"line": 12,
+"who": "bob",
+"w": "you",
+"t": 177.256,
+"e": 177.396,
+"p": 0.69
+},
+{
+"sec": "bridge",
+"line": 13,
+"who": "bob",
+"w": "we",
+"t": 177.616,
+"e": 177.696,
+"p": 0.98
+},
+{
+"sec": "bridge",
+"line": 13,
+"who": "bob",
+"w": "were",
+"t": 177.776,
+"e": 177.956,
+"p": 0.94
+},
+{
+"sec": "bridge",
+"line": 13,
+"who": "bob",
+"w": "on",
+"t": 178.037,
+"e": 178.097,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 13,
+"who": "bob",
+"w": "the",
+"t": 178.137,
+"e": 178.217,
+"p": 0.89
+},
+{
+"sec": "bridge",
+"line": 13,
+"who": "bob",
+"w": "same",
+"t": 178.317,
+"e": 178.617,
+"p": 1.0
+},
+{
+"sec": "bridge",
+"line": 13,
+"who": "bob",
+"w": "side",
+"t": 178.677,
+"e": 179.057,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 13,
+"who": "bob",
+"w": "all",
+"t": 179.157,
+"e": 179.397,
+"p": 0.95
+},
+{
+"sec": "bridge",
+"line": 13,
+"who": "bob",
+"w": "along",
+"t": 179.457,
+"e": 179.937,
+"p": 0.97
+},
+{
+"sec": "bridge",
+"line": 14,
+"who": "tarquin",
+"w": "well",
+"t": 180.117,
+"e": 180.257,
+"p": 0.4
+},
+{
+"sec": "bridge",
+"line": 14,
+"who": "tarquin",
+"w": "we",
+"t": 180.297,
+"e": 180.378,
+"p": 0.95
+},
+{
+"sec": "bridge",
+"line": 14,
+"who": "tarquin",
+"w": "don't",
+"t": 180.498,
+"e": 180.818,
+"p": 0.76
+},
+{
+"sec": "bridge",
+"line": 14,
+"who": "tarquin",
+"w": "have",
+"t": 180.858,
+"e": 181.158,
+"p": 0.92
+},
+{
+"sec": "bridge",
+"line": 14,
+"who": "tarquin",
+"w": "long",
+"t": 181.258,
+"e": 181.758,
+"p": 0.97
+},
+{
+"sec": "bridge",
+"line": 15,
+"who": "tarquin",
+"w": "and",
+"t": 183.639,
+"e": 183.739,
+"p": 0.67
+},
+{
+"sec": "bridge",
+"line": 15,
+"who": "tarquin",
+"w": "by",
+"t": 183.779,
+"e": 183.919,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 15,
+"who": "tarquin",
+"w": "the",
+"t": 183.979,
+"e": 184.039,
+"p": 0.84
+},
+{
+"sec": "bridge",
+"line": 15,
+"who": "tarquin",
+"w": "time",
+"t": 184.139,
+"e": 184.499,
+"p": 0.99
+},
+{
+"sec": "bridge",
+"line": 15,
+"who": "tarquin",
+"w": "it",
+"t": 184.559,
+"e": 184.639,
+"p": 0.97
+},
+{
+"sec": "bridge",
+"line": 15,
+"who": "tarquin",
+"w": "hits",
+"t": 184.679,
+"e": 184.979,
+"p": 0.97
+},
+{
+"sec": "bridge",
+"line": 15,
+"who": "tarquin",
+"w": "we'll",
+"t": 185.04,
+"e": 185.18,
+"p": 0.64
+},
+{
+"sec": "bridge",
+"line": 15,
+"who": "tarquin",
+"w": "be",
+"t": 185.22,
+"e": 185.32,
+"p": 0.54
+},
+{
+"sec": "bridge",
+"line": 15,
+"who": "tarquin",
+"w": "gone",
+"t": 185.46,
+"e": 185.82,
+"p": 0.23
+}
+]

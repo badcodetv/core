@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/timeline/merge-r3/bob.mp4",
+ "made": "2026-12-01T16:59:07+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "ffmpeg",
+ "tool": "docs/stories/camping/mv-song3/cut/merge.py",
+ "why": "real man dissolves into his balaclava, Kai r2 note at3599"
+}

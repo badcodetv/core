@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/master/camping-music-video-2026-12-01.mp4",
+ "made": "2026-12-01T16:59:07+00:00",
+ "by": "claude",
+ "kind": "cut",
+ "engine": "ffmpeg",
+ "tool": "scripts/camping/mv-master.py",
+ "parent": "/mnt/d/badcode-videos/camping-music/timeline/cut-v2-r3/edl.json",
+ "why": "upload master of r3"
+}

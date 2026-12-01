@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/timeline/merge-r3/wine-still.mp4",
+ "made": "2026-12-01T16:59:07+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "ffmpeg",
+ "tool": "zoompan",
+ "parent": "/mnt/d/badcode-videos/camping-music/r3-shots/wine-a.png",
+ "why": "push on the wine still"
+}

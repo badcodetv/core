@@ -1,0 +1,862 @@
+{
+ "V1": [
+  {
+   "start": 0.0,
+   "end": 1.04,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st11d-st11d-b.mp4",
+   "in": 0.3
+  },
+  {
+   "start": 1.04,
+   "end": 1.76,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st04d-st04d-b.mp4",
+   "in": 1.0
+  },
+  {
+   "start": 1.76,
+   "end": 2.44,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st02-st02-b.mp4",
+   "in": 0.2
+  },
+  {
+   "start": 2.44,
+   "end": 2.8,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st03-st03-a.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 2.8,
+   "end": 3.1199999999999997,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st04-st04-a.mp4",
+   "in": 1.0
+  },
+  {
+   "start": 3.12,
+   "end": 3.24,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st11p-st11p-a.mp4",
+   "in": 2.4
+  },
+  {
+   "start": 3.24,
+   "end": 3.8400000000000003,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st11d-st11d-b.mp4",
+   "in": 2.52
+  },
+  {
+   "start": 3.84,
+   "end": 3.96,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st11p-st11p-a.mp4",
+   "in": 3.08
+  },
+  {
+   "start": 3.96,
+   "end": 4.52,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st11d-st11d-b.mp4",
+   "in": 3.2
+  },
+  {
+   "start": 4.52,
+   "end": 5.199999999999999,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st05-st05-a.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 5.2,
+   "end": 5.5600000000000005,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st03-st03-a.mp4",
+   "in": 3.0
+  },
+  {
+   "start": 5.56,
+   "end": 6.6,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st06-st06-b.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 6.6,
+   "end": 8.0,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st04-st04-a.mp4",
+   "in": 3.0
+  },
+  {
+   "start": 8.0,
+   "end": 8.68,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st05-st05-a.mp4",
+   "in": 2.0
+  },
+  {
+   "start": 8.68,
+   "end": 10.08,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st07-st07-b.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 10.08,
+   "end": 11.36,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/2.mp4",
+   "in": 0.3
+  },
+  {
+   "start": 11.36,
+   "end": 13.44,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-m12g-m12gr9-a.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 13.44,
+   "end": 15.28,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/4.mp4",
+   "in": 2.6
+  },
+  {
+   "start": 15.28,
+   "end": 18.6,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-s02g-s02gr9-a.mp4",
+   "in": 0.6
+  },
+  {
+   "start": 18.6,
+   "end": 19.88,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/1.mp4",
+   "in": 4.2
+  },
+  {
+   "start": 19.88,
+   "end": 22.12,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/6.mp4",
+   "in": 3.7
+  },
+  {
+   "start": 22.12,
+   "end": 24.36,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-s03g-s03gr9-a.mp4",
+   "in": 2.8
+  },
+  {
+   "start": 24.36,
+   "end": 25.72,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-t25-t25r2-b.mp4",
+   "in": 0.3
+  },
+  {
+   "start": 25.72,
+   "end": 27.64,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-s03g-s03gr9-a.mp4",
+   "in": 5.2
+  },
+  {
+   "start": 27.64,
+   "end": 28.84,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/2.mp4",
+   "in": 1
+  },
+  {
+   "start": 28.84,
+   "end": 30.04,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-s04g-s04gr9-a.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 30.04,
+   "end": 32.6,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/68.mp4",
+   "in": 1
+  },
+  {
+   "start": 32.6,
+   "end": 34.2,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-s05g-s05gr9-a.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 34.2,
+   "end": 35.56,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/17.mp4",
+   "in": 1
+  },
+  {
+   "start": 35.56,
+   "end": 36.6,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/8.mp4",
+   "in": 0.8
+  },
+  {
+   "start": 36.6,
+   "end": 38.16,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/5.mp4",
+   "in": 6.8
+  },
+  {
+   "start": 38.16,
+   "end": 40.24,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-s04g-s04gr9-a.mp4",
+   "in": 3
+  },
+  {
+   "start": 40.24,
+   "end": 41.44,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/14.mp4",
+   "in": 3.7
+  },
+  {
+   "start": 41.44,
+   "end": 43.0,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-s05g-s05gr9-a.mp4",
+   "in": 3.4
+  },
+  {
+   "start": 43.0,
+   "end": 44.2,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-b6-b6r1-b.mp4",
+   "in": 0.6
+  },
+  {
+   "start": 44.2,
+   "end": 45.92,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-ly07-ly07-a.mp4",
+   "in": 4.9
+  },
+  {
+   "start": 45.92,
+   "end": 48.36,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-s06g-s06gr9-a.mp4",
+   "in": 0.8
+  },
+  {
+   "start": 48.36,
+   "end": 50.08,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-b26-b26r2-a.mp4",
+   "in": 1
+  },
+  {
+   "start": 50.08,
+   "end": 51.12,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-s06g-s06gr9-a.mp4",
+   "in": 4
+  },
+  {
+   "start": 51.12,
+   "end": 52.16,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/14.mp4",
+   "in": 1.5
+  },
+  {
+   "start": 52.16,
+   "end": 54.76,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-s02g-s02gr9-a.mp4",
+   "in": 4.6
+  },
+  {
+   "start": 54.76,
+   "end": 56.16,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st07-st07-b.mp4",
+   "in": 2.5
+  },
+  {
+   "start": 56.16,
+   "end": 57.52,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st05-st05-a.mp4",
+   "in": 0.4
+  },
+  {
+   "start": 57.52,
+   "end": 58.92,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-b1-b1r1-a.mp4",
+   "in": 2
+  },
+  {
+   "start": 58.92,
+   "end": 60.28,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st04-st04-a.mp4",
+   "in": 0.6
+  },
+  {
+   "start": 60.28,
+   "end": 61.68,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st06-st06-b.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 61.68,
+   "end": 63.04,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/4.mp4",
+   "in": 3.2
+  },
+  {
+   "start": 63.04,
+   "end": 64.48,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-b22-b22r2-a.mp4",
+   "in": 1
+  },
+  {
+   "start": 64.48,
+   "end": 65.84,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/2.mp4",
+   "in": 0
+  },
+  {
+   "start": 65.84,
+   "end": 67.2,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st11p-st11p-a.mp4",
+   "in": 1
+  },
+  {
+   "start": 67.2,
+   "end": 68.6,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st05-st05-a.mp4",
+   "in": 4.6
+  },
+  {
+   "start": 68.6,
+   "end": 69.96,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-b25-b25r2-b.mp4",
+   "in": 2.6
+  },
+  {
+   "start": 69.96,
+   "end": 71.36,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/11.mp4",
+   "in": 3.4
+  },
+  {
+   "start": 71.36,
+   "end": 72.76,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/8.mp4",
+   "in": 6
+  },
+  {
+   "start": 72.76,
+   "end": 74.12,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st07-st07-b.mp4",
+   "in": 5.4
+  },
+  {
+   "start": 74.12,
+   "end": 75.52,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-b24-b24r2-b.mp4",
+   "in": 1
+  },
+  {
+   "start": 75.52,
+   "end": 76.92,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/3.mp4",
+   "in": 3.2
+  },
+  {
+   "start": 76.92,
+   "end": 78.08,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t04g-t04gr9-a.mp4",
+   "in": 0.3
+  },
+  {
+   "start": 78.08,
+   "end": 79.48,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/53.mp4",
+   "in": 2
+  },
+  {
+   "start": 79.48,
+   "end": 81.24,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t03g-t03gr9-b.mp4",
+   "in": 0.8
+  },
+  {
+   "start": 81.24,
+   "end": 82.28,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/17.1.mp4",
+   "in": 1.5
+  },
+  {
+   "start": 82.28,
+   "end": 83.32,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/3.mp4",
+   "in": 0.2
+  },
+  {
+   "start": 83.32,
+   "end": 85.04,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t04g-t04gr9-a.mp4",
+   "in": 3
+  },
+  {
+   "start": 85.04,
+   "end": 86.44,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/14.mp4",
+   "in": 1
+  },
+  {
+   "start": 86.44,
+   "end": 88.16,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t05g-t05gr9-a.mp4",
+   "in": 0.6
+  },
+  {
+   "start": 88.16,
+   "end": 89.56,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/7.mp4",
+   "in": 1
+  },
+  {
+   "start": 89.56,
+   "end": 90.76,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t05g-t05gr9-a.mp4",
+   "in": 3.2
+  },
+  {
+   "start": 90.76,
+   "end": 91.8,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/42.mp4",
+   "in": 1
+  },
+  {
+   "start": 91.8,
+   "end": 93.64,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t08g-t08gr9-a.mp4",
+   "in": 0.6
+  },
+  {
+   "start": 93.64,
+   "end": 94.4,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/45.mp4",
+   "in": 0
+  },
+  {
+   "start": 94.4,
+   "end": 96.84,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t06gf-t06gfr8-a.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 96.84,
+   "end": 98.24,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-t23-t23r2-a.mp4",
+   "in": 1.4
+  },
+  {
+   "start": 98.24,
+   "end": 99.8,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t07g-t07gr9-a.mp4",
+   "in": 0.3
+  },
+  {
+   "start": 99.8,
+   "end": 101.2,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/28.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 101.2,
+   "end": 102.4,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t07g-t07gr9-a.mp4",
+   "in": 2.6
+  },
+  {
+   "start": 102.4,
+   "end": 104.8,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t08g-t08gr9-a.mp4",
+   "in": 3.4
+  },
+  {
+   "start": 104.8,
+   "end": 105.88,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/24.mp4",
+   "in": 2.1
+  },
+  {
+   "start": 105.88,
+   "end": 107.92,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/37.mov",
+   "in": 2.8
+  },
+  {
+   "start": 107.92,
+   "end": 109.68,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t03g-t03gr9-b.mp4",
+   "in": 3.6
+  },
+  {
+   "start": 109.68,
+   "end": 111.04,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-t2-t2r1-a.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 111.04,
+   "end": 112.28,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t05g-t05gr9-a.mp4",
+   "in": 5.6
+  },
+  {
+   "start": 112.28,
+   "end": 113.68,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/20.mp4",
+   "in": 0.4
+  },
+  {
+   "start": 113.68,
+   "end": 115.76,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t08g-t08gr9-a.mp4",
+   "in": 5.85
+  },
+  {
+   "start": 115.76,
+   "end": 117.2,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/27.mp4",
+   "in": 2.8
+  },
+  {
+   "start": 117.2,
+   "end": 118.52,
+   "src": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t03g-t03gr9-b.mp4",
+   "in": 6.2
+  },
+  {
+   "start": 118.52,
+   "end": 119.92,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st07-st07-b.mp4",
+   "in": 3.9
+  },
+  {
+   "start": 119.92,
+   "end": 121.28,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/8.mp4",
+   "in": 3.0
+  },
+  {
+   "start": 121.28,
+   "end": 122.68,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-t21-t21r2-b.mp4",
+   "in": 0.6
+  },
+  {
+   "start": 122.68,
+   "end": 124.08,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/11.mp4",
+   "in": 5
+  },
+  {
+   "start": 124.08,
+   "end": 125.44,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/15.mov",
+   "in": 6.8
+  },
+  {
+   "start": 125.44,
+   "end": 126.84,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st06-st06-b.mp4",
+   "in": 3.2
+  },
+  {
+   "start": 126.84,
+   "end": 128.24,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-t24-t24r2-b.mp4",
+   "in": 0.6
+  },
+  {
+   "start": 128.24,
+   "end": 129.6,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/4.mp4",
+   "in": 8.55
+  },
+  {
+   "start": 129.6,
+   "end": 131.0,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/9.mp4",
+   "in": 3.0
+  },
+  {
+   "start": 131.0,
+   "end": 132.4,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st05-st05-a.mp4",
+   "in": 2.4
+  },
+  {
+   "start": 132.4,
+   "end": 133.76,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-t4-t4r1-a.mp4",
+   "in": 2.4
+  },
+  {
+   "start": 133.76,
+   "end": 135.16,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/7.mp4",
+   "in": 0
+  },
+  {
+   "start": 135.16,
+   "end": 136.56,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/13.mp4",
+   "in": 6.5
+  },
+  {
+   "start": 136.56,
+   "end": 137.92,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st04-st04-a.mp4",
+   "in": 4.6
+  },
+  {
+   "start": 137.92,
+   "end": 139.32,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-u23-u23r2-b.mp4",
+   "in": 0.4
+  },
+  {
+   "start": 139.32,
+   "end": 140.36,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/2.mp4",
+   "in": 7.5
+  },
+  {
+   "start": 140.36,
+   "end": 141.8,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-re01-re01-a.mp4",
+   "in": 1.2
+  },
+  {
+   "start": 141.8,
+   "end": 143.52,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du07x-du07x-b.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 143.52,
+   "end": 144.92,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-b23-b23r2-b.mp4",
+   "in": 0.4
+  },
+  {
+   "start": 144.92,
+   "end": 145.8,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du07x-du07x-b.mp4",
+   "in": 2.8
+  },
+  {
+   "start": 145.8,
+   "end": 147.28,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du02x-du02x-b.mp4",
+   "in": 2.6
+  },
+  {
+   "start": 147.28,
+   "end": 148.24,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-t21-t21r2-b.mp4",
+   "in": 3.2
+  },
+  {
+   "start": 148.24,
+   "end": 148.96,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-ly01-ly01-a.mp4",
+   "in": 0.4
+  },
+  {
+   "start": 148.96,
+   "end": 149.64,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-ly02-ly02-a.mp4",
+   "in": 2
+  },
+  {
+   "start": 149.64,
+   "end": 152.24,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du03-du03-b.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 152.24,
+   "end": 153.84,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-ly03-ly03-a.mp4",
+   "in": 3
+  },
+  {
+   "start": 153.84,
+   "end": 155.2,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du03-du03-b.mp4",
+   "in": 3.2
+  },
+  {
+   "start": 155.2,
+   "end": 156.6,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-ly04-ly04-a.mp4",
+   "in": 1.2
+  },
+  {
+   "start": 156.6,
+   "end": 157.84,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/33.mp4",
+   "in": 1
+  },
+  {
+   "start": 157.84,
+   "end": 159.6,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du04-du04-b.mp4",
+   "in": 0.6
+  },
+  {
+   "start": 159.6,
+   "end": 160.8,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-re04-re04-a.mp4",
+   "in": 4.25
+  },
+  {
+   "start": 160.8,
+   "end": 162.0,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/33.mp4",
+   "in": 1.4
+  },
+  {
+   "start": 162.0,
+   "end": 163.6,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-ly05-ly05-a.mp4",
+   "in": 2
+  },
+  {
+   "start": 163.6,
+   "end": 164.96,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du03-du03-b.mp4",
+   "in": 5
+  },
+  {
+   "start": 164.96,
+   "end": 166.72,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-ly06-ly06-a.mp4",
+   "in": 4
+  },
+  {
+   "start": 166.72,
+   "end": 168.12,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du07x-du07x-b.mp4",
+   "in": 4.8
+  },
+  {
+   "start": 168.12,
+   "end": 169.28,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/29.mp4",
+   "in": 1
+  },
+  {
+   "start": 169.28,
+   "end": 170.92,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/4.mp4",
+   "in": 6.7
+  },
+  {
+   "start": 170.92,
+   "end": 172.84,
+   "src": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/new clips/19.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 172.84,
+   "end": 174.4,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du06x-du06x-a.mp4",
+   "in": 2.5
+  },
+  {
+   "start": 174.4,
+   "end": 176.0,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-re06-re06-b.mp4",
+   "in": 2.0
+  },
+  {
+   "start": 176.0,
+   "end": 177.04,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du07x-du07x-b.mp4",
+   "in": 6.2
+  },
+  {
+   "start": 177.04,
+   "end": 178.08,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-re05-re05-b.mp4",
+   "in": 5.6
+  },
+  {
+   "start": 178.08,
+   "end": 179.48,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du08-du08-b.mp4",
+   "in": 2.97
+  },
+  {
+   "start": 179.48,
+   "end": 180.56,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-re06-re06-b.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 180.56,
+   "end": 181.96,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du04-du04-b.mp4",
+   "in": 4.5
+  },
+  {
+   "start": 181.96,
+   "end": 183.08,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-re01-re01-a.mp4",
+   "in": 6
+  },
+  {
+   "start": 183.08,
+   "end": 185.56,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-du09-du09-a.mp4",
+   "in": 0.5
+  },
+  {
+   "start": 185.56,
+   "end": 186.96,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st11p-st11p-a.mp4",
+   "in": 4
+  },
+  {
+   "start": 186.96,
+   "end": 188.32,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st06-st06-b.mp4",
+   "in": 5.4
+  },
+  {
+   "start": 188.32,
+   "end": 189.72,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/35.mp4",
+   "in": 0.4
+  },
+  {
+   "start": 189.72,
+   "end": 191.12,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/12.mp4",
+   "in": 5.0
+  },
+  {
+   "start": 191.12,
+   "end": 192.52,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st04-st04-a.mp4",
+   "in": 6.2
+  },
+  {
+   "start": 192.52,
+   "end": 193.92,
+   "src": "/mnt/d/badcode-videos/camping-music/action/video/premiere/ca-x4-x4r1-a.mp4",
+   "in": 2
+  },
+  {
+   "start": 193.92,
+   "end": 195.32,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/11.mp4",
+   "in": 1
+  },
+  {
+   "start": 195.32,
+   "end": 196.72,
+   "src": "/mnt/d/badcode-videos/camping-music/clips/badcode guy/8.mp4",
+   "in": 8.2
+  },
+  {
+   "start": 196.72,
+   "end": 198.04,
+   "src": "/mnt/d/badcode-videos/camping-music/r10/video/premiere/r10-st07-st07-b.mp4",
+   "in": 0.6
+  },
+  {
+   "start": 198.04,
+   "end": 201.56,
+   "src": "/mnt/d/badcode-videos/camping-music/badcode logo designs/draft 1/4.mp4",
+   "in": 1.36
+  }
+ ]
+}

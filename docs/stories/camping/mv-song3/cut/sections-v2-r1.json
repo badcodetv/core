@@ -1,0 +1,312 @@
+{
+ "beats": [
+  {
+   "id": "0",
+   "title": "Opening: the stadium",
+   "start": 0,
+   "dur": 10.08,
+   "see": "",
+   "lines": []
+  },
+  {
+   "id": "1",
+   "title": "Intro: the tunnel run",
+   "start": 10.08,
+   "dur": 8.08,
+   "see": "",
+   "lines": [
+    {
+     "i": 0,
+     "who": "hook",
+     "name": "hook",
+     "t": 10.82,
+     "dur": 5.67,
+     "text": "Once again, and you catching my eye, and you looking to decide in shame, but why now?",
+     "by": "kai"
+    },
+    {
+     "i": 1,
+     "who": "hook",
+     "name": "hook",
+     "t": 16.56,
+     "dur": 4.99,
+     "text": "Let me explain how I'm just poor, you keep on walking through that Waitrose door!",
+     "by": "kai"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Verse 1 (Bob)",
+   "start": 18.16,
+   "dur": 36.6,
+   "see": "",
+   "lines": [
+    {
+     "i": 0,
+     "who": "bob",
+     "name": "Bob",
+     "t": 21.68,
+     "dur": 5.43,
+     "text": "Presenting yourself with your shiny teeth, fucking sense of entitlement and self-belief,",
+     "by": "kai"
+    },
+    {
+     "i": 1,
+     "who": "bob",
+     "name": "Bob",
+     "t": 27.82,
+     "dur": 5.0,
+     "text": "that you think your deals are slick, but I bet that you paid for your wheels on tip.",
+     "by": "kai"
+    },
+    {
+     "i": 2,
+     "who": "bob",
+     "name": "Bob",
+     "t": 32.82,
+     "dur": 5.01,
+     "text": "Cash on the bank for your white tank, four tons of steel, just to get a meal deal.",
+     "by": "kai"
+    },
+    {
+     "i": 3,
+     "who": "bob",
+     "name": "Bob",
+     "t": 38.02,
+     "dur": 5.36,
+     "text": "You got cheese, but I want cheddar, I can't live like this forever.",
+     "by": "kai"
+    },
+    {
+     "i": 4,
+     "who": "bob",
+     "name": "Bob",
+     "t": 43.64,
+     "dur": 5.49,
+     "text": "I might be insane, but I do want change, let's see what we can erase.",
+     "by": "kai"
+    },
+    {
+     "i": 5,
+     "who": "bob",
+     "name": "Bob",
+     "t": 49.22,
+     "dur": 6.21,
+     "text": "Now I insist that I hold that door, please sir, can I fucking have some more?",
+     "by": "kai"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Hook 1",
+   "start": 54.76,
+   "dur": 22.2,
+   "see": "",
+   "lines": []
+  },
+  {
+   "id": "4",
+   "title": "Verse 2 (Tarquin)",
+   "start": 76.96,
+   "dur": 41.56,
+   "see": "",
+   "lines": [
+    {
+     "i": 0,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 77.1,
+     "dur": 6.2,
+     "text": "You are intent on living in a tent, it's a lack of work ethic, it's pathetic, getting paralytic.",
+     "by": "kai"
+    },
+    {
+     "i": 1,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 83.3,
+     "dur": 4.52,
+     "text": "It seems that you are just a bum, drowning your sorrow until tomorrow comes.",
+     "by": "kai"
+    },
+    {
+     "i": 2,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 88.04,
+     "dur": 4.02,
+     "text": "Prospects exist, and now I insist, but you just stopped the grift.",
+     "by": "kai"
+    },
+    {
+     "i": 3,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 92.14,
+     "dur": 4.89,
+     "text": "What about if we tax the rich? What the fuck you think this is, bitch?",
+     "by": "kai"
+    },
+    {
+     "i": 4,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 97.1,
+     "dur": 4.96,
+     "text": "I work hard, hard to pay for my yard, paying my tax with a platinum card.",
+     "by": "kai"
+    },
+    {
+     "i": 5,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 102.14,
+     "dur": 5.68,
+     "text": "You want change, but my pockets are empty, the only thing I'm changing is the lane in my M3.",
+     "by": "kai"
+    },
+    {
+     "i": 6,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 107.82,
+     "dur": 5.41,
+     "text": "If you worked hard, then you could have plenty, Fenty, all you now seem to do is resent me.",
+     "by": "kai"
+    },
+    {
+     "i": 7,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 113.38,
+     "dur": 5.31,
+     "text": "Wealth gap, fucking what a load of crap, now please let me drink my Chateau Nerf, dude.",
+     "by": "kai"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "title": "Hook 2",
+   "start": 118.52,
+   "dur": 22.04,
+   "see": "",
+   "lines": []
+  },
+  {
+   "id": "6",
+   "title": "Bridge: the face-off",
+   "start": 140.56,
+   "dur": 45.0,
+   "see": "",
+   "lines": [
+    {
+     "i": 0,
+     "who": "bob",
+     "name": "Bob",
+     "t": 140.88,
+     "dur": 4.85,
+     "text": "Oh shit, here we both are, living in a car park, rained on in the fucking dark.",
+     "by": "kai"
+    },
+    {
+     "i": 1,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 145.78,
+     "dur": 3.75,
+     "text": "Went down the wrong track, then I got the sack, then I drank, broke my back.",
+     "by": "kai"
+    },
+    {
+     "i": 2,
+     "who": "both",
+     "name": "both",
+     "t": 149.6,
+     "dur": 4.2,
+     "text": "Now I'm in the last part, the AI does the fast part.",
+     "by": "kai"
+    },
+    {
+     "i": 3,
+     "who": "both",
+     "name": "both",
+     "t": 153.8,
+     "dur": 3.9,
+     "text": "Now the real question is, will it allow, because it's in charge now.",
+     "by": "kai"
+    },
+    {
+     "i": 4,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 157.7,
+     "dur": 5.79,
+     "text": "You see, as it turns out, there is very little clout in having the manager or any of the C-suite about.",
+     "by": "kai"
+    },
+    {
+     "i": 5,
+     "who": "bob",
+     "name": "Bob",
+     "t": 163.74,
+     "dur": 5.38,
+     "text": "The speed the robots replaced us was quicker and sicker than when the government debased us.",
+     "by": "kai"
+    },
+    {
+     "i": 6,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 169.22,
+     "dur": 5.54,
+     "text": "Back to that time when we very first met, I do regret that I judged you.",
+     "by": "kai"
+    },
+    {
+     "i": 7,
+     "who": "bob",
+     "name": "Bob",
+     "t": 174.76,
+     "dur": 6.94,
+     "text": "I was wrong, yeah, I don't begrudge you. We were on the same side all along, but we don't have long.",
+     "by": "kai"
+    },
+    {
+     "i": 8,
+     "who": "both",
+     "name": "both",
+     "t": 182.09,
+     "dur": 3.24,
+     "text": "And by the time it hits, we'll be gone.",
+     "by": "kai"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "title": "Hook 3",
+   "start": 185.56,
+   "dur": 12.48,
+   "see": "",
+   "lines": []
+  },
+  {
+   "id": "8",
+   "title": "End card",
+   "start": 198.04,
+   "see": "",
+   "lines": [],
+   "dur": 3.52
+  }
+ ],
+ "flags": [
+  "Best effort: every shot moved to its lyric and the nearest beat by measurement, not by ear.",
+  "The new hooks: speech-to-text heard no words in them, so hooks 1-3 show no lyric lines; hook pictures are placed on the beat only.",
+  "Hook 3 and the outro are 31 s in song 2 and 16 s here. Left out: 16.mp4, 29.mp4 (both), u25, 17.mp4, and most of the long 16.mov hold.",
+  "The two-shot at the end of the bridge (du09) holds longer: the new song leaves more room before the last drop.",
+  "Clip ran short: 101.88 rap t07g (V1): starts 0.04s earlier in the clip"
+ ]
+}
