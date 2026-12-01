@@ -308,3 +308,10 @@ being opened inside WSL." Any page for Kai or Jack (a local timeline, a picks pa
 for automation only: never navigate it to a page as a way of showing it, and check our own pages with curl or a headless
 browser instead.
 
+## Stills in story order go on the storyboard page, always (Kai, 2026-12-01)
+
+Kai asked for "look and feel slides" of Karen's new ending and got a Slides deck: a new format, beside a storyboard tool we already
+had. "Let's upgrade the storyboard then and make sure that we would always use that." So: look and feel, slides of the
+shots, "how will it look" = `scripts/scene/build-storyboard.py` (`scene-images`, "The storyboard"). Before making a new
+kind of page for a request, check `scripts/scene/` for the builder that already does it. The storyboard stays an artifact
+for now, not local (Kai, same day: "we don't do storyboards that often").

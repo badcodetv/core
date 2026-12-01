@@ -78,21 +78,31 @@ textarea { width: 100%; box-sizing: border-box; margin-top: 6px; background: var
 dialog { border: 0; padding: 0; background: transparent; max-width: 96vw; color: var(--fg); }
 dialog::backdrop { background: rgba(0,0,0,.92); }
 #lb img { max-width: 96vw; max-height: 86vh; display: block; }
-#play { width: min(1200px, 96vw); }
-#play img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; background: #000; }
-#play .ph { aspect-ratio: 16/9; display: grid; place-items: center; border: 1px dashed var(--line); color: var(--muted); }
-#play .cap { display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; margin-top: 10px; }
-#play .cap .title { font-size: 1.4rem; }
-#play .pl { font-family: var(--mono); font-size: 13px; margin: 6px 0 0; }
-#play .an { color: var(--muted); font-size: 13.5px; margin: 4px 0 0; }
-#play .ctl { display: flex; gap: 8px; margin-top: 12px; justify-content: flex-end; }
+.status-tag { font-family: var(--mono); font-size: 11px; letter-spacing: .04em; padding: 2px 8px; background: var(--panel2); color: var(--fg); }
+.status-tag.s-new { background: #7d2a22; } .status-tag.s-have { background: #24523a; } .status-tag.s-edit { background: #5a4a1e; }
+.move { margin: 0 0 12px; max-width: 65ch; } .move b, .flag b { font-weight: 600; }
+.flag { margin: 10px 0 0; padding: 6px 10px; background: #3a2f12; color: #f0d48a; font-size: 13.5px; }
+.optnone { color: var(--muted); font-size: 13.5px; }
+/* Present view: one frame per screen */
+#play { width: 100vw; height: 100dvh; max-width: none; max-height: none; background: var(--bg); box-sizing: border-box; padding-top: max(20px, env(safe-area-inset-top, 0px)); padding-bottom: max(20px, env(safe-area-inset-bottom, 0px)); padding-left: max(24px, env(safe-area-inset-left, 0px)); padding-right: max(24px, env(safe-area-inset-right, 0px)); overflow: auto; }
+#play[open] { display: grid; grid-template-columns: minmax(0, 1fr) 330px; grid-template-rows: minmax(0, 1fr) auto auto; gap: 16px 28px; }
+#pv { min-width: 0; min-height: 0; display: grid; }
+#pv img { width: 100%; height: 100%; min-height: 0; object-fit: contain; object-position: left top; display: block; }
+#pv .ph { display: grid; place-items: center; border: 1px dashed var(--line); color: var(--muted); }
+.pside { min-width: 0; overflow: auto; display: grid; align-content: start; gap: 12px; }
+.pside .title { font-size: 2rem; } .pside .tags { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.pside p { margin: 0; } #pa { color: #cfcbd2; }
+#pl { grid-column: 1 / -1; margin: 0; font-size: clamp(1.2rem, 2.3vw, 2rem); line-height: 1.3; max-width: 60ch; text-wrap: balance; min-height: 1.3em; }
+#play .ctl { grid-column: 1 / -1; display: flex; gap: 10px; align-items: center; } #play .ctl .status { margin-right: auto; } #play .ctl .btn { white-space: nowrap; }
+#play .alts { margin: 0; } #play textarea { margin-top: 4px; min-height: 74px; }
+@media (max-width: 860px) { #play[open] { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; align-content: start; } #pv img { height: auto; } .pside { order: 2; } #pl { order: 1; } #play .ctl { order: 3; position: sticky; bottom: 0; background: var(--bg); padding-block: 8px; } }
 </style>
 
 <div class="wrap">
   <h1><!--HEADING--></h1>
   <p class="intro"><!--INTRO--></p>
   <div class="bar">
-    <button class="btn" type="button" id="playbtn">▶ Flip through the reel</button>
+    <button class="btn" type="button" id="playbtn">▶ Present</button>
     <span class="status" id="status">Connecting to the shared picks…</span>
   </div>
   <nav id="nav" aria-label="Acts"></nav>
@@ -100,11 +110,17 @@ dialog::backdrop { background: rgba(0,0,0,.92); }
   <div id="reel"></div>
 </div>
 <dialog id="lb"><img alt=""></dialog>
-<dialog id="play" aria-label="Reel">
+<dialog id="play" aria-label="Storyboard, one frame at a time">
   <div id="pv"></div>
-  <div class="cap"><span class="num" id="pn"></span><span class="title" id="pt"></span><span class="tag" id="pg"></span></div>
-  <p class="pl" id="pl"></p><p class="an" id="pa"></p>
-  <div class="ctl"><button class="btn ghost" type="button" id="prev">← Back</button><button class="btn" type="button" id="next">Next →</button><button class="btn ghost" type="button" id="close">Close</button></div>
+  <div class="pside">
+    <div class="tags"><span class="num" id="pn"></span><span class="status-tag" id="ps"></span><span class="tag" id="pg"></span></div>
+    <div class="title" id="pt"></div>
+    <p id="pa"></p><p class="flag" id="pf"></p>
+    <div class="alts" id="palts"></div>
+    <div><label class="note" for="pnote" style="margin:0">Your note on this frame</label><textarea id="pnote" placeholder="What should change here?"></textarea><div class="saved" id="psaved"></div></div>
+  </div>
+  <p id="pl"></p>
+  <div class="ctl"><span class="status" id="pstat"></span><button class="btn ghost" type="button" id="prev">← Back</button><button class="btn" type="button" id="next">Next →</button><button class="btn ghost" type="button" id="close">Close</button></div>
 </dialog>
 
 <script>
@@ -115,6 +131,7 @@ const h = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) { if (v == null || v === false) continue; if (k === 'class') e.className = v; else if (k.startsWith('on')) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v === true ? '' : v); }
   for (const k of kids.flat()) if (k != null) e.append(k.nodeType ? k : document.createTextNode(k)); return e; };
 const LOOK = D.looks || {};
+const STATUS = { new: 'New shot', have: 'Already have it', edit: 'Made in the edit' };
 const F = new Map(D.frames.map(f => [f.n, f]));
 
 let me = null, db = null, user = null;
@@ -140,7 +157,7 @@ if (!D.notes.length) $('#rules').hidden = true;
 
 const reel = $('#reel');
 for (const a of D.acts) {
-  const sec = h('section', { class: 'act', id: a.id }, h('div', { class: 'beats' }, 'Beat ' + a.beats), h('h2', {}, a.title));
+  const sec = h('section', { class: 'act', id: a.id }, a.beats ? h('div', { class: 'beats' }, 'Beat ' + a.beats) : null, h('h2', {}, a.title));
   for (const f of D.frames.filter(x => x.act === a.id)) sec.append(frameEl(f));
   reel.append(sec);
 }
@@ -148,9 +165,9 @@ for (const a of D.acts) {
 function frameEl(f) {
   const left = h('div', { style: 'min-width:0' },
     h('div', { class: 'head' }, h('span', { class: 'num' }, String(f.n).padStart(2, '0')), h('span', { class: 'title' }, f.title)),
-    h('div', { class: 'head', style: 'margin-top:6px' }, h('span', { class: 'tag l-' + f.look }, LOOK[f.look] || f.look), h('span', { class: 'beat' }, 'beat ' + f.beat), f.new ? h('span', { class: 'beat' }, '· new, pick a still') : null));
-  if (f.reuse) left.append(h('div', { class: 'placeholder' }, `Reuses frame ${f.reuse}: cut back to the row.`));
-  else if (f.gap) left.append(h('div', { class: 'placeholder' }, 'No still yet. See the options for how to build it from footage we already have.'));
+    h('div', { class: 'head', style: 'margin-top:6px' }, f.status ? h('span', { class: 'status-tag s-' + f.status }, STATUS[f.status] || f.status) : null, f.look ? h('span', { class: 'tag l-' + f.look }, LOOK[f.look] || f.look) : null, f.beat ? h('span', { class: 'beat' }, 'beat ' + f.beat) : null, f.new ? h('span', { class: 'beat' }, '· new, pick a still') : null));
+  if (f.reuse) left.append(h('div', { class: 'placeholder' }, `Reuses frame ${f.reuse}.`));
+  else if (f.gap) left.append(h('div', { class: 'placeholder' }, 'No still yet.'));
   else {
     const big = h('button', { class: 'shot', type: 'button', 'aria-label': 'Enlarge ' + f.title, onclick: () => openLb(big.querySelector('img').src) }, h('img', { alt: f.title, src: D.img[f.stills[0]] || '' }));
     left.append(big);
@@ -166,7 +183,10 @@ function frameEl(f) {
   if (f.line) left.append(h('p', { class: 'line' }, f.line));
   if (f.note) left.append(h('p', { class: 'why' }, f.note));
 
+  if (f.flag) left.append(h('p', { class: 'flag' }, h('b', {}, 'Known fault: '), f.flag));
+
   const A = f.anim || {}, right = h('div', { style: 'min-width:0' });
+  if (f.move) right.append(h('p', { class: 'move' }, h('b', {}, 'How it moves: '), f.move));
   if (A.job) right.append(h('p', { class: 'job' }, h('b', {}, 'Job: '), A.job));
   const opts = h('div', { class: 'opts' });
   (A.options || []).forEach(o => {
@@ -181,7 +201,7 @@ function frameEl(f) {
     card.append(h('div', { class: 'optfoot' }, h('button', { class: 'pick', type: 'button', 'data-kind': 'anim', 'data-n': f.n, 'data-v': o.id, 'aria-pressed': 'false', style: 'padding:6px 14px' }, 'Animate it this way'), h('span', { class: 'who' })));
     opts.append(card);
   });
-  if (!(A.options || []).length) opts.append(h('p', { class: 'job' }, 'Animation options are still being written for this frame.'));
+  if (!(A.options || []).length) { if (!f.move) opts.append(h('p', { class: 'job' }, 'Animation options are still being written for this frame.')); };
   right.append(opts);
   if (A.recommended) right.append(h('p', { class: 'why' }, `Why ${A.recommended.id.toUpperCase()}: ${A.recommended.why}`));
   right.append(h('label', { class: 'note', for: 'note-' + f.n }, 'Notes on frame ' + f.n),
@@ -195,28 +215,60 @@ function copy(text, btn) {
 }
 const lb = $('#lb'); function openLb(src) { $('img', lb).src = src; lb.showModal(); } lb.addEventListener('click', () => lb.close());
 
-// --- the reel player
+// --- present view: one frame per screen
 const play = $('#play'); let at = 0;
 function showPlay() {
   const f = D.frames[at], sid = stillFor(f);
   $('#pv').replaceChildren(sid && D.img[sid] ? h('img', { alt: f.title, src: D.img[sid] }) : h('div', { class: 'ph' }, f.gap ? 'No still yet' : 'Still to come'));
   $('#pn').textContent = String(f.n).padStart(2, '0'); $('#pt').textContent = f.title;
-  const g = $('#pg'); g.className = 'tag l-' + f.look; g.textContent = LOOK[f.look] || f.look;
+  const st = $('#ps'); st.hidden = !f.status; st.className = 'status-tag s-' + f.status; st.textContent = STATUS[f.status] || f.status || '';
+  const g = $('#pg'); g.hidden = !f.look; g.className = 'tag l-' + f.look; g.textContent = LOOK[f.look] || f.look || '';
   $('#pl').textContent = f.line || '';
   const oid = anyPick('anim', f.n) || f.anim?.recommended?.id, o = (f.anim?.options || []).find(x => x.id === oid);
-  $('#pa').textContent = o ? `Motion: ${o.label}. ${o.idea}` : '';
+  $('#pa').textContent = o ? `${o.label}. ${o.idea}` : f.move || '';
+  $('#pf').hidden = !f.flag; $('#pf').textContent = f.flag ? 'Known fault: ' + f.flag : '';
+  $('#palts').replaceChildren(...(f.stills.length > 1 && !f.reuse ? f.stills.map((s, i) => h('div', { class: 'alt' + (anyPick('still', f.n) === s ? ' chosen' : '') },
+    h('button', { class: 'th', type: 'button', 'aria-label': `Show option ${i + 1}`, 'aria-current': String(s === sid), onclick: () => { view.set(f.n, s); $('#pv').replaceChildren(h('img', { alt: f.title, src: D.img[s] || '' })); $$('#palts .th').forEach((t, k) => t.setAttribute('aria-current', String(k === i))); } }, h('img', { alt: '', src: D.img[s] || '' })),
+    h('button', { class: 'pick', type: 'button', disabled: !db, 'aria-pressed': String(mine('still', f.n) === s), onclick: () => setPick('still', f.n, s) }, 'Use this'))) : []));
+  const pn = $('#pnote'); pn.value = $('#note-' + f.n).value; pn.disabled = !db;
+  showPlayNotes();
+  $('#pstat').textContent = `Frame ${at + 1} of ${D.frames.length}` + (db ? '. Arrow keys move; notes save as you type.' : '. Read-only here.');
   $('#prev').disabled = at === 0; $('#next').disabled = at === D.frames.length - 1;
 }
-$('#playbtn').addEventListener('click', () => { at = 0; showPlay(); play.showModal(); });
-$('#prev').addEventListener('click', () => { if (at > 0) { at--; showPlay(); } });
-$('#next').addEventListener('click', () => { if (at < D.frames.length - 1) { at++; showPlay(); } });
+function showPlayNotes() {
+  const m = notes.get(String(D.frames[at].n)) || new Map();
+  $('#psaved').replaceChildren(...[...m].filter(([u, t]) => t && u !== me).map(([u, t]) => h('div', {}, `${label(u)}: ${t}`)));
+}
+function go(d) { const k = at + d; if (k < 0 || k >= D.frames.length) return; flushNotes(); at = k; showPlay(); }
+$('#playbtn').addEventListener('click', () => { at = 0; showPlay(); play.showModal(); $('#next').focus(); });
+$('#prev').addEventListener('click', () => go(-1));
+$('#next').addEventListener('click', () => go(1));
 $('#close').addEventListener('click', () => play.close());
-play.addEventListener('keydown', e => { if (e.key === 'ArrowRight') $('#next').click(); if (e.key === 'ArrowLeft') $('#prev').click(); });
+play.addEventListener('close', () => { flushNotes(); const el = $('#f' + D.frames[at].n); if (el) el.scrollIntoView({ block: 'start' }); });
+play.addEventListener('keydown', e => { if (e.target.tagName === 'TEXTAREA') return; if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); });
+$('#pnote').addEventListener('input', e => { const ta = $('#note-' + D.frames[at].n); ta.value = e.target.value; queueNote(ta); });
+
+// --- notes and picks: one saver for the list and the present view
+const pending = new Map(); // n -> timer
+async function saveNote(n) {
+  clearTimeout(pending.get(n));
+  const text = $('#note-' + n).value.slice(0, 2000);
+  try { await db.collection('notes').doc(`${n}__${me}`).set({ n, by: me, text, at: Date.now() }); pending.delete(n); if (play.open) $('#pstat').textContent = 'Note saved.'; }
+  catch (e) { $('#status').textContent = $('#pstat').textContent = 'That note did not save: ' + (e.message || e.code || 'unknown error'); }
+}
+function queueNote(ta) { if (!db) return; const n = Number(ta.dataset.n); clearTimeout(pending.get(n)); pending.set(n, setTimeout(() => saveNote(n), 700)); }
+function flushNotes() { [...pending.keys()].forEach(saveNote); }
+addEventListener('pagehide', flushNotes);
+async function setPick(kind, n, v) {
+  const nv = mine(kind, n) === v ? null : v;
+  try { await db.collection('picks').doc(`${kind}-${n}__${me}`).set({ kind, n: Number(n), by: me, v: nv, at: Date.now() }); }
+  catch (e) { $('#status').textContent = $('#pstat').textContent = 'That pick did not save: ' + (e.message || e.code || 'unknown error'); }
+}
 
 // --- shared picks
 async function nameOf(ids) { if (!user) return; try { const ps = await user.profiles(ids); for (const id of ids) names[id] = (ps[id] && ps[id].name) || 'Someone'; } catch (e) {} }
 function renderPicks() {
-  $$('button.pick').forEach(b => {
+  $$('#reel button.pick').forEach(b => {
     const key = `${b.dataset.kind}-${b.dataset.n}`, m = picks.get(key) || new Map();
     b.setAttribute('aria-pressed', String(m.get(me) === b.dataset.v));
     const who = [...m].filter(([, v]) => v === b.dataset.v).map(([u]) => label(u));
@@ -232,31 +284,24 @@ function renderNotes() {
 async function start() {
   if (typeof claude !== 'undefined') { db = await claude.use('db'); user = await claude.use('user'); }
   const status = $('#status');
-  if (!db || !user) { status.textContent = 'Read-only here: sign in on claude.ai to pick.'; $$('button.pick').forEach(b => b.disabled = true); return; }
+  if (!db || !user) { status.textContent = 'Read-only here: sign in on claude.ai to pick.'; $$('button.pick, #reel textarea').forEach(b => b.disabled = true); return; }
   me = await user.id();
   status.textContent = 'Live. Picks save as you tap.';
   db.collection('picks').onSnapshot(async snap => {
     picks.clear(); const uids = new Set();
     snap.docs.forEach(d => { const x = d.data() || {}; if (!x.kind || !x.by) return; uids.add(x.by);
       const k = `${x.kind}-${x.n}`; if (!picks.has(k)) picks.set(k, new Map()); if (x.v) picks.get(k).set(x.by, x.v); });
-    await nameOf([...uids]); renderPicks();
+    await nameOf([...uids]); renderPicks(); if (play.open && document.activeElement !== $('#pnote')) showPlay();
   }, () => { status.textContent = 'Lost the connection to the shared picks. Reload to try again.'; });
   db.collection('notes').onSnapshot(async snap => {
     notes.clear(); const uids = new Set();
     snap.docs.forEach(d => { const x = d.data() || {}; if (x.n == null || !x.by) return; uids.add(x.by);
       const k = String(x.n); if (!notes.has(k)) notes.set(k, new Map()); notes.get(k).set(x.by, x.text || '');
-      if (x.by === me) { const ta = $('#note-' + x.n); if (ta && document.activeElement !== ta) ta.value = x.text || ''; } });
-    await nameOf([...uids]); renderNotes();
+      if (x.by === me) { const ta = $('#note-' + x.n); if (ta && document.activeElement !== ta && !pending.has(Number(x.n))) ta.value = x.text || ''; } });
+    await nameOf([...uids]); renderNotes(); if (play.open) showPlayNotes();
   });
-  $$('button.pick').forEach(b => b.addEventListener('click', async () => {
-    const { kind, n, v } = b.dataset, cur = mine(kind, n), nv = cur === v ? null : v;
-    try { await db.collection('picks').doc(`${kind}-${n}__${me}`).set({ kind, n: Number(n), by: me, v: nv, at: Date.now() }); }
-    catch (e) { status.textContent = 'That pick did not save: ' + (e.message || e.code || 'unknown error'); }
-  }));
-  $$('textarea').forEach(ta => { let t; ta.addEventListener('input', () => { clearTimeout(t); t = setTimeout(async () => {
-    try { await db.collection('notes').doc(`${ta.dataset.n}__${me}`).set({ n: Number(ta.dataset.n), by: me, text: ta.value.slice(0, 2000), at: Date.now() }); }
-    catch (e) { status.textContent = 'That note did not save: ' + (e.message || e.code || 'unknown error'); }
-  }, 700); }); });
+  $$('#reel button.pick').forEach(b => b.addEventListener('click', () => setPick(b.dataset.kind, b.dataset.n, b.dataset.v)));
+  $$('#reel textarea').forEach(ta => ta.addEventListener('input', () => queueNote(ta)));
 }
 start();
 </script>

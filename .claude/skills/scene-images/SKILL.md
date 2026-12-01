@@ -1,6 +1,6 @@
 ---
 name: scene-images
-description: Use for the IMAGE IDEATION of one BadCode scene — a mood board of cheap image options per beat in Flow, published as a voting page, run in rounds on Kai's notes until every beat has a pick, then turned into a storyboard of picked stills in rough shot order. Stage 2 of new-scene. Triggers on "mood board for <scene>", "image options for…", "show me looks for this beat", "another round of stills", "storyboard <scene>", "put the picks in order".
+description: Use for the IMAGE IDEATION of one BadCode scene — a mood board of cheap image options per beat in Flow, published as a voting page, run in rounds on Kai's notes until every beat has a pick, then turned into a storyboard of picked stills in rough shot order. Stage 2 of new-scene. Triggers on "mood board for <scene>", "image options for…", "show me looks for this beat", "another round of stills", "storyboard <scene>", "put the picks in order", "look and feel", "slides of the shots", "how will this look", "present the frames".
 ---
 
 # Scene images: mood board → storyboard (BadCode)
@@ -90,12 +90,33 @@ One short's rounds 8-17 lost a round to every one of these. Each is a check, not
 
 ## The storyboard
 
-Put the picked stills into a rough order of frames. One frame is one shot, and a frame may hold two or
-three candidate stills when Kai hasn't chosen yet. Write `storyboard.json`
-(`{acts:[{id,title,beats}], frames:[{n, act, title, look, line?, stills:[ids], anim:n}]}`). The order is
-rough; Kai re-cuts in Premiere anyway. The storyboard page is shown together with the animation
-options, in `scene-animation`.
+**Every set of stills shown in story order is the storyboard page** (Kai, 2026-12-01: "let's upgrade the storyboard then and
+make sure that we would always use that"). "Look and feel", "slides of the shots", "how will it look", "show me the frames in
+order" all mean this page: never a Slides deck, a one-off page or images in the chat. (A talk or meme deck is
+`new-slideshow`. Choosing between many takes of one beat is the mood board or a picks page.)
 
-**Before showing anything, critique it** (shot-craft): does each frame step the argument, does every frame pass the gates in the story's `look.md`, does the sequence vary its scale (wide, close, insert)?
+Put the stills into order. **One frame is one shot**; a frame may hold two or three takes to choose between, never
+several shots. Write `storyboard.json`:
+
+```json
+{"acts": [{"id": "idea", "title": "The idea"}],
+ "frames": [{"n": 1, "act": "idea", "title": "The control room", "stills": ["<id>", "<other take>"],
+             "line": "What is heard over it.", "status": "new", "move": "One line on how it moves.",
+             "flag": "A known fault left in."}]}
+```
+
+- `status`: `new` (to be made), `have` (already in the cut: use a frame from it), `edit` (text, a card or a screen made in post).
+- `move` is the one-line motion until `scene-animation` writes options. `flag` names every fault left in, including scanner flags.
+- A whole scene or a re-cut ending shows **every** shot, the ones already cut included, so it reads straight through.
+- `reuse: <n>` returns to an earlier frame; `gap: true` with no stills says a still is missing. Both take `stills: []`.
+- A re-cut of part of a film gets its own scene folder (`scene.json`, `storyboard.json`) beside the script.
+- The scanner runs on the **exact files** on the page (after any crop or blur), not only on the raw takes.
+
+Build: `python3 scripts/scene/build-storyboard.py <scene-dir> <out.html>`; publish with `capabilities: {db:{}, user:{}}`, the
+same file path (or `url`) every round; log with `prov.py trail <scene-dir> --stage storyboard …`. It stays an artifact
+for now: Kai chose not to make it local (2026-12-01, "we don't do storyboards that often"). **Present** shows one frame per screen; every
+frame takes a note. Dump `picks` and `notes` into the repo before every reply, as with the mood board.
+
+**Before showing anything, critique it** (shot-craft): does each frame step the argument, does every frame pass the gates in the story's `look.md`, does the sequence vary its scale (wide, close, insert)? Do people, clothes and rooms match from frame to frame?
 
 Log every pick and ruling in `picks.md` as it happens.

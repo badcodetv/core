@@ -89,6 +89,9 @@ before writing a prompt for a named engine.
 
 ## The storyboard page
 
+The page is first published in stage 2 (`scene-images`, "The storyboard") with stills, lines and a one-line `move`; this stage adds
+`animation-options.json` and republishes to the same link.
+
 Build the storyboard page with `python3 scripts/scene/build-storyboard.py <scene-dir> <out.html>` and
 publish it like the mood board (`capabilities: {db:{}, user:{}}`, same file path every round, then
 `prov.py trail <scene-dir> --stage storyboard … --rebuild "python3 scripts/scene/build-storyboard.py …"`). Kai picks a still and an option per frame (db `picks`,

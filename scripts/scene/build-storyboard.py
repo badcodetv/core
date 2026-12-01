@@ -7,6 +7,12 @@ animate it. Picks (still + animation option per frame) and notes are shared thro
 
 Reads scene.json (title, heading, storyboard_intro, looks), storyboard.json and
 animation-options.json. A frame's `anim` names the options entry it uses (default: its own n).
+
+The page has a list (picks, options, notes) and a Present view: one frame per screen with its line, how it moves and
+a note box, arrow keys to move (Kai, 2026-12-01: "upgrade the storyboard ... always use that"). Frame fields for it, all
+optional: `line` (what is heard), `status` ("new" shot | "have" it | "edit": made in the edit), `move` (one line on how
+it moves, shown until animation options exist) and `flag` (a known fault left in, never hidden). `stills` is one or
+more takes to choose between, never several shots: one frame is one shot. Stage 2 can publish with no options at all.
 """
 import html
 import json
@@ -25,12 +31,13 @@ def main(scene_dir, out):
     anim = sc.load('animation-options.json', {})
     by_n = {str(f['n']): f for f in anim.get('frames', [])}
     images = {}
+    width = 1400 if sum(len(f['stills']) for f in sb['frames']) <= 40 else 1100  # the Present view fills the screen
     for f in sb['frames']:
         f['anim'] = by_n.get(str(f.get('anim', f['n'])), {})
         for sid in f['stills']:
             p = sc.still(sid)
             if p:
-                images[sid] = data_uri(p, 1100)
+                images[sid] = data_uri(p, width)
             else:
                 print('missing still:', sid, file=sys.stderr)
     payload = {'acts': sb['acts'], 'frames': sb['frames'], 'notes': anim.get('sequence_notes', []),

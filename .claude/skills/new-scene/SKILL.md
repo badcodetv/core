@@ -55,7 +55,7 @@ The words live in the repo and the media lives outside it (the clips/ convention
 | `scene.json` | config: titles, media root, Flow project, beats, board URLs | 1, kept current by all |
 | `brief.md` | the interview's outcome | 1 |
 | `moodboard.json` | rows `[beat, id, look, prompt, style?]`, one per still made, **including blocked ones** | 2 |
-| `storyboard.json` | `{acts:[{id,title,beats}], frames:[{n, act, title, look, line?, stills:[ids], anim:n}]}` | 2 |
+| `storyboard.json` | `{acts:[{id,title,beats}], frames:[{n, act, title, look, line?, status?, move?, flag?, stills:[ids], anim:n}]}` (fields: `scene-images`) | 2 |
 | `animation-options.json` | `{sequence_notes:[{rule,why,source}], frames:[{n, job, options:[{id, label, idea, lanes, veo_prompt, cut, seconds, risk}]}]}` | 3 |
 | `video-jobs.json` | picks turned into Flow jobs (format in `scripts/scene/shots.py`) | 3 |
 | `script.json` | the words per beat `{beats:[{id, title, see, lines:[{who, text, by: kai\|claude, how?}], music, sfx}], voices:[{id, name, profile…}]}` | 4 |
@@ -92,7 +92,7 @@ Tools in `scripts/scene/`, all taking the scene folder:
 | Tool | Does | Stage |
 | --- | --- | --- |
 | `build-moodboard.py <dir> <out.html>` | the mood board page (votes and notes per beat) | 2 |
-| `build-storyboard.py <dir> <out.html>` | the storyboard page (still and animation pick per frame, and a flip-through reel) | 3 |
+| `build-storyboard.py <dir> <out.html>` | the storyboard page (a list with takes, animation options and notes, and a Present view, one frame per screen) | 2, 3 |
 | `shots.py <dir>` | the video job list (JSON) from the storyboard, the options and `video-jobs.json` | 3 |
 | `run.mts <dir> [keys…]` | animates jobs in Flow in waves, harvests them, names them | 3 |
 | `match.py <dir> [--apply]` | names harvested clips by matching their first frame to the plates, and writes each clip's recipe card | 3 |

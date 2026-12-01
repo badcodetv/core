@@ -99,7 +99,7 @@ def resolve(story, scene, cut):
 def ensure_built(t):
     key = str(t['out'])
     with LOCKS.setdefault(key, threading.Lock()):
-        deps = [t['dir'] / 'scene.json', t['dir'] / 'cut-notes.json', t['edl'], t['preview'],
+        deps = [t['dir'] / 'scene.json', t['dir'] / 'cut-notes.json', t['dir'] / 'lines.json', t['edl'], t['preview'],
                 HERE / 'timeline-template.html', HERE / 'timeline.py', HERE / 'build-timeline.py']
         now = {str(f): f.stat().st_mtime for f in deps if f.exists()}
         if now == BUILT.get(key) and (t['out'] / 'index.html').exists():
