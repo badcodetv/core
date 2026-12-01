@@ -1,0 +1,34 @@
+# Landing the reversal: research for the Bank Robbery restructure
+
+Tags: [read] = I opened the page; [snippet] = search-result summary only; [memory] = from my own knowledge, unchecked. Techniques are judgement calls, not findings. No script or dialogue here.
+
+## What the web gave me (thin, honest)
+
+- A reverse heist, where the crew breaks in to leave something, is a known shape but a rare one. [read] Collider's list of heists where characters don't steal puts *Inception* (crew enters dreams to plant an idea, but the premise is stated up front, so there is no twist), *The Walk* / *Man on Wire* (break into the towers, leave a wire), and *Avengers: Endgame* (the "time heist" borrows and returns the stones) in this family. https://collider.com/best-surprising-film-heists-where-characters-dont-steal/
+- **Nobody I found has the twist we want:** a crew built exactly like a robbery crew, with the audience believing it is a theft, who put cash in. The closest is *Breaking and Re-Entering* (2024), a reverse-ish heist comedy where the money is taken back after the job. [snippet] https://www.thereviewgeek.com/breakingandreentering-moviereview/ So this is open ground: the twist cannot lean on a precedent, it has to be taught inside 2 minutes.
+- Time cards: SpongeBob's painted cards read by a deadpan narrator; the laugh is the gap between what the card promises and the mundane thing after it. The first was "Three Days Later" in "I Was a Teenage Gary", 1999. [snippet] The trope page (TV Tropes, "Bait and Switch Time Skip") returned 403, so I could not read it.
+I could not find any source on timing in frames or seconds for reveal holds or cards. Numbers below are my suggestions, marked as guesses.
+
+## Techniques a writer can use
+
+**1. Plant the object, withhold its direction.** The fair clue is a thing the audience sees but reads one way. Put a bag, a trolley or a crate in the basement plan, described only by its job, never by weight or content. A bag going IN a building and a bag coming OUT look the same until the reveal. [memory] *The Lavender Hill Mob* (1951) hides its loot in plain sight as paperweight souvenirs; same principle, the object is on screen and misread. Brief beats 1 and 4.
+
+**2. The plan board is the contract; the crew's only job is to talk about getting in.** Heist films teach the audience a grammar in the planning scene (door, vault, time, distraction) and then let it expect that grammar's usual ending. [memory] *Ocean's Eleven* (2001) and *Reservoir Dogs* (1992) both do this. Use the board for entry and exit only. The brief already says no hint of money going in; add: no verb of taking either, so the audience supplies "steal" itself. A lie by omission is fairer than a lie by line. Brief beat 1.
+
+**3. Make the distraction the proof of fair play.** The audience was told the crowd is the diversion. Funny cut: someone in the crowd watches the front, the camera goes to the side door. We have already shown the crowd is being steered, so the crew exploiting it is consistent with the film's own logic. Brief beat 3.
+
+**4. The last beat before the reveal should promise theft and escalate it.** Give it the biggest "this is the robbery" picture: vault door open, torch light on a shelf, the crew's heads lit by the vault glow, an empty trolley wheeled in. [memory] The Hitchcock bomb-under-the-table principle: the audience's anxiety about the wrong outcome is the fuel. Don't cut away early; let the payoff cut look like the moment before the grab. An EMPTY container going in is the best plant: it reads as "here to fill it", and the reveal is the same container full. A guess, not from a source. Brief beat 4.
+
+**5. Hold the reveal on a locked wide, not a close-up.** Our clips are locked-camera 6-8 s. Use that: the wide shows the whole room, the audience reads it themselves (a stack going onto a shelf, not off). Self-discovery is funnier than being shown a face reacting. Hold about 2 to 3 seconds past the point of understanding (guess). The crew should keep working, unbothered: their calm is the joke, because they think they are doing a good job. Brief beat 4, "the joke is on the crew".
+
+**6. Silence before, one sound on the reveal, then out.** Run tense heist music (or just the torch hiss and a ratchet) through the approach, drop it to near silence on the first deposit, then let one small mundane sound carry the reveal: a bundle landing, a stamp, a lock turning. [memory] Comic reveals usually land on a drop in sound rather than a sting. Avoid a stinger: it announces the joke. Do not restore music until the card. Brief beat 4 to 5.
+
+**7. Exit the twist at once, with a card.** The brief says "straight out". The reversal has done its work in about 3 seconds; any further explanation is the narrator giving the trick away, which the brief rules out. Cut on the held beat, not after reactions. [snippet] The SpongeBob card pattern: painted card, deadpan, then a mundane result. Timing guesses: card on screen 2 to 3 seconds (long enough to read 5 words twice, short enough not to be a pause); no music under it, or a single flat tone; hard cut in and out. The card's wording should be formal and banal ("one successful bank robbery later" is already right: it sounds like a thriller epilogue and the content after it is an estate agent's window). Brief beat 5.
+
+**8. Cash the card in with the cheapest possible picture.** The first image after the card should show consequences without explanation: the gang standing outside an estate agent, the board spinning like a fruit machine. The audience connects "money in" to "prices up" themselves, which also respects the claims rule (we show the order of events, we do not say who caused what). Film Threat argues money should be "the first consequence, not the last reward". [read] Brief beat 5.
+
+**9. Bookend with one thing changed.** The final café scene must reuse the first café's staging exactly (same table, same two papers, same camera) with one difference visible in the background: a price. [memory] The device is old and standard: the "same scene, one detail altered" ending, for example the repeated opening in comedies that end on the same line with a new cost. I have no single verified film to cite for the exact shape. Choose the change to be the Fredo jar (10p to 20p) because the brief already has it. Hold the repeat row a beat shorter than the original, so the audience feels it going round again. Brief beat 6.
+
+## Single most useful finding
+
+Plant the direction, not the object: keep the crew's talk and props purely about getting through the door and into the vault, so the audience fills in "steal" itself, and make the last pre-reveal picture an empty container going in. Hold the locked wide 2 to 3 seconds, one small sound, then a card. The brief's twist then lands as the audience's own misreading, not the film's lie. (Technique is my reasoning from the sources, not a sourced finding.)

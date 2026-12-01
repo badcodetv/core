@@ -40,6 +40,8 @@ the narrator's. Unclear: whether the short's music tracks are the same lo-fi set
 - Crowds are ordinary people, same sort and same anger on both sides. No logos, no lettering unless spelt.
 - No lip-sync, mouths avoided; a narrator line never plays over a talking clip.
 
+**Being restructured (Kai, 2026-12-01):** cut 7g fell short (Luke and Kai). New order: basement plan with a balaclava gang, café row, distraction, vault twist (money goes IN, not hinted before), estate agent's, café again. The war opening is out. Brief: [scenes/story/restructure-r1/brief.md](./scenes/story/restructure-r1/brief.md). The look and masks for the new gang are not decided.
+
 ## Music video ("The Speakeasy Mint")
 
 **Newest: cut 10H4, Kai's pick** (2026-11-19): 10H2 plus three fixes. (1) Tom's note on the ending: the last shot is the new wag take `w-v11x-r2b` from 3:03.5: she holds up a slice of cake on "heaven's sake", tosses it on "Don't", wags her finger "no" to the end (Kai: "definitely B because it's got a cake in it"). (2) Both uses of the vault shot (1:38 and 2:58) are the re-roll `w-k36m-r2b`; the old take grew eye and mouth gaps in her mask. Preview `cut10H4/preview.mp4`; timeline page https://claude.ai/artifact/63z6GJMxGiyKyoEaEPMqsp; options page https://claude.ai/artifact/1gJqd59bEep7A4jr35qn9w; recipe `songs/mv-gang/cleanroom/r10/cuts/make-H4.py`. Premiere: `Balaclava Gang 12` in `bank robbery_1.prproj`, built and checked 2026-11-19. On YouTube private as UitMrUEqUfk (2026-11-19); the old LV4twP4qyiU is retitled '(replaced 19 Nov)' for deleting in Studio. **Her mask rule:** it is one sealed knit dome; animation can open gaps in it, so check her face across the whole clip, not just the still.

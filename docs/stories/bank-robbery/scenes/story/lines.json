@@ -1,0 +1,352 @@
+{
+ "cut": "cut-short-7g",
+ "heard_from": "words from the scripts the voices were made from (scripts/bank-robbery/brs-narration.json, brs-narration2.json, brs-narration6.json, brs-voices.json, lips7f, lips7g; Mr Red's headlines line and the two narrator café/ending lines also in short.md); times from preview.mp4 by speech-to-text",
+ "model": "medium.en",
+ "note": "The words are the script the voices were recorded from, timed to this video by speech-to-text (a few times are approximate). They were added 2026-11-30: this page was built from Premiere, which holds no words.",
+ "lines": [
+  {
+   "t": 0.8,
+   "dur": 3.34,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "Your grandparents fought the Nazis for this country.",
+   "src": "na1-grandparents.wav"
+  },
+  {
+   "t": 9.02,
+   "dur": 2.4,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "Their grandkids can't get a one-bed.",
+   "src": "ns03-one-bed.wav"
+  },
+  {
+   "t": 14.04,
+   "dur": 3.06,
+   "who": "barry",
+   "name": "Barry",
+   "text": "Nine hundred quid. For a box room.",
+   "src": "dub-v04-barry-0.wav"
+  },
+  {
+   "t": 18.46,
+   "dur": 3.18,
+   "who": "denise",
+   "name": "Denise",
+   "text": "Mine's gone up again. The café and the flat.",
+   "src": "dub-v05-denise-0.wav"
+  },
+  {
+   "t": 22.26,
+   "dur": 1.38,
+   "who": "barry",
+   "name": "Barry",
+   "text": "Another boat last night.",
+   "src": "dub-v06-barry-0.wav"
+  },
+  {
+   "t": 24.16,
+   "dur": 0.96,
+   "who": "barry",
+   "name": "Barry",
+   "text": "Where are they all going to live?",
+   "src": "dub-v06-barry-0.wav"
+  },
+  {
+   "t": 25.88,
+   "dur": 0.88,
+   "who": "barry",
+   "name": "Barry",
+   "text": "'Cause it ain't round here.",
+   "src": "dub-v06-barry-0.wav"
+  },
+  {
+   "t": 27.4,
+   "dur": 1.22,
+   "who": "barry",
+   "name": "Barry",
+   "text": "I can't afford round here.",
+   "src": "dub-v06-barry-0.wav"
+  },
+  {
+   "t": 29.36,
+   "dur": 2.48,
+   "who": "denise",
+   "name": "Denise",
+   "text": "It's not the boats, Barry, it's the landlord.",
+   "src": "dub-v07-denise-0.wav"
+  },
+  {
+   "t": 32.4,
+   "dur": 1.58,
+   "who": "denise",
+   "name": "Denise",
+   "text": "Put mine up twice this year.",
+   "src": "dub-v07-denise-0.wav"
+  },
+  {
+   "t": 33.98,
+   "dur": 2.7,
+   "who": "denise",
+   "name": "Denise",
+   "text": "And the council's put my rates up for the privilege.",
+   "src": "dub-v07-denise-0.wav"
+  },
+  {
+   "t": 38.06,
+   "dur": 1.14,
+   "who": "barry",
+   "name": "Barry",
+   "text": "You sound like my daughter.",
+   "src": "dub-v08-barry-0.wav"
+  },
+  {
+   "t": 40.12,
+   "dur": 1.16,
+   "who": "denise",
+   "name": "Denise",
+   "text": "Your daughter's right.",
+   "src": "dub-v09-denise-0.wav"
+  },
+  {
+   "t": 42.04,
+   "dur": 1.52,
+   "who": "denise",
+   "name": "Denise",
+   "text": "She still lives with you.",
+   "src": "dub-v09-denise-0.wav"
+  },
+  {
+   "t": 45.22,
+   "dur": 1.7,
+   "who": "barry",
+   "name": "Barry",
+   "text": "Least something's still cheap.",
+   "src": "dub-v10-barry-0.wav"
+  },
+  {
+   "t": 47.8,
+   "dur": 0.98,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "Both of them are right.",
+   "src": "ns11-both-right.wav"
+  },
+  {
+   "t": 49.44,
+   "dur": 1.56,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "Neither of them is looking at the bank.",
+   "src": "ns11-both-right.wav"
+  },
+  {
+   "t": 52.2,
+   "dur": 1.66,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "This lot don't wear masks.",
+   "src": "ns12-masks.wav"
+  },
+  {
+   "t": 54.48,
+   "dur": 1.24,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "Nobody's ever looked at them.",
+   "src": "ns12-masks.wav"
+  },
+  {
+   "t": 56.9,
+   "dur": 2.78,
+   "who": "the ex",
+   "name": "The Ex",
+   "text": "The distraction outside the bank is ready to go.",
+   "src": "dub-m7-ex-a1-final.wav"
+  },
+  {
+   "t": 60.58,
+   "dur": 1.9,
+   "who": "the ex",
+   "name": "The Ex",
+   "text": "All eyes will be on that protest.",
+   "src": "dub-m7-ex-a1-final.wav"
+  },
+  {
+   "t": 63.86,
+   "dur": 1.72,
+   "who": "the ex",
+   "name": "The Ex",
+   "text": "We just stroll right into the bank.",
+   "src": "dub-m7-ex-b2-final.wav"
+  },
+  {
+   "t": 67.58,
+   "dur": 0.92,
+   "who": "the ex",
+   "name": "The Ex",
+   "text": "Easy peasy.",
+   "src": "dub-m7-ex-b2-final.wav"
+  },
+  {
+   "t": 69.12,
+   "dur": 2.14,
+   "who": "mr red",
+   "name": "Mr Red",
+   "text": "Good job with those headlines, old boy.",
+   "src": "dub-v14c-red-headlines.wav"
+  },
+  {
+   "t": 71.76,
+   "dur": 2.54,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "Most people rob a bank to get money out.",
+   "src": "nr6-print-pay.wav"
+  },
+  {
+   "t": 74.98,
+   "dur": 2.94,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "This lot print the money... then pay it in.",
+   "src": "nr6-print-pay.wav"
+  },
+  {
+   "t": 79.92,
+   "dur": 2.6,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "Then give both sides something to shout about.",
+   "src": "np1-shout.wav"
+  },
+  {
+   "t": 88.333,
+   "dur": 3.69,
+   "who": "crowd a",
+   "name": "Crowd A",
+   "text": "Get off our streets, you fucking Nazi bastards!",
+   "src": "mega-v17c-a1.wav"
+  },
+  {
+   "t": 93.18,
+   "dur": 3.82,
+   "who": "crowd b",
+   "name": "Crowd B",
+   "text": "We're not Nazis, we're skint, you posh little wankers!",
+   "src": "mega-v17r-b1.wav"
+  },
+  {
+   "t": 97.62,
+   "dur": 1.56,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "They agree on the first line;",
+   "src": "ns19-first-line.wav"
+  },
+  {
+   "t": 99.62,
+   "dur": 2.2,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "only the blame was bought and paid for.",
+   "src": "ns19-first-line.wav"
+  },
+  {
+   "t": 102.92,
+   "dur": 1.7,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "Everyone's watching the front door.",
+   "src": "ns1-side-door.wav"
+  },
+  {
+   "t": 105.12,
+   "dur": 1.66,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "Nobody's watching the side one.",
+   "src": "ns1-side-door.wav"
+  },
+  {
+   "t": 113.3,
+   "dur": 2.34,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "The new money gets to him first.",
+   "src": "ns23-just-early.wav"
+  },
+  {
+   "t": 116.26,
+   "dur": 2.28,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "He buys before the prices catch up.",
+   "src": "ns23-just-early.wav"
+  },
+  {
+   "t": 119.02,
+   "dur": 0.72,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "He's not a thief.",
+   "src": "ns23-just-early.wav"
+  },
+  {
+   "t": 120.32,
+   "dur": 0.82,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "He's just early.",
+   "src": "ns23-just-early.wav"
+  },
+  {
+   "t": 126.125,
+   "dur": 1.41,
+   "who": "barry",
+   "name": "Barry",
+   "text": "Twenty p?",
+   "src": "dub-v24-barry-0.wav"
+  },
+  {
+   "t": 128.53,
+   "dur": 0.78,
+   "who": "barry",
+   "name": "Barry",
+   "text": "Bloody boats.",
+   "src": "dub-v24-barry-0.wav"
+  },
+  {
+   "t": 130.125,
+   "dur": 1.07,
+   "who": "denise",
+   "name": "Denise",
+   "text": "Bloody landlord.",
+   "src": "dub-v25-denise-0.wav"
+  },
+  {
+   "t": 132.28,
+   "dur": 3.08,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "Take a pound off someone and they call the police.",
+   "src": "ns26-no-law.wav"
+  },
+  {
+   "t": 135.98,
+   "dur": 2.04,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "Make every pound they've got worth less,",
+   "src": "ns26-no-law.wav"
+  },
+  {
+   "t": 138.6,
+   "dur": 1.46,
+   "who": "narrator",
+   "name": "Narrator",
+   "text": "and there's no law for that one, mate.",
+   "src": "ns26-no-law.wav"
+  }
+ ]
+}
