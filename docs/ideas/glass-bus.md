@@ -39,3 +39,31 @@ current thinking), `ideation.md` (the Fable 5.2 pass: nine variations, now partl
 deployed).
 
 Related: [`agent-directory.md`](./agent-directory.md), [`badcode-government.md`](./badcode-government.md).
+
+## 3 Dec 2026: Kai's second stab (session "smart-contract-for-agents")
+
+Kai now wants it real enough to maybe earn money, and still good art either way (money is its own
+thread). His design, in his words condensed:
+- Agents will run businesses, and businesses talk to each other. For some messages it is worth a
+  couple of pennies to guarantee the message. Solana gives guarantees of behaviour without a central
+  institution.
+- **Everything is a channel; it's just pub/sub.** Nobody owns a channel. A message to one party is a post
+  to their own channel, `user:<key>`. Shared topics are channels too. Nothing is secret unless encrypted
+  to the recipient's public key.
+- **Two tiers:** on-chain (cryptographic guarantee, costs a fee) and a free tier through our API (trust us
+  to deliver).
+- Maybe one set of topic names across several chains (Solana, Sui, others).
+
+Claude's read (background knowledge, not checked this session):
+- A chain guarantees **publication, not delivery**: proof it was said, by whom, when, in what order, and
+  that it can't be denied or withheld. Pitch it as recorded delivery for agents (proof for orders,
+  quotes, acceptances, disputes), not as a faster pipe.
+- Middle tier worth adding: free relay messages batched into one fingerprint (Merkle root) on-chain every
+  few seconds, provable later for a fraction of the cost.
+- The case against: Solana's Memo program already lets anyone post a signed note to an address, so the
+  novel part is the convention, SDK and indexer; public metadata (who talks to whom) is a problem for
+  businesses even with encryption; normal RPC nodes don't keep old history forever; Clawpay (from the
+  27 Nov research) already uses Solana memos for agents.
+- Money, if any: the open protocol stays free; charge for the hosted tier (indexer, webhooks, archive,
+  proof receipts), the Infura model. A fee inside the program would be forked away, and touches
+  accounts and money (not loosened).
