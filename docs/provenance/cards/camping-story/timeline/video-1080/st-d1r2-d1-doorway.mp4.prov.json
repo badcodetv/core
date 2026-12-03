@@ -1,0 +1,15 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/video-1080/st-d1r2-d1-doorway.mp4",
+ "made": "2026-12-02T14:00:34+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/upscale.mts",
+ "model": "Omni 1.2 Flash (Flow 1080p Upscaled download)",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/video/st-d1r2-d1-doorway.mp4",
+ "why": "Kai 2026-12-02: upscale the 720p clips; same render, matched to the 720p file frame for frame (last frame missing)",
+ "settings": {
+  "resolution": "1080p"
+ }
+}

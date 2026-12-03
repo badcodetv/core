@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/video/st-d2r2-d2-doorway-two.mp4",
+ "made": "2026-12-01T19:45:51+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The two people huddle on the step with their heads together, almost still; one pulls the blanket higher over the other's knees. Thin rain falls through the lamplight and glistens on the steps.\n\nSound: light rain, distant traffic. No speech, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/d2-doorway-two.jpg",
+ "why": "take 1: breath like smoke, faces morphed in it",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/d2-doorway-two.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/story",
+  "key": "d2r2",
+  "frame": 35,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 5,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T19:45:07.884Z"
+ }
+}

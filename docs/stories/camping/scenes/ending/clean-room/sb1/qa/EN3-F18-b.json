@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-F18-b.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "famous-face",
+    "fail": true,
+    "evidence": "Man in dark coat strongly resembles actor Tom Cruise.",
+    "where": "center top",
+    "fix": "make a big portrait of the character first and attach it; never name the real person; regenerate"
+   }
+  ]
+ }
+}

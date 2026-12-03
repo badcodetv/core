@@ -1,0 +1,4 @@
+FAIL  EN2-E12r-b.png  (gemini-3.5-flash)
+   ✗ text: Clear text 'Waitrose' on storefront and legible license plates. [top-left and bottom-right] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Recognizable real brand 'Waitrose' present. [top-left quarter] → fix: describe it as plain and invented; re-roll
+   ✗ staging: Black SUV is angled across bay markings rather than parked parallel inside the bay. [bottom half] → fix: stage the space in words: where everything is and which way it faces; regenerate, never edit a layout

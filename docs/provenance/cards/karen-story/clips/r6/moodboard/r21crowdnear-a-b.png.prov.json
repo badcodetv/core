@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21crowdnear-a-b.png",
+ "made": "2026-12-01T18:56:56.458Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Fill the empty pavement at the lower left with people. Ten more onlookers of mixed ages and heritage stand upright there, packed shoulder to shoulder from the left edge of the picture right up to the phone box, the same height as the woman in the box, seen from behind and from the side because they face her, some holding phones up to film her through the open side. Over their heads the two glowing green-globed lamp posts, the blank board and the railings with the people behind them stay as they are. @Karen, the woman of the second image, stays exactly as she is in the box, face and body fully visible.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai: the crowd very much closer to the phone box, no gap between box and subway",
+ "parent": "/home/kai/.cache/karen-r21/r21crowdclose-a-c.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/karen-r21/r21crowdclose-a-c.png",
+   "/home/kai/.cache/karen-r21/karen-portrait.png"
+  ],
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 4
+ },
+ "source_id": "c746fc7c-bf5b-4ae2-9148-201ff31fa2dd"
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH1-b-f-a.jpg",
+ "made": "2026-12-02T16:09:25.662Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the four motorcycle helmets so each matches its wearer's gloves: the man seated at the left wears a flat matt red helmet, the man seated in the middle a flat matt blue helmet, the standing man in the overcoat a flat matt pink helmet, and the man seated at the right a helmet in small black-and-white check. Every visor stays dark. Keep everything else exactly as it is. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Claude's eye check: all four helmets came out grey",
+ "parent": "/home/kai/.cache/br2-refs/BRH1-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BRH1-b.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "076d7cbb-c7c8-4243-84c9-7437dc2f338f"
+}

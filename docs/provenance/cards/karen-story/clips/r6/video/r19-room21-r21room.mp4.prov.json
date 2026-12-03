@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-room21-r21room.mp4",
+ "made": "2026-12-01T18:50:15+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. The man in the dark suit turns his head towards the woman and opens one hand towards the empty chair at the table, then holds the gesture. The woman in the camel cardigan stays in the doorway, feet still, and turns her face to him with a curious look. The officers keep their seats and watch her; the Black woman in green raises her eyebrows. Mouths stay closed. Sound: a quiet room, a chair creaking. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21room.jpg",
+ "why": "Kai's r20 notes at5376 (the subway entrance), at7819 and at7996 (our Karen; the President's height)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21room.jpg",
+  "character": "Karen",
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "room21",
+  "frame": 2,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T18:31:24.601Z"
+ }
+}

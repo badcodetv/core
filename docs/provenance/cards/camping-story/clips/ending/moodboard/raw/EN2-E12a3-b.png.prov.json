@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12a3-b.png",
+ "made": "2026-12-02T16:28:58.581Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "The same wet supermarket car park, black SUV and small blue and grey dome tent as the first reference image, seen from high up on a lamp post, looking straight down a row of empty painted bays so every white bay line runs straight up the picture, evenly spaced like a ladder. The black SUV sits dead centre in one bay, nose toward the camera, perfectly straight between its two lines, a hand's width of tarmac on each side. The dome tent is pitched in the very next bay to its right, also straight inside its lines. Its driver's door stands open. Grey mist, light rain, puddles catching the sky, empty bays all round. Flat grey daylight; a calm documentary 35mm film photograph, fine grain, muted cool colour. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai's E12 note, third try: a fresh high shot built so the parking reads at a glance",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-two-bays.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-two-bays.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "5c02c822-6e4b-4c73-bbbd-45b01bc25730"
+}

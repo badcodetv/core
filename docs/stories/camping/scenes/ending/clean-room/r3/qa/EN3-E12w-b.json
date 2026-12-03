@@ -1,0 +1,29 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-E12w-b.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Readable text 'Waitrose' on storefront header.",
+    "where": "top-left quarter",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   },
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "Waitrose supermarket branding present.",
+    "where": "top-left quarter",
+    "fix": "describe it as plain and invented; re-roll"
+   },
+   {
+    "id": "missing",
+    "fail": true,
+    "evidence": "SUV is angled across line and adjacent to tent, not parked straight multiple bays away.",
+    "where": "bottom-right quarter",
+    "fix": "name the missing person or prop early in the prompt; regenerate"
+   }
+  ]
+ }
+}

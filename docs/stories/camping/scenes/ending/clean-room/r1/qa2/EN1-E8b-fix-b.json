@@ -1,0 +1,22 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E8b-fix-b.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "eyeline",
+    "fail": true,
+    "evidence": "Neither man leans toward the tent door or tips head back as asked.",
+    "where": "center foreground",
+    "fix": "start the still already facing the target; name the one person and have them look back; regenerate"
+   },
+   {
+    "id": "expression",
+    "fail": true,
+    "evidence": "Specific requested poses for exhaustion and head angle are missing.",
+    "where": "foreground men",
+    "fix": "name the expression and the reason for it; regenerate"
+   }
+  ]
+ }
+}

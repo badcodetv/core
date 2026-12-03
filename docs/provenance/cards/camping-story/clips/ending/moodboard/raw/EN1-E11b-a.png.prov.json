@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E11b-a.png",
+ "made": "2026-12-02T15:47:37.659Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "The man from the first reference image, clean-shaven and groomed, in expensive casual clothes: a navy cashmere crew-neck, a dark wool overcoat worn open, dark jeans, brown suede boots, his hands empty. He walks down a long aisle of an open-plan office floor towards the camera, mid-stride, face calm and set, eyes ahead. On both sides rows of staff in shirts sit at desks with monitors; two or three glance up at him with small neutral looks, the rest keep working. Far behind him at the end of the aisle stands the glass-walled corner office from the second reference image, its door open, the bare desk and empty chair against the grey London sky. Long lens from the end of the aisle, slightly compressed; ordinary faces, real skin and pores. Flat grey window daylight mixed with even ceiling light. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame; screens show only soft blurred shapes. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E11 he quits: walking out past rows of staff",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-office-window.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "449e897b-109a-4326-b422-a330c122ef9b"
+}

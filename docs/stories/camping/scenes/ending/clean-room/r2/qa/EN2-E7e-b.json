@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E7e-b.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Legible printed text markings appear on the white bucket.",
+    "where": "bottom-right quarter on bucket",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   }
+  ]
+ }
+}

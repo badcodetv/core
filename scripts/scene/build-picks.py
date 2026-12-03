@@ -12,7 +12,10 @@ Rounds (optional): top-level "round": N and a group "round" (default 1). With N 
 groups first, tagged New, and folds earlier rounds into one closed panel that shows the viewer's pick per group.
 `src` paths are the page's published files: publish out.html with every media file at its `src` path and
 `capabilities: {db:{}, user:{}}`. Every image opens large on click (arrows step through the row; Pick works there).
-Picks land in db collection `picks`, doc `<slot>__<user>` {slot, pick, note, by, at}: dump it into the repo before
+Optional per group: "uses": [{id, label, hint?}] (what the picked option is for, e.g. look / layout / both) and
+"instead": [{id, label, hint?}] (a choice in place of any option, e.g. use the story's own / search again); both
+single-choice, saved as `use` and `instead` (2026-12-02, the Unsplash inspiration page).
+Picks land in db collection `picks`, doc `<slot>__<user>` {slot, pick, note, use, instead, by, at}: dump it into the repo before
 reading (docs/provenance, "Artifacts are the UI").
 """
 import json

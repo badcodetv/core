@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH3-a.jpg",
+ "made": "2026-12-02T16:02:18.359Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Serious British crime-film still, 16:9. The camera rests on a trestle table in a brick basement, 24mm lens, a dark out-of-focus enamel mug blurring the left edge. Behind it stands an ordinary man in a black suit, white shirt and thin black tie, a scuffed, ordinary full-face motorcycle helmet painted in small black-and-white check, dark mirrored visor down, matching checked leather gloves. He holds up two folded tabloids side by side, front pages forward: one with a blue band across the top, one with a red band, the same grainy photograph of a shuttered shopfront on both, headline areas blank newsprint. Visor tipped to the papers, chest puffed, pleased. A bare tungsten bulb burns warm amber, the brightest thing; cold blue dusk seeps through a pavement-level window. Bottle-green brick. His shadow falls forward across the table. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: helmets instead of ski masks, so the gang can never be mistaken for BadCode's balaclava",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "2f2562af-24b9-48bd-ad5c-61ba20f33767"
+}

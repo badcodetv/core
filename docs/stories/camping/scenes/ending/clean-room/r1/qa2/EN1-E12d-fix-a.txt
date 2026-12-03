@@ -1,0 +1,3 @@
+FAIL  EN1-E12d-fix-a.png  (gemini-3.5-flash)
+   ✗ text: Readable letter emblem visible on beanie. [top-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ famous-face: Crouched man strongly resembles actor Jason Bateman. [top-left quarter] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate

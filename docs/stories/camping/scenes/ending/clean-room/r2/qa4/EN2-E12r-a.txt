@@ -1,0 +1,5 @@
+FAIL  EN2-E12r-a.png  (gemini-3.5-flash)
+   ✗ text: Readable 'Waitrose' signage and vehicle license plate text present. [top-left and bottom-right quarters] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Recognizable real-world Waitrose supermarket branding. [top-left quarter] → fix: describe it as plain and invented; re-roll
+   ✗ physics: SUV positioned diagonally across painted parking bay dividers. [center] → fix: re-roll with the fault described away positively
+   ✗ missing: SUV is angled across lines rather than parked properly inside bay parallel to lines. [center] → fix: name the missing person or prop early in the prompt; regenerate

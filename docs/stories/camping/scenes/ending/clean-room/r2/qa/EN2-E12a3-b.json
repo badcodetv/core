@@ -1,0 +1,22 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12a3-b.png": {
+  "model": "gemini-3-flash-preview",
+  "pass": false,
+  "fails": [
+   {
+    "id": "anatomy",
+    "fail": true,
+    "evidence": "The seated figure has distorted, fused lower limbs.",
+    "where": "bottom-right quarter",
+    "fix": "re-roll; if one small figure, crop or blur it"
+   },
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "The vehicle features a recognizable BMW kidney grille.",
+    "where": "center",
+    "fix": "describe it as plain and invented; re-roll"
+   }
+  ]
+ }
+}

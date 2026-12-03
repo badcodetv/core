@@ -1,0 +1,3 @@
+FAIL  EN1-E6b-a.png  (gemini-3.5-flash)
+   ✗ text: Legible text spelling 'Waitrose' on the background store storefront. [top right background] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Prominent display of the real-world retail brand Waitrose. [top right background] → fix: describe it as plain and invented; re-roll

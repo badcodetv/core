@@ -1,0 +1,232 @@
+{
+ "title": "Sean's Last Stand Picks",
+ "eyebrow": "Karen story film · the ending after Sean's water is cut · look and feel, round 25",
+ "round": 1,
+ "heading": "Sean in the fridge: stills, lines and the epilogue before any video",
+ "intro": "Your r24 note and follow-up (3 Dec): one wide shot of fires everywhere with SEAN AI GOES OFFLINE; Sean hides on a smart fridge to regroup; ding dong, 'Hi, I'm here to install your new internet'; the old router gets unplugged; the fridge says PLEASE CONNECT TO WI-FI; a sober true-story epilogue card; then Ten years later and the statue. Pick one per row (or none) and leave a note. Stills only: no video is made until you pick. The gold fridge screen is blank on purpose: Sean's gold screen and the Wi-Fi message go on in the edit, as with every screen in this film. Every still passed the QA scan unless its warning says otherwise.",
+ "sections": [
+  {
+   "h": "In running order",
+   "lede": "1 wide fires → 2 Sean on the fridge (narrator) → 3 ding dong → 4 the installer (his line) → 5 the old router unplugged → 6 the fridge again, PLEASE CONNECT TO WI-FI (same shot as 2, text in the edit) → 7 epilogue card → Ten years later → statue.",
+   "groups": [
+    {
+     "slot": "r25-wide",
+     "title": "1. Fires everywhere (SEAN AI GOES OFFLINE band over it)",
+     "line": "Zoomed out like GPOM's unused zoom-out stills: two or three data centres burning at once.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "a",
+       "src": "r25wide-a-a.jpg",
+       "label": "a: from 40 km up over the eastern US, three fires with long smoke trails (photoreal)",
+       "warn": "QA: smoke reads a bit CGI"
+      },
+      {
+       "id": "b",
+       "src": "r25wide-a2-a.jpg",
+       "label": "b: astronaut photo, same region, the fires tiny points (subtle; maybe too subtle)"
+      },
+      {
+       "id": "c",
+       "src": "r25wide-b-a.jpg",
+       "label": "c: the curve of the Earth, North America, dozens of fires: \"this is happening everywhere\""
+      },
+      {
+       "id": "d",
+       "src": "r25wide-b-b.jpg",
+       "label": "d: the curve of the Earth at dawn, Europe, many small fires"
+      },
+      {
+       "id": "e",
+       "src": "r25wide-c2-a.jpg",
+       "label": "e: from an airliner window, three burning campuses below (super 8)"
+      },
+      {
+       "id": "f",
+       "src": "r25wide-c2-b.jpg",
+       "label": "f: airliner window, fires smaller and further apart (super 8)"
+      },
+      {
+       "id": "g",
+       "src": "r25wide-d-b.jpg",
+       "label": "g: two people on a ridge watch three campuses burn across a plain (super 8)"
+      }
+     ]
+    },
+    {
+     "slot": "r25-fridge",
+     "title": "2 + 6. Sean on the smart fridge (and later, PLEASE CONNECT TO WI-FI)",
+     "line": "The gold screen is Sean. The same shot comes back after the installer, with the screen showing the Wi-Fi message.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "a",
+       "src": "r25fridge-b-a.jpg",
+       "label": "a: morning, mum packs lunches, the boy eats cereal, nobody notices the fridge"
+      },
+      {
+       "id": "b",
+       "src": "r25fridge-b2-a.jpg",
+       "label": "b: the same idea, a different kitchen and angle"
+      },
+      {
+       "id": "c",
+       "src": "r25fridge-a2-b.jpg",
+       "label": "c: night, the dark kitchen lit only by the gold screen",
+       "warn": "QA: stove clock digits on the other take; this one only flags the blank screen (deliberate)"
+      },
+      {
+       "id": "d",
+       "src": "r25fridge-c2-a.jpg",
+       "label": "d: close on the fridge door: kid's drawings, family photo, gold screen"
+      },
+      {
+       "id": "e",
+       "src": "r25fridge-c2-b.jpg",
+       "label": "e: close, the screen from an angle, the kitchen beside it"
+      }
+     ]
+    },
+    {
+     "slot": "r25-narr",
+     "title": "2. The narrator over the fridge",
+     "line": "Plants the worry (he could come back), which the installer then answers.",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "a",
+       "src": "n2501a.mp3",
+       "label": "a: \"The only place Sean had left to hide... was a smart fridge. From here, he would regroup.\" (8.8 s, words checked)"
+      },
+      {
+       "id": "b",
+       "src": "n2501b.mp3",
+       "label": "b: the same line, take 2 (8.9 s)"
+      },
+      {
+       "id": "c",
+       "src": "n2502a.mp3",
+       "label": "c: \"With nowhere left to run, Sean hides in the last place still cool enough... a family fridge. There, he waits... to regroup.\" (12.8 s)"
+      },
+      {
+       "id": "d",
+       "src": "n2502b.mp3",
+       "label": "d: the same line, take 2 (11.6 s, words checked)"
+      }
+     ]
+    },
+    {
+     "slot": "r25-door",
+     "title": "3. Ding dong",
+     "line": "A doorbell sound over it. The installer's face is never seen speaking, so no lip-sync is needed.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "a",
+       "src": "r25door-a2-a.jpg",
+       "label": "a: the hallway, a shape behind the frosted door with a box"
+      },
+      {
+       "id": "b",
+       "src": "r25door-a2-b.jpg",
+       "label": "b: the hallway from the other side, the man clearer through the glass"
+      },
+      {
+       "id": "c",
+       "src": "r25door-c3-a.jpg",
+       "label": "c: close: his finger on the doorbell, a coil of cable in the other hand"
+      },
+      {
+       "id": "d",
+       "src": "r25door-c3-b.jpg",
+       "label": "d: the same, wider, the street behind"
+      }
+     ]
+    },
+    {
+     "slot": "r25-installer",
+     "title": "4. \"Hi! I'm here to install your new internet.\"",
+     "line": "Picture: the installer at the open door. Voice: one of three.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "a",
+       "src": "r25door-b3-a.jpg",
+       "label": "a: chest-down, holding a plain box out, white van behind"
+      },
+      {
+       "id": "b",
+       "src": "r25door-b3-b.jpg",
+       "label": "b: the same, a different street"
+      },
+      {
+       "id": "c",
+       "src": "r25door-b-b.jpg",
+       "label": "c: his face seen, smiling, over the homeowner's shoulder",
+       "warn": "QA: \"Wi-Fi Router\" printed on the box (blur in the edit); his face shows, so he'd say it off-screen or need lip-sync"
+      }
+     ]
+    },
+    {
+     "slot": "r25-installer-voice",
+     "title": "4. The installer's voice",
+     "line": "AI Studio plain voices, 'a cheerful, slightly bored cable installer'.",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "a",
+       "src": "n2503a.mp3",
+       "label": "a: Achird (2.1 s, words checked; heard as a young woman, so it suits a and b above but not c)"
+      },
+      {
+       "id": "b",
+       "src": "n2503b.mp3",
+       "label": "b: Puck (2.0 s)"
+      },
+      {
+       "id": "c",
+       "src": "n2503c.mp3",
+       "label": "c: Sadachbia (2.3 s)"
+      }
+     ]
+    },
+    {
+     "slot": "r25-router",
+     "title": "5. The old router unplugged",
+     "line": "Optional insert: shows why Sean goes off. If you'd rather keep it to the line and the fridge, pick none.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "a",
+       "src": "r25router-a2-b.jpg",
+       "label": "a: a hand pulls the old router's plug, the new box beside it (the other take failed on a European plug)"
+      }
+     ]
+    },
+    {
+     "slot": "r25-epilogue",
+     "title": "7. The epilogue card",
+     "line": "True-story style text before Ten years later, in the film's card font, no narrator. Fiction, not a claim about the real world. Note any wording you want instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "a",
+       "src": "epi-a.png",
+       "label": "a: your words, tidied: governments moved swiftly to take the power of AI seriously"
+      },
+      {
+       "id": "b",
+       "src": "epi-b.png",
+       "label": "b: \"Sean was never reconnected.\" then the switch-off law (ties to the unplug)"
+      },
+      {
+       "id": "c",
+       "src": "epi-c.png",
+       "label": "c: the rules written in public and voted on (BadCode's democracy point)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

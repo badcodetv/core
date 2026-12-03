@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH6-b.jpg",
+ "made": "2026-12-02T16:03:39.245Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Night in an old English bank strongroom, shot like news footage of a real crime, 16:9. Camera wedged on the top shelf in the vault's ceiling corner, 35mm lens tilted down to the open doorway; a blurred black shelf upright cuts down the right edge. Chipped cream steel shelving stands floor to ceiling on three walls, every shelf empty. The massive round vault door hangs open, steel bolts gleaming. In the doorway, two ordinary men in black suits, white shirts, thin black ties, scuffed, ordinary full-face motorcycle helmets, dark mirrored visors down: one pink with pink gloves, long black overcoat, short crowbar; one in small black-and-white check with matching gloves. Their raised torches throw hot yellow beams over the bare shelves, the brightest thing in the picture. A cold cyan work lamp clipped to the door hinge lights them side-on, casting barred shelf shadows onto the back wall. Holdalls at their feet. Oxblood floor, brass, helmet pink. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: helmets instead of ski masks, so the gang can never be mistaken for BadCode's balaclava",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "44def1bc-68c7-49d9-b1f1-9c89fec0abf6"
+}

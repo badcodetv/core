@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21crowdside-a-c.png",
+ "made": "2026-12-01T19:00:52.393Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "The first image's blue-hour corner, framed like the second image but a step wider: the subway railings, stair handrail and green-globed lamp posts sit directly beside the left side of the phone box with no bare pavement between, and the crowd of about twenty-five adults of mixed ages and heritage leans over those railings and presses round the back of the box, faces within arm's reach of the glass, phones raised, laughing. @Karen, the woman of the third image, in camel cardigan and cream blouse, stands in the box with the receiver at her ear, mid-argument, knees up.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai: the crowd very much closer to the phone box; a second way",
+ "parent": "/home/kai/.cache/karen-r21/r21crowd25.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/karen-r21/r21crowd25.jpg",
+   "/home/kai/.cache/karen-r21/box-night.png",
+   "/home/kai/.cache/karen-r21/karen-portrait.png"
+  ],
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 4
+ },
+ "source_id": "d6d83b15-8edf-4882-836e-8d9f5b615dba"
+}

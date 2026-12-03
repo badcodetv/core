@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12u-a.png",
+ "made": "2026-12-02T19:49:40.810Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Recreate this exact aerial frame of the supermarket car park, viewpoint, store, trolley shelter, tent and puddled tarmac matching the reference. The only difference is the black SUV: it occupies the bay to the left of the tent and lines up with the cars parked in the rows on the right of the picture, nose pointing the same way as theirs, sides running along the white bay markings. Overcast light, rain-slick ground, quiet and still.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, E12 note: same r3 shot, parked properly (pass 3, second phrasing).",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-park-diagonal.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-park-diagonal.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "fff8317b-542d-4f50-a00a-d9d10049ffe9"
+}

@@ -1,0 +1,18 @@
+{"title": "Bank Robbery: three new frames",
+ "eyebrow": "Bank Robbery story restructure · draft 6 frames",
+ "heading": "The side door in a dark tunic, the policeman looks, the walk",
+ "intro": "Draft 6 needed two new stills, and your ruling put the policeman in a dark tunic. Pick one take per row and add a note if it's wrong. Amber lines are faults I found and couldn't fix in three passes.",
+ "sections": [{"h": "Draft 6 frames", "lede": "All made 2026-12-02, helmets throughout.", "groups": [
+  {"slot": "f5-door", "title": "5. The side door (your pick, dark tunic)", "line": "GUV'NOR: Evening. POLICEMAN: Evening. N: Everyone forgets the policeman.", "kind": "image",
+   "opts": [{"id": "BRH5-v-a", "src": "s/BRH5-v-a.jpg", "label": "a: your BRH5-a-f-a, tunic and back turned, check visor closed", "warn": ""},
+            {"id": "BRH5-v-b", "src": "s/BRH5-v-b.jpg", "label": "b: the same, second take", "warn": ""}]},
+  {"slot": "f9-look", "title": "9. The policeman looks at the bags (swing A)", "line": "He looks up from the two flat bags, turns back. Evening. Evening.", "kind": "image",
+   "opts": [{"id": "BRH9-a-f-a", "src": "s/BRH9-a-f-a.jpg", "label": "a: head down at the bags (my pick)", "warn": "The bags still sag rather than hang flat, and the left hand reads as bare skin, not a pink glove. Not fixed in three passes."},
+            {"id": "BRH9-e-a", "src": "s/BRH9-e-a.jpg", "label": "a, third pass", "warn": "Same faults; almost no change."},
+            {"id": "BRH9-a", "src": "s/BRH9-a.jpg", "label": "a, first take", "warn": "Fuller bags; crest on his helmet (a real badge, fine to me)."},
+            {"id": "BRH9-b", "src": "s/BRH9-b.jpg", "label": "b: wider, hands behind his back", "warn": "He looks at us, not down; the bags look full; bare left hand."}],
+   "instead": [{"id": "A1", "label": "Use the fallback", "hint": "Draft 6's swing A1: he shines a torch into a bag. Two clips, a second longer."}]},
+  {"slot": "f10-walk", "title": "10. The walk down the bank steps", "line": "Card: One successful bank robbery later.", "kind": "image",
+   "opts": [{"id": "BRH10-a", "src": "s/BRH10-a.jpg", "label": "a: from the foot of the steps, four abreast (my pick)", "warn": ""},
+            {"id": "BRH10-b-f-a", "src": "s/BRH10-b-f-a.jpg", "label": "b: across the road, behind a bollard", "warn": "Tiny marks on the far shop signs."}]}
+ ]}]}

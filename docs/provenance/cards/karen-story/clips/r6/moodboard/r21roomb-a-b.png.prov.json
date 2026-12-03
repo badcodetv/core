@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21roomb-a-b.png",
+ "made": "2026-12-01T18:24:11.463Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the first image's framing, room, officers and light, with three changes. The man in the dark suit is of ordinary height: the top of his head is level with the top of the door panel beside him and only a few centimetres above the top of the woman's hair, and he stands as far from the camera as she does. The lamp stands on a low cabinet against the wood panelling to the right of the door, and the doorway behind the woman shows only a pale, empty corridor. The woman is @Karen, the woman of the second image: her exact face, age and dark auburn shoulder-length hair, hands empty by her sides.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai r20 at7819: the President's height; lamp in the doorway",
+ "parent": "/home/kai/.cache/karen-r21/r21room-a-a.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/karen-r21/r21room-a-a.png",
+   "/home/kai/.cache/karen-r21/karen-table.png"
+  ],
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 4
+ },
+ "source_id": "1cbd0b99-3b78-4249-aa17-aa9a1d71a576"
+}

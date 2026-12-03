@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/video/st-m1-m1-desk-chant.mp4",
+ "made": "2026-12-01T19:35:19+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The man with the tie round his head roars and thumps the desk with his fist again and again; the colleagues round him shout and beat the desk in the same rhythm. The paper cups shake.\n\nSound: fists on a desk, a busy trading floor. No speech, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/m1-desk-chant.jpg",
+ "why": "Kai r2 at482/at647",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/m1-desk-chant.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/story",
+  "key": "m1",
+  "frame": 20,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 5,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T19:33:20.111Z"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-fireoff2-r24fireoff.mp4",
+ "made": "2026-12-02T20:16:32+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move, handheld from the middle of the street, slight sway. Night. At the end of the street the dark data centre's roof keeps burning; heavy black smoke rolls upward and drifts slowly to the left, lit orange from below, and the orange glow flickers on the walls of the houses. The neighbours stand still in the road, watching; one woman pulls her coat tighter. Nothing explodes. Sound: a distant roar of fire, a dog barking, a siren far off. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r24fireoff.jpg",
+ "why": "Kai r23 at10691: the last burning data centre re-made away from water ('the brain just goes, hang on a minute')",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r24fireoff.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "fireoff2",
+  "frame": 34,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-02T20:14:45.301Z"
+ }
+}

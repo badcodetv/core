@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-F12b-b.png",
+ "made": "2026-12-02T20:22:56.372Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Night in the rain at the camp. Seen from just outside, the man in the battered leather jacket from the first image crawls on hands and knees through the open door of the tent from the second image, half inside, his back to us, exhausted. The tent glows faintly from inside; blankets wait in the dark. Wet ground, drizzle catching a little warm firelight from off to the right. Documentary photograph, 35mm, muted cool colour.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, storyboard frame 13: before the penthouse, Tarquin gets into Bob's tent, then his eyes close.",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN1-E8c-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E8c-a.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E2a-b.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "d2002cc9-e538-444f-9832-e6c1a1d5a08f"
+}

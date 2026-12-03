@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH2-a.jpg",
+ "made": "2026-12-02T16:01:51.871Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "16:9 still. Damp brick basement, camera resting on a scarred trestle table top, 35mm lens. Mr Red and Mr Blue sit shoulder to shoulder in black suits, white shirts, thin black ties, scuffed, ordinary full-face motorcycle helmets, flat matt red and flat matt blue, dark mirrored visors down. Each helmet is turned stiffly away from the other. Mr Blue's blue-gloved hand holds out half a pale yellow custard cream stamped with a fern scroll; Mr Red's red-gloved fingers reach for it. Two battered cream megaphones lie on the table, one horn rim soft and dark across the left edge. A bare tungsten bulb above burns amber, the brightest thing, dropping shadows down their chests; cold blue-green streetlight seeps through a high barred window behind. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: helmets instead of ski masks, so the gang can never be mistaken for BadCode's balaclava",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "0352ecaf-1e07-45bd-aac2-d806862665a4"
+}

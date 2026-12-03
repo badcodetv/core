@@ -1,0 +1,4 @@
+FAIL  EN2-E12s-b.png  (gemini-3.5-flash)
+   ✗ text: Readable 'Waitrose' signage and vehicle license plates present. [top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Real supermarket brand 'Waitrose' prominently featured. [top-left quarter] → fix: describe it as plain and invented; re-roll
+   ✗ staging: Black SUV is parked diagonally across parking bay lines. [bottom-right quarter] → fix: stage the space in words: where everything is and which way it faces; regenerate, never edit a layout

@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/barry-yours-did-an-obituary-for-a-tree.wav",
+ "made": "2026-12-02T20:22:12+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "Yours did an obituary for a tree.",
+ "inputs": {
+  "profile": "Accent: British, a plain working-class accent from a town in the south-east of England; not posh, not stagey.\nStyle: a builder of about fifty in a hi-vis jacket. Blunt, gruff and fed up, short flat sentences, a dry laugh at his own bad luck. Talking to the woman behind the counter, not performing.\nPace: natural, unhurried.\n",
+  "profile_file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/barry-yours-did-an-obituary-for-a-tree.note"
+ },
+ "settings": {
+  "voice": "Alnilam",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "director's note"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-fireaerial-r22fireaerial.mp4",
+ "made": "2026-12-02T14:44:05+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera drifts very slowly forward over the desert. The columns of black smoke billow and lean in the wind, the fires in the roofs flare brighter, and a fourth hall's roof bursts into flame. The fire engines' lights flash on the access road. Sound: wind, a distant roar of fire, sirens far off. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r22fireaerial.jpg",
+ "why": "Kai r21 at10562: after the humans prevail, data centres around the world catch fire, a bang finish",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r22fireaerial.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "fireaerial",
+  "frame": 29,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-02T14:40:33.215Z"
+ }
+}

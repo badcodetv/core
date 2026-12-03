@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E10d-a.png",
+ "made": "2026-12-02T15:51:03.579Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Overhead close insert looking straight down at the top of a newspaper held in two hands, the paper trembling slightly. The hands belong to the man from the first reference image: real skin, a crumpled white shirt cuff and the open edge of a dark overcoat at frame edge. The newsprint is slightly grey and soft, one corner bent. In crisp focus across the middle of the frame, a single date line in plain black type reading exactly \"15 December 2026\". The masthead above it, an invented title in tall black letters, melts into soft blur; photographs and headlines below are blurred grey blocks. Beneath the paper, out of focus, wet grey paving stones and the toes of white trainers. Flat overcast daylight, soft and even. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. Quiet and exact. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E10 the date: insert, top-down",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "8affb7a6-d904-4445-bd44-b90c9429cdf3"
+}

@@ -1,0 +1,2 @@
+FAIL  EN1-E10b-fix-b.png  (gemini-3.5-flash)
+   ✗ text: Legible numbers and letters appear on the bus sign and vehicle registration plate. [top-left and bottom-left quarters] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

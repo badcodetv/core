@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH3-b-f-b.jpg",
+ "made": "2026-12-02T16:15:36.314Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Edit this picture in two places only. Each checked glove grips its newspaper with a natural hand, four fingers in front and the thumb behind. The checked helmet is turned and tipped down towards the paper in his left hand. All the rest stays as it is. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA pass 2: distorted glove fingers; helmet faces forward instead of towards the papers",
+ "parent": "/home/kai/.cache/br2-refs/BRH3-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BRH3-b.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "5d4a781d-6e10-45c6-b6cb-7a18587c93bf"
+}

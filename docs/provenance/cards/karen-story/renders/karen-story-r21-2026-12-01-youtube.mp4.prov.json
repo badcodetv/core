@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/renders/karen-story-r21-2026-12-01-youtube.mp4",
+ "made": "2026-12-01T19:33:28+00:00",
+ "by": "claude",
+ "kind": "cut",
+ "engine": "local",
+ "tool": "ffmpeg (picture copied, BT.709 tags; sound +3.4 dB with a limiter)",
+ "parent": "/mnt/d/badcode-videos/karen-story/timeline/cut-r21/preview.mp4",
+ "why": "Kai 2026-12-01: send this; YouTube version"
+}

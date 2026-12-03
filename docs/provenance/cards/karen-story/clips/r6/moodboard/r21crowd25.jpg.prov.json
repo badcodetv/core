@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21crowd25.jpg",
+ "made": "2026-12-01T18:28:53+00:00",
+ "by": "claude",
+ "kind": "image",
+ "engine": "local",
+ "tool": "PIL (scale to 1080p; blurred building signs on the crowd stills)",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21crowd25-a-c.png",
+ "why": "Kai r20 notes: the picked take"
+}

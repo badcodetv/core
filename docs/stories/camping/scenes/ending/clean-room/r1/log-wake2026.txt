@@ -1,0 +1,8 @@
+E9-a: wide shot from the corner of the bedroom; he jerks upright in a bed pushed against the glass, with the bridge small in the middle pane.
+E9-b: close-up at pillow height; he is up on one elbow and squints at the glass, the bridge soft behind him and his faint reflection in the pane.
+E9-c: the camera looks along one glass pane, so the city and bridge show through it while his reflection sitting up in bed lies over them like a double exposure.
+E10-a: long-lens street shot; he runs half-dressed (open overcoat, pyjama trousers) toward the camera, with a red bus on the left and a newsagent's paper rack ahead.
+E10-b: medium-wide at a Tube station entrance; he snatches a paper from a free-paper stand while commuters step around him.
+E10-c: close insert over his shoulder; his hands hold the paper with only "15 December 2026" sharp, and the made-up masthead blurred.
+E10-d: top-down insert of the paper's top in his trembling hands; the date line "15 December 2026" is crisp, the masthead blurred, wet paving and his trainers below.
+sealed-writer: wrote docs/stories/camping/scenes/ending/clean-room/r1/out-wake2026.json

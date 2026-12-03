@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E8a-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "EPAL pallet stamp mark visible on the wooden pallet block.",
+    "where": "zoomed bottom-right quarter",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   }
+  ]
+ }
+}

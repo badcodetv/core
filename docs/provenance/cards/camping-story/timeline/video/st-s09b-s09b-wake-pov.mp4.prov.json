@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/video/st-s09b-s09b-wake-pov.mp4",
+ "made": "2026-12-01T19:35:18+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The hand closes on the quilt and lets go again. The legs stay flat and covered under the bedding. Outside, the flames in the barrel leap and rain falls. The hooded figure stays standing.\n\nSound: rain on the tent, fire crackling. No speech, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s09b-wake-pov.jpg",
+ "why": "Kai r1: no beer, no bottles",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s09b-wake-pov.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/story",
+  "key": "s09b",
+  "frame": 28,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 5,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T19:34:14.009Z"
+ }
+}

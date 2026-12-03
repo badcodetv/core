@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E9a-a.png",
+ "made": "2026-12-02T15:49:34.995Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the look and layout: tall floor-to-ceiling glass panes in thin dark frames, a pale concrete overhang above, the river and the bridge with two stone towers seen through and faintly reflected in the glass. Wide shot from the far corner of a minimal bedroom, camera at chest height. A low bed stands with its side against the glass wall. The man from the second reference image has just jerked upright in it, bare-chested, white duvet slid to his waist, one hand flat on the mattress, head turned toward the window, brow tight, mouth slightly open mid-word. Hair flattened from sleep, stubble, real skin. Grey London morning outside, the bridge small and soft in the middle pane, the river flat pewter below. Rumpled sheets, a phone face down on a side table. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. Calm, observational framing. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E9 eyes open: wide, foot of bed",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/penthouse-photo.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/penthouse-photo.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "5044aeae-4355-4766-8076-1189e484c2e7"
+}

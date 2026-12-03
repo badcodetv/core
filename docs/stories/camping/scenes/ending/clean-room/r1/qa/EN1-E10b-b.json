@@ -1,0 +1,36 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E10b-b.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Readable lettering 'UNDERG' on the station sign and text on newspaper stand.",
+    "where": "background center and middle left",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   },
+   {
+    "id": "diversity",
+    "fail": true,
+    "evidence": "All visible facial features belong to a single ethnicity.",
+    "where": "whole frame",
+    "fix": "describe the nearest faces one by one with heritage; give the crowd a stated mix"
+   },
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "London Underground roundel logo is clearly recognizable.",
+    "where": "background center",
+    "fix": "describe it as plain and invented; re-roll"
+   },
+   {
+    "id": "crowd-diversity",
+    "fail": true,
+    "evidence": "Visible faces lack ethnic representation mix.",
+    "where": "whole frame",
+    "fix": "name a mixed London crowd (Black, South Asian, East Asian and white faces, all ages); re-roll"
+   }
+  ]
+ }
+}

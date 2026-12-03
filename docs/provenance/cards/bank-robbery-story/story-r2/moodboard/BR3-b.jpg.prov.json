@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BR3-b.jpg",
+ "made": "2026-12-02T15:28:00.937Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Serious British crime-film still, 16:9. The camera lies on the concrete floor of a brick basement, 16mm lens tilted up, a blurred dark table leg along the right edge. Above stands an ordinary man in a black suit, white shirt and thin black tie, a cheap knitted ski mask in black-and-white check pulled over his head and tucked into his collar, closed over nose and mouth, one wide opening across his real eyes, matching checked gloves. He holds two folded tabloids up side by side, front pages tipped to the lens: one with a blue band across the top, one with a red band, the same photograph of a wet high street on both, headline areas blank newsprint. He glances sideways at them, smug. A bare tungsten bulb overhead glows warm amber, the brightest thing; a phone screen on the table throws cold cyan up his side. Nicotine-yellow walls. His shadow climbs the ceiling. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: look test before animating, especially the ski masks",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "f3374188-4d3b-420d-b3cb-7322a3959cc5"
+}

@@ -1,0 +1,3 @@
+FAIL  EN2-E12p-a.png  (gemini-3.5-flash)
+   ✗ text: Clear text 'Waitrose' on storefront and readable license plates on cars. [top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Real-world supermarket brand 'Waitrose' is displayed on the building. [top-left quarter] → fix: describe it as plain and invented; re-roll

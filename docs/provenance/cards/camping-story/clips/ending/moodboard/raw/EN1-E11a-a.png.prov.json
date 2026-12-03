@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E11a-a.png",
+ "made": "2026-12-02T15:47:32.416Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use only the room from the first reference image: a high glass-walled corner office over grey London, thin pale window frames, a bare wooden desk. The room is empty and still. Low camera at desk height, close on the near end of the desk: a plain white security pass lies face-down on the bare wood, its dark lanyard loosely coiled beside it, a phone set down next to it with its screen dark. Behind, softly out of focus, the office chair is pushed neatly in under the desk with nothing on it, and through the floor-to-ceiling glass the city spreads out flat and grey under a low sky. Flat grey daylight from the windows only, soft sky reflections on the desk top, faint smudges on the glass. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame, quiet and still. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E11 he quits: the pass left on the bare desk",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-office-window.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-office-window.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "37a92475-d588-4f4b-a487-51765bc1e096"
+}

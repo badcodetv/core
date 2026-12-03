@@ -1,0 +1,2 @@
+FAIL  EN1-E12b-b.png  (gemini-3.5-flash)
+   ✗ real-brand: Recognisable BMW roundel logo visible on the wheel hub cap. [bottom-left quarter] → fix: describe it as plain and invented; re-roll

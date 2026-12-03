@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BR5-a-f-a.jpg",
+ "made": "2026-12-02T16:17:51.896Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Edit this picture in one place only: the police officer at the far end of the alley wears a bare fluorescent yellow jacket with silver reflective bands and nothing printed on it. All the rest stays as it is. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA round 1: lettering on the officer's jacket",
+ "parent": "/home/kai/.cache/br2-refs/BR5-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BR5-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "df270f11-c015-4219-a6ff-e68c4369c139"
+}

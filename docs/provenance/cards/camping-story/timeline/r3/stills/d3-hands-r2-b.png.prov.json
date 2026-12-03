@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r3/stills/d3-hands-r2-b.png",
+ "made": "2026-12-01T19:47:31.234Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A documentary press photograph on 35mm film: natural grain visible in the shadows, muted cool colour, deep black shadows, no colour grading push.\n\nScene: the same wet street at night as the reference image. Close on an elderly man's bare hands clasped tight together on top of a grey blanket, knuckles red and cracked, coat cuffs frayed and damp. He sits on cardboard in a doorway; his face is above the top of the frame, only the end of a grey beard and a scarf showing. Beyond his hands, out of focus, the orange wet pavement and one pair of shoes walking past.\n\nCamera: low, at the height of his hands, a metre away.\n\nLighting: cold light from the left, the street lamp warm and soft far behind.\n\nDetails: skin cracked by cold, rain spots on the blanket, ordinary and unstyled.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r2 at3054; Flow refused to animate the first still six times, so this is the hands without the face",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/9-1.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/9-1.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "cba46d15-0170-4525-adfa-802a04390288"
+}

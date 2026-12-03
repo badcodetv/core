@@ -74,6 +74,47 @@ if notes.exists() and json.loads(notes.read_text()).get('hide_record'):
     record = None  # a re-cut moved every moment: notes pinned to the old cut's frames would land in the wrong places  # an old cut shows its own local notes only (live, from the server)
 if record:
     data['record'] = record
+def history(scene_dir, own, cut_parent, old):
+    """Every earlier round's notes, oldest first, each note with Claude's answer to it, for the page's "Earlier rounds"
+    box (Kai, 2026-12-02: "we're on round three, but I can't see any of the previous feedback"). Each notes folder is
+    one round; its answers are in whichever cut-notes*.json answers most of its keys. Nothing here is editable."""
+    answers = []
+    for f in sorted(scene_dir.glob('cut-notes*.json')):
+        try:
+            n = json.loads(f.read_text())
+        except ValueError:
+            continue
+        answers.append((f.name, n.get('round'), n.get('replies') or {}))
+    rounds = []
+    for d in [*scene_dir.glob('feedback/timeline*/notes'), *scene_dir.glob('feedback/timeline-local/*/notes')]:
+        if d.parent == scene_dir / 'feedback' / 'timeline-local':
+            continue
+        if own and d.parent == scene_dir / 'feedback' / 'timeline-local' / own:
+            continue  # this cut's own notes are live on the page
+        notes = [json.loads(f.read_text()) for f in sorted(d.glob('*.json'))]
+        notes = [n for n in notes if isinstance(n, dict) and n.get('key') and (n.get('note') or '').strip()]
+        if not notes:
+            continue
+        keys = {n['key'] for n in notes}
+        best = max(answers, key=lambda a: len(keys & set(a[2])), default=None)
+        rep = best[2] if best and keys & set(best[2]) else {}
+        local = d.parent.parent.name == 'timeline-local'
+        cutname = d.parent.name if local else None
+        link = (('../' if old else '') + cutname + '/') if cutname and (cut_parent / cutname / 'edl.json').exists() else None
+        frame = lambda k: int(k[2:]) if k.startswith('at') and k[2:].isdigit() else 10**9
+        notes.sort(key=lambda n: (frame(n['key']), n['key']))
+        rounds.append({'from': str(d.parent.relative_to(scene_dir)), 'cut': cutname, 'link': link,
+                       'answered_in': best[0] if rep else None, 'round': best[1] if rep else None,
+                       'last': max(n.get('at') or 0 for n in notes),
+                       'notes': [{'key': n['key'], 'tc': n.get('tc'), 'by': n.get('by'), 'note': n['note'],
+                                  'reply': rep.get(n['key'])} for n in notes]})
+    rounds.sort(key=lambda r: r['last'])
+    return rounds
+
+
+hist = history(sc.dir, edl.parent.name, edl.parent.parent, bool(OLD))
+if hist:
+    data['history'] = hist
 people = sc.dir.parents[2] / 'people.json'  # optional {"<user id>": "Kai"}: names for notes on a signed-out page
 if people.exists():
     data['people'] = json.loads(people.read_text())

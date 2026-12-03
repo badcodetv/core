@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/_outside/Karen/narration-r10/n2503b.wav",
+ "made": "2026-12-03T10:43:21+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.8-flash-tts",
+ "prompt": "Hi! I'm here to install your new internet.",
+ "inputs": {
+  "profile": "",
+  "profile_file": null
+ },
+ "settings": {
+  "voice": "Puck",
+  "style": "A cheerful, slightly bored cable installer on a suburban doorstep, friendly and quick.",
+  "channels": 2,
+  "wrapper": "none (plain) + speech_metadata.style"
+ }
+}

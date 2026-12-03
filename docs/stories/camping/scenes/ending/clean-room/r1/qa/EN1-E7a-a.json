@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E7a-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "famous-face",
+    "fail": true,
+    "evidence": "Man on right closely resembles actor Jason Bateman.",
+    "where": "top-right quarter",
+    "fix": "make a big portrait of the character first and attach it; never name the real person; regenerate"
+   }
+  ]
+ }
+}

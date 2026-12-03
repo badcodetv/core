@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r3/stills/m2-champagne-a.png",
+ "made": "2026-12-01T19:19:45.005Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Hyper-realistic documentary photograph, shot on 35mm Fujicolor Superia 400 pushed one stop — fine natural grain, a green bias off the fluorescent light, muted and cool. Naturalistic motivated lighting only, no lens flares, calm observational tone.\n\nScene: the man from the reference image stands in the aisle of the same 2008 trading floor, both hands on a champagne bottle, spraying foam in an arc over a bank of monitors. Two colleagues, a Black British woman in her thirties and a white man in his fifties, duck behind their chairs laughing with ring binders held over their heads. Foam runs down the screens and over the keyboards. Behind them other traders carry on shouting into phones.\n\nCamera: wide, from the far end of the desk, the wet keyboards large in the near foreground.\n\nLighting: overhead fluorescent tubes, flat and greenish; every screen only a soft out-of-focus glow of colour.\n\nDetails: real skin texture, fine natural grain, ordinary and unstyled. The bottle label and every screen and paper free of readable lettering.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r2 at647: more bankers-in-mania shots",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/36-1.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/36-1.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "8a0d5916-1741-4a2a-8e53-c2297e6c6b5a"
+}

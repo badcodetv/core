@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-fireaisle-r22fireaisle.mp4",
+ "made": "2026-12-02T14:42:29+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. The red emergency lights strobe. The flames in the racks grow and leap higher, grey smoke pours along the ceiling and creeps down the aisle towards us, and row after row of the tiny status lights on the racks blink out, one rack after another, until the aisle is dark except for the fire. Sound: an alarm, crackling, fans winding down. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r22fireaisle.jpg",
+ "why": "Kai r21 at10562: after the humans prevail, data centres around the world catch fire, a bang finish",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r22fireaisle.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "fireaisle",
+  "frame": 28,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-02T14:40:33.301Z"
+ }
+}

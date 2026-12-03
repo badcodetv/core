@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-F2-a.png",
+ "made": "2026-12-02T20:21:43.731Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, the man leaning in at the tent door becomes a pure black silhouette: the fire in the barrel behind him backlights him so strongly that his face, beanie and clothes read only as a dark shape with a thin warm rim of light around his head and shoulders. Nobody could say who he is. The flames, sparks and wet night street behind him stay bright. Same view from inside the tent, same foreground shoulder and blankets.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, storyboard frame 2: 'Oi, what are you doing in my tent?' should come from a silhouette where it's not clear it's Bob yet, framed against the fire in the bin.",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN1-E1b-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E1b-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "a5e7f0b0-2f92-4263-9543-306b1a3518d6"
+}

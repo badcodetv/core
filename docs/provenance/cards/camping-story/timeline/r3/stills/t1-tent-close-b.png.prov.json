@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r3/stills/t1-tent-close-b.png",
+ "made": "2026-12-01T19:21:54.721Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A documentary press photograph on 35mm film — fine natural grain, muted cool-neutral colour, flat overcast daylight the only light source, even and shadowless, the sky pale grey and slightly overexposed.\n\nScene: the same car park and the same single blue and grey tent as the reference image, now seen close. The tent stands in its painted bay, zipped up, rain beading and running down the fabric. Two shoppers are passing behind it with a trolley, out of focus, looking the other way.\n\nCamera: low, almost on the wet tarmac, the white bay line running from the near foreground to the tent.\n\nLighting: flat overcast daylight.\n\nDetails: fine natural grain, ordinary and unstyled. No readable lettering.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r2 at3235: the tent shot loses its first second, so Bob's answer needs its own shot",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/12-4.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/12-4.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "b78bdce5-14b9-4bb4-a6f0-2b7f9a6ff8fd"
+}

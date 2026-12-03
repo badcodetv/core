@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH5-a-f-a-t-a-f-b.jpg",
+ "made": "2026-12-02T19:42:44.538Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the small police officer in the dark tunic at the far end of the alley: turn him round so we see his back and the back of his helmet, as he looks out at the smoky street. Keep everything else exactly as it is.",
+ "model": "Nano Banana 2.1",
+ "why": "Scan: the policeman read as facing us; draft 6 needs his back in this shot",
+ "parent": "/home/kai/.cache/br2-refs/BRH5-a-f-a-t-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BRH5-a-f-a-t-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "4254636a-a098-4ee2-8792-a4ac4279572f"
+}

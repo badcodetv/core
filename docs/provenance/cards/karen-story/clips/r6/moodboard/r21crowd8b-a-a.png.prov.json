@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21crowd8b-a-a.png",
+ "made": "2026-12-01T18:22:49.479Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nThe first image's corner and camera position in low golden late-afternoon sun coming down the avenue. The subway entrance stays on the left: green railings, two green-globed lamp posts, the blank board, the lit stairs going down. @Karen, the woman of the second image, talks into the receiver in the same open steel phone box, camel cardigan, cream blouse, taupe trousers. Eight adult onlookers watch her: at far left, beside the near lamp post, a man in shirt and tie holding a coffee, a Black courier with a delivery bag and a curly-haired student with a backpack; leaning along the far railings, a white-haired couple, a South Asian woman in scrubs and two young men. Three of them film on phones; the rest just look, curious. The stairs are clear.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai r20 at5376: the shot before it has lost the subway entrance too (no child in the reference: the old still would not upload)",
+ "parent": "/home/kai/.cache/karen-r21/box-day.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/karen-r21/box-day.png",
+   "/home/kai/.cache/karen-r21/karen-portrait.png"
+  ],
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 4
+ },
+ "source_id": "c74d9aae-51ee-478a-8e14-fd2e07dd716b"
+}

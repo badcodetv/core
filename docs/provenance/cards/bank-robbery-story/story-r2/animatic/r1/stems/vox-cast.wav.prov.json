@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/r1/stems/vox-cast.wav",
+ "made": "2026-12-02T20:32:36+00:00",
+ "by": "claude",
+ "kind": "cut",
+ "engine": "ffmpeg",
+ "tool": "scripts/bank-robbery/animatic-r2.py",
+ "why": "animatic stem or mix"
+}

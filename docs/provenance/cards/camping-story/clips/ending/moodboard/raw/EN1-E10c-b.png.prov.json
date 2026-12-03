@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E10c-b.png",
+ "made": "2026-12-02T15:50:53.235Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Close insert over the shoulder of the man from the first reference image on a grey London pavement. His hands, real skin with knuckles and fine hairs, the cuff of a crumpled white shirt under a dark wool coat sleeve, hold a folded newspaper up toward camera, slightly creased, dotted with drizzle. Focus falls sharply on one thin line under the masthead: the date, printed in small black serif type, reading exactly \"15 December 2026\". The large masthead above sits just past the focus plane, an invented title in heavy black letters softened into blurred shapes; the headline and columns below dissolve into soft grey. His thumb presses into the paper beside the date. Background a blur of wet pavement and dark coats. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. Tight, still, documentary. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E10 the date: insert, over the shoulder",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "e8ebe241-d91f-468e-b843-65ccfd226ca6"
+}

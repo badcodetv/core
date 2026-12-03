@@ -1,0 +1,29 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E8b-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "anatomy",
+    "fail": true,
+    "evidence": "Left character's pointing hand has distorted, elongated fingers.",
+    "where": "Center-left foreground",
+    "fix": "re-roll; if one small figure, crop or blur it"
+   },
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Readable 'Waitrose' sign on top background building.",
+    "where": "Top-right quadrant",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   },
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "Features real-world supermarket brand 'Waitrose'.",
+    "where": "Top-right quadrant",
+    "fix": "describe it as plain and invented; re-roll"
+   }
+  ]
+ }
+}

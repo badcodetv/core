@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E10b-fix-b.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Legible numbers and letters appear on the bus sign and vehicle registration plate.",
+    "where": "top-left and bottom-left quarters",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   }
+  ]
+ }
+}

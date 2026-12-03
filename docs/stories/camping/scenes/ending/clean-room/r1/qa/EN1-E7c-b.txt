@@ -1,0 +1,2 @@
+FAIL  EN1-E7c-b.png  (gemini-3.5-flash)
+   ✗ famous-face: The man seated on the right bears a strong likeness to actor Jason Bateman. [top-right quarter] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate

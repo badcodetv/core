@@ -1,0 +1,36 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12r-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Readable 'Waitrose' signage and vehicle license plate text present.",
+    "where": "top-left and bottom-right quarters",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   },
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "Recognizable real-world Waitrose supermarket branding.",
+    "where": "top-left quarter",
+    "fix": "describe it as plain and invented; re-roll"
+   },
+   {
+    "id": "physics",
+    "fail": true,
+    "evidence": "SUV positioned diagonally across painted parking bay dividers.",
+    "where": "center",
+    "fix": "re-roll with the fault described away positively"
+   },
+   {
+    "id": "missing",
+    "fail": true,
+    "evidence": "SUV is angled across lines rather than parked properly inside bay parallel to lines.",
+    "where": "center",
+    "fix": "name the missing person or prop early in the prompt; regenerate"
+   }
+  ]
+ }
+}

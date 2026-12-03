@@ -1,0 +1,83 @@
+[
+ {
+  "at": "2026-12-02T14:46:04+00:00",
+  "stage": "brief",
+  "round": 1,
+  "what": "brief agreed: 13 beats, joins at the tent-sit shot, bridge B, 90 s-2 min",
+  "decided": [
+   "Kai 2026-12-02: B is great; 90 seconds to two minutes is absolutely fine"
+  ]
+ },
+ {
+  "at": "2026-12-02T14:46:04+00:00",
+  "stage": "picks",
+  "round": 1,
+  "url": "http://localhost:8765/p/camping/ending/refs-picks/",
+  "what": "real-photo references for the ending (5 Unsplash searches), local page",
+  "rebuild": "python3 scripts/scene/build-picks.py docs/stories/camping/scenes/ending/refs-picks.json <out.html>"
+ },
+ {
+  "at": "2026-12-02T16:10:28+00:00",
+  "stage": "moodboard",
+  "round": 1,
+  "url": "http://localhost:8765/p/camping/ending/moodboard/",
+  "what": "Ending mood board r1: 70 stills over 11 beats (36 prompts x2, 11 remade after the scan), plus the 3 kept shots; local page",
+  "rebuild": "python3 scripts/scene/timeline-serve.py (serves /p/camping/ending/moodboard/, built by scripts/scene/build-moodboard.py)"
+ },
+ {
+  "at": "2026-12-02T16:17:12+00:00",
+  "stage": "moodboard",
+  "round": 1,
+  "url": "http://localhost:8765/p/camping/ending/moodboard/",
+  "what": "Kai's r1 votes and notes read (local page, dumped in feedback/local-moodboard/)",
+  "decided": [
+   "E1 shadow then E1b-a; E2a-b with Bob in the scene; E3b-b; E4a-b; E6 barrel look first then the paper; E7d-b night 1; E8c-a; E9b-b; E10b-fix-a, E10c-a; E11a-b; E12a-a parked square in a bay, E12b-fix-b, kept car"
+  ]
+ },
+ {
+  "at": "2026-12-02T16:30:39+00:00",
+  "stage": "moodboard",
+  "round": 2,
+  "url": "http://localhost:8765/p/camping/ending/moodboard/",
+  "what": "Mood board r2: E2 with Bob, bridge nights 2 and 3, car parked square (local page)",
+  "rebuild": "python3 scripts/scene/timeline-serve.py (serves /p/camping/ending/moodboard/)"
+ },
+ {
+  "at": "2026-12-02T19:44:29+00:00",
+  "stage": "moodboard",
+  "round": 2,
+  "what": "round 2 votes and notes read (local board)",
+  "decided": [
+   "E2 Bob take: maybe; night 2: EN2-E7e2-b; E12 high view: no, Kai meant the r3 Waitrose parking shot: 'it's the same shot as when he parked diagonally before', parked properly in the bay"
+  ],
+  "feedback": "feedback/moodboard-r2",
+  "feedback_docs": 24
+ },
+ {
+  "at": "2026-12-02T19:59:05+00:00",
+  "stage": "storyboard",
+  "round": 1,
+  "url": "http://localhost:8765/p/camping/ending/storyboard/",
+  "what": "storyboard r1: 20 frames in story order (local page)",
+  "rebuild": "python3 scripts/scene/build-storyboard.py docs/stories/camping/scenes/ending <out.html>"
+ },
+ {
+  "at": "2026-12-02T20:22:09+00:00",
+  "stage": "storyboard",
+  "round": 1,
+  "what": "storyboard r1 notes read (13 notes, 1 pick)",
+  "decided": [
+   "cut frames 6, 10, 11; f1/f3/f4 lose the fire bin; f2 Bob a silhouette against the fire; f7 bodies bigger, no faces; f12 perfect; before f13: into Bob's tent, eyes close, open as Tarquin looking out of the penthouse window, then third person; f15 date cut in better; f18 just a hug, then the BAD C0DE car and out; f3 pick EN1-E2a-b"
+  ],
+  "feedback": "feedback/storyboard-r1",
+  "feedback_docs": 14
+ },
+ {
+  "at": "2026-12-02T20:26:07+00:00",
+  "stage": "storyboard",
+  "round": 2,
+  "url": "http://localhost:8765/p/camping/ending/storyboard/",
+  "what": "storyboard r2: Kai's 13 notes answered, 20 frames",
+  "rebuild": "python3 scripts/scene/build-storyboard.py docs/stories/camping/scenes/ending <out.html>"
+ }
+]

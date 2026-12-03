@@ -1,0 +1,3 @@
+FAIL  EN1-E10b-a.png  (gemini-3.5-flash)
+   ✗ text: Readable text 'UND' on wall sign and numbers '123' on the bus. [top-left and top-right quarters] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Recognisable London Underground roundel logo is present. [top-right quarter] → fix: describe it as plain and invented; re-roll

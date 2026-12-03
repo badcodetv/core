@@ -42,5 +42,13 @@
    "frame 26: 'the singing with no narrator, please. It's literally the chorus in the song is what to use. So we don't need to do any editing'",
    "frame 2, one general re-cast as a Black woman: 'let's go with your recommendation'"
   ]
+ },
+ {
+  "at": "2026-12-03T11:04:08+00:00",
+  "stage": "picks",
+  "round": 25,
+  "url": "https://claude.ai/artifact/YLuS5SkYYbeyKXQvH4UQGu",
+  "what": "Kai r24 at10748 + follow-up: look and feel for the new ending (wide fires, Sean on the fridge, ding dong, installer, router unplugged, epilogue card), narrator and installer takes",
+  "rebuild": "python3 scripts/scene/build-picks.py docs/stories/karen/scenes/story-ending-r19/picks-r25.json /mnt/d/badcode-videos/karen-story/clips/r6/picks-r25/index.html"
  }
 ]

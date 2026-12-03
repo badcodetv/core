@@ -1,0 +1,31 @@
+**TL;DR:** I wrote `out-bridge.json` with 4 night-1 options. I couldn't run my automatic check on it because that command needed your approval.
+
+**In plain terms:**
+- The scene: one fixed camera beside Bob's fire barrel, used for three nights. On night 1 Tarquin sits apart from Bob. By night 3 they sit side by side.
+- Each prompt shows the empty ground between the two men, because that gap is what shrinks over the nights.
+- The research covered real burn barrels: steel oil drums with air holes punched near the base, burning pallet wood. It also covered what people in camps sit on: crates, pallets, the kerb.
+- Two other rules shaped the choice of reference images. Readable text isn't allowed, so the barrel close-up with the newspaper headline isn't attached. The supermarket sign only appears in one option, out of focus.
+
+**The four prompts (one line each):**
+- **E7-a**: Side-on at sitting height. Barrel left of centre with Bob beside it, Tarquin three metres off at the right edge. The gap is wet tarmac with a white parking line, centre-right of frame.
+- **E7-b**: High and wide, looking down from a rooftop. Bob by the barrel, Tarquin two parking bays to the right. The gap is those two empty bays between the painted lines.
+- **E7-c**: Low, from across the fire, facing both men, with the barrel's rim blurred in the foreground. Bob on the left, Tarquin on the kerb at the right. The gap is centre-right, where the firelight fades.
+- **E7-d**: From behind the two men's backs, looking toward the barrel and the tent door. Bob on the left, Tarquin on the right. The gap is the centre of the frame, with the fire visible through it.
+
+**State:**
+- ✅ **Web research**: done, as described above.
+- ✅ **`out-bridge.json`** (the output file the shot brief asked for): 4 entries, `E7-a` to `E7-d`. Each attaches up to 3 reference images, ends with "Thanks.", and names no real person.
+- ⬜ **Automatic check**: not run. It would confirm the file is valid JSON and count the words in each prompt.
+- 🔴 **Length risk**: by my rough estimate each prompt is about 200–230 words, slightly over the brief's "under ~200".
+
+**You decide:**
+- Trim the prompts to under 200 words, or leave them? Trimming fits the rule exactly but loses some detail. I'd trim, because the rule is explicit.
+
+**Your move:**
+- ✅ Approve the check command, or say "trim", and I'll do it.
+
+Sources:
+- [Fort Worth Weekly: camp fire burning in an oil barrel](https://fwweekly.com/?p=374441)
+- [The Nation: photo of a man burning paper to keep warm](https://www.thenation.com/article/society/across-the-tracks/tnamp)
+- [Seven Days: camp residents waiting in the cold and rain](https://www.sevendaysvt.com/news/were-nobodies-residents-describe-life-at-burlingtons-notorious-homeless-encampment-34119898/)
+sealed-writer: wrote docs/stories/camping/scenes/ending/clean-room/r1/out-bridge.json

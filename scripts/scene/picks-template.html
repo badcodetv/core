@@ -45,6 +45,10 @@ dialog img { max-width:96vw; max-height:80vh; display:block; margin:0 auto; curs
 details.old { border:1px solid var(--line); border-radius:6px; padding:10px 12px }
 details.old > summary { cursor:pointer; font:600 15px var(--ui) } details.old[open] > summary { margin-bottom:14px }
 details.old .grp { opacity:.85 }
+/* Optional per-row choices (Unsplash inspiration, 2026-12-02): what a picked photo is for, or what to do instead. */
+.chips { display:flex; flex-wrap:wrap; gap:6px 8px; align-items:center } .chips .k { font:500 12px var(--mono); color:var(--dim); margin-right:4px }
+.chips button[aria-pressed="true"] { background:var(--pick); color:var(--card); border-color:var(--pick) }
+.chips.off button { opacity:.45 }
 </style>
 <div class="wrap">
  <header><div class="eyebrow" id="eb"></div><h1 id="hd"></h1><p class="lede" id="in"></p>
@@ -61,13 +65,16 @@ details.old .grp { opacity:.85 }
 const D = /*DATA*/null, $ = id => document.getElementById(id);
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e };
 $('eb').textContent = D.eyebrow || ''; $('hd').textContent = D.heading || ''; $('in').textContent = D.intro || '';
-let db = null, me = null; const P = {}, N = {};
+let db = null, me = null; const P = {}, N = {}, U = {}, I = {};
 async function save(slot, patch) { if (!db) { $('st').textContent = 'Sign in to save picks'; return }
-  try { await db.doc('picks/' + slot + '__' + me).set({ slot, pick: P[slot] || '', note: N[slot] || '', ...patch, by: me, at: Date.now() }); $('st').textContent = 'Saved' } catch (e) { $('st').textContent = 'Not saved: ' + (e && e.code || 'error') } }
-function toggle(slot, id) { P[slot] = P[slot] === id ? '' : id; paint(); save(slot, { pick: P[slot] }) }
+  try { await db.doc('picks/' + slot + '__' + me).set({ slot, pick: P[slot] || '', note: N[slot] || '', use: U[slot] || '', instead: I[slot] || '', ...patch, by: me, at: Date.now() }); $('st').textContent = 'Saved' } catch (e) { $('st').textContent = 'Not saved: ' + (e && e.code || 'error') } }
+function toggle(slot, id) { P[slot] = P[slot] === id ? '' : id; if (P[slot]) I[slot] = ''; else U[slot] = ''; paint(); save(slot, {}) }
+function choose(map, slot, id) { map[slot] = map[slot] === id ? '' : id; if (map === I && I[slot]) { P[slot] = ''; U[slot] = '' } paint(); save(slot, {}) }
 function paint() {
   for (const b of document.querySelectorAll('.card button.pk')) { const on = P[b.dataset.slot] === b.dataset.id; b.setAttribute('aria-pressed', on); b.textContent = on ? 'Picked' : 'Pick'; b.closest('.card').classList.toggle('on', on) }
-  for (const t of OLDG) { const p = P[t.dataset.slot]; t.className = 'tag ' + (p ? 'got' : 'none'); t.textContent = p ? 'Picked: ' + (LBL[t.dataset.slot + '/' + p] || p) : 'Not picked' }
+  for (const t of OLDG) { const p = P[t.dataset.slot]; t.className = 'tag ' + (p ? 'got' : 'none'); t.textContent = p ? 'Picked: ' + (LBL[t.dataset.slot + '/' + p] || p) + (U[t.dataset.slot] ? ' · for ' + U[t.dataset.slot] : '') : I[t.dataset.slot] ? 'Chose: ' + I[t.dataset.slot] : 'Not picked' }
+  for (const b of document.querySelectorAll('.chips button')) b.setAttribute('aria-pressed', (b.dataset.kind === 'use' ? U : I)[b.dataset.slot] === b.dataset.id);
+  for (const c of document.querySelectorAll('.chips.use')) c.classList.toggle('off', !P[c.dataset.slot]);
   if (lb.open) showLb() }
 
 // Lightbox: the image large, its label, Pick, and the arrows step through the same row's images.
@@ -118,7 +125,10 @@ for (const s of order) {
       c.append(b); o.append(c);
     });
     const l = el('label', 'status', 'Note'), ta = el('textarea'); ta.id = 'n-' + g.slot; l.htmlFor = ta.id; let t; ta.oninput = () => { N[g.slot] = ta.value; clearTimeout(t); t = setTimeout(() => save(g.slot, { note: ta.value }), 700) };
-    gr.append(o, l, ta); sec.append(gr);
+    const chips = (kind, list, lead, map) => { if (!list || !list.length) return null; const c = el('div', 'chips ' + kind); c.dataset.slot = g.slot; c.append(el('span', 'k', lead));
+      for (const x of list) { const b = el('button', '', x.label); b.type = 'button'; b.dataset.kind = kind; b.dataset.slot = g.slot; b.dataset.id = x.id; if (x.hint) b.title = x.hint; b.onclick = () => choose(map, g.slot, x.id); c.append(b) } return c };
+    gr.append(o); for (const c of [chips('use', g.uses, 'Use the picked photo for:', U), chips('instead', g.instead, 'Or, no photo from this row:', I)]) if (c) gr.append(c);
+    gr.append(l, ta); sec.append(gr);
   }
   (s.old ? oldBox : $('secs')).append(sec);
 }
@@ -127,6 +137,6 @@ paint();
 (async () => { db = await claude.use('db'); const user = await claude.use('user');
   if (!db || !user) { db = null; $('st').textContent = 'Sign in to save picks'; return }
   me = await user.id(); const snap = await db.collection('picks').where('by', '==', me).get();
-  for (const d of snap.docs) { const v = d.data(); P[v.slot] = v.pick || ''; N[v.slot] = v.note || ''; const ta = $('n-' + v.slot); if (ta) ta.value = v.note || '' }
+  for (const d of snap.docs) { const v = d.data(); P[v.slot] = v.pick || ''; N[v.slot] = v.note || ''; U[v.slot] = v.use || ''; I[v.slot] = v.instead || ''; const ta = $('n-' + v.slot); if (ta) ta.value = v.note || '' }
   paint(); $('st').textContent = 'Ready. Picks save as you go. Click any image to see it large.' })();
 </script>

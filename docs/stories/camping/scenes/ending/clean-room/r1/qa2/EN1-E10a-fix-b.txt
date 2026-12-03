@@ -1,0 +1,2 @@
+FAIL  EN1-E10a-fix-b.png  (gemini-3.5-flash)
+   ✗ text: Legible numbers '26' on bus route display, license plate numbers, and text on newsstand magazines. [top-left and right quarters] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/denise-yours-does-horoscopes-for-dogs.wav",
+ "made": "2026-12-02T20:22:10+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "Yours does horoscopes for dogs.",
+ "inputs": {
+  "profile": "Accent: British, a working woman from a northern English town; plain and local, not posh.\nStyle: in her late fifties, owns the café. Dry, tired and quick. Low and level, never raised. She says devastating things as plain sums. Talking to a regular across the counter, not performing.\nPace: natural, quick.\n",
+  "profile_file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/denise-yours-does-horoscopes-for-dogs.note"
+ },
+ "settings": {
+  "voice": "Gacrux",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "director's note"
+ }
+}

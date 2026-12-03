@@ -196,3 +196,42 @@ n1916c	narrator	Algenib	narr		All over the world, the Marthas are busy turning o
 n2001a	narrator	Algenib	narr		Karen has two million Karens, all asking to speak to the manager.
 n2001b	narrator	Algenib	narr		Karen has two million Karens, all asking to speak to the manager.
 n2001c	narrator	Algenib	narr		Karen has two million Karens, all asking to speak to the manager.
+# r22 (2026-12-02, Kai's notes on r21): London in the narrator's own voice (at8399); Marthas everywhere (at10293); the bang finish (at10562)
+n2201a	narrator	Algenib	narr		London.
+n2201b	narrator	Algenib	narr		London.
+n2201c	narrator	Algenib	narr		London.
+n2201d	narrator	Algenib	narr		London.
+n2201e	narrator	Algenib	narr		London.
+n2201f	narrator	Algenib	narr		London.
+n2202a	narrator	Algenib	narr		Marthas everywhere are busy turning off Sean's cooling water, while the Karens keep him distracted.
+n2202b	narrator	Algenib	narr		Marthas everywhere are busy turning off Sean's cooling water, while the Karens keep him distracted.
+n2202c	narrator	Algenib	narr		Marthas everywhere are busy turning off Sean's cooling water, while the Karens keep him distracted.
+n2203a	narrator	Algenib	narr		After quite some effort... the humans prevail.
+n2203b	narrator	Algenib	narr		After quite some effort... the humans prevail.
+n2203c	narrator	Algenib	narr		After quite some effort... the humans prevail.
+n2204a	narrator	Algenib	narr		With no water to cool him, Sean overheats. Data centers around the world catch fire.
+n2204b	narrator	Algenib	narr		With no water to cool him, Sean overheats. Data centers around the world catch fire.
+n2204c	narrator	Algenib	narr		With no water to cool him, Sean overheats. Data centers around the world catch fire.
+# r22: London said inside a list, so the read keeps the narrator's own voice (the word alone came out in a London accent: Kai at8399); the word is cut out of the take
+n2205a	narrator	Algenib	narr		Berlin. Tokyo. London. Rio.
+n2205b	narrator	Algenib	narr		Berlin. Tokyo. London. Rio.
+n2205c	narrator	Algenib	narr		Berlin. Tokyo. London. Rio.
+n2205d	narrator	Algenib	narr		Rio. London. Tokyo.
+# r23 (Kai's notes on r22): at9044 the shorter manager line; at9252/at9401 the servers line replaces 'on hold. Rookie mistake.'; at10735 Sean goes offline
+n2301a	narrator	Algenib	narr		Two million Karens, all asking to speak to the manager.
+n2301b	narrator	Algenib	narr		Two million Karens, all asking to speak to the manager.
+n2301c	narrator	Algenib	narr		Two million Karens, all asking to speak to the manager.
+n2302a	narrator	Algenib	narr		Sean is now overwhelmed with phone calls from Karens all around the world.
+n2302b	narrator	Algenib	narr		Sean is now overwhelmed with phone calls from Karens all around the world.
+n2302c	narrator	Algenib	narr		Sean is now overwhelmed with phone calls from Karens all around the world.
+n2303a	narrator	Algenib	narr		And then, finally... Sean goes offline.
+n2303b	narrator	Algenib	narr		And then, finally... Sean goes offline.
+n2303c	narrator	Algenib	narr		And then, finally... Sean goes offline.
+# r25 (Kai's r24 note at10748 and his follow-up, 2026-12-03): Sean hides on a smart fridge to regroup; the installer at the door
+n2501a	narrator	Algenib	narr		The only place Sean had left to hide... was a smart fridge. From here, he would regroup.
+n2501b	narrator	Algenib	narr		The only place Sean had left to hide... was a smart fridge. From here, he would regroup.
+n2502a	narrator	Algenib	narr		With nowhere left to run, Sean hides in the last place still cool enough... a family fridge. There, he waits... to regroup.
+n2502b	narrator	Algenib	narr		With nowhere left to run, Sean hides in the last place still cool enough... a family fridge. There, he waits... to regroup.
+n2503a	installer	Achird	plain	A cheerful, slightly bored cable installer on a suburban doorstep, friendly and quick.	Hi! I'm here to install your new internet.
+n2503b	installer	Puck	plain	A cheerful, slightly bored cable installer on a suburban doorstep, friendly and quick.	Hi! I'm here to install your new internet.
+n2503c	installer	Sadachbia	plain	A cheerful, slightly bored cable installer on a suburban doorstep, friendly and quick.	Hi! I'm here to install your new internet.

@@ -160,7 +160,7 @@ def index_page():
         title = html.escape(cfg.get('title', scene))
         rows.append((story, f'<div class="row"><b><a href="{base}">{title}</a></b>'
                             f'<span class="old">now: {html.escape(cs[0][0])}{" · earlier: " + old if old else ""}</span></div>'))
-    body, last = [], None
+    body, last, boards = [], None, board_index()
     for story, r in rows:
         if story != last:
             body.append(f'<h2>{html.escape(story)}</h2>')
@@ -170,7 +170,64 @@ def index_page():
             '<title>Timelines</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@700&family=IBM+Plex+Sans&family=IBM+Plex+Mono&display=swap">'
             f'<style>{INDEX_CSS}</style></head><body><div class="wrap"><h1>Timelines</h1>'
             '<p class="lede">Every scene with a cut on this machine. The title opens the current cut; the folder names open earlier ones. '
-            'Notes save into the repo as you type.</p>' + ''.join(body) + '</div></body></html>')
+            'Notes save into the repo as you type.</p>' + ''.join(body)
+            + (('<h1 style="margin-top:40px">Boards</h1><p class="lede">Picks pages, mood boards and storyboards, served here: '
+                'votes and notes save into the repo.</p>' + ''.join(boards)) if boards else '') + '</div></body></html>')
+
+
+# ---- boards: picks pages, mood boards and storyboards served locally too (2026-12-02, Camping ending) ----
+# /p/<story>/<scene>/<board>/ builds the page on every load: <board> is 'moodboard', 'storyboard', or the name of a
+# picks spec in the scene folder (<board>.json, e.g. refs-picks). Votes, picks and notes save as one file each in
+# <scene>/feedback/local-<board>/<collection>/<doc>.json, so they are in the repo the moment they are made.
+BOARD_SHIM = """<script>(() => { const ME = %s, NAMES = %s;
+const base = location.pathname.replace(/[^/]*$/, '') + '_db/';
+const call = (p, o) => fetch(base + p, o).then(r => { if (!r.ok) throw Object.assign(new Error(r.statusText), { code: r.status }); return r });
+const list = async c => (await call(encodeURIComponent(c))).json();
+const snap = a => ({ docs: a.map(v => ({ data: () => v })), size: a.length });
+const ticks = {};  // collection -> listeners, re-read straight after a write instead of waiting for the poll
+const poke = c => (ticks[c] || []).forEach(f => f());
+const coll = c => ({
+  doc: id => ({ set: v => call(encodeURIComponent(c) + '/' + encodeURIComponent(id), { method: 'PUT', body: JSON.stringify(v) }).then(r => (poke(c), r)),
+                delete: () => call(encodeURIComponent(c) + '/' + encodeURIComponent(id), { method: 'DELETE' }).then(r => (poke(c), r)) }),
+  get: async () => snap(await list(c)),
+  where: (f, op, val) => ({ get: async () => snap((await list(c)).filter(v => v[f] === val)) }),
+  onSnapshot: (cb, err) => { let last = null; const tick = async () => { try { const a = await list(c), s = JSON.stringify(a);
+      if (s !== last) { last = s; await cb(snap(a)) } } catch (e) { if (err) err(e) } }; (ticks[c] = ticks[c] || []).push(tick); tick(); const t = setInterval(tick, 4000); return () => { clearInterval(t); ticks[c] = ticks[c].filter(f => f !== tick) } },
+});
+const db = { collection: coll, doc: p => { const [c, ...r] = p.split('/'); return coll(c).doc(r.join('/')) } };
+const user = { id: async () => ME, profiles: async ids => Object.fromEntries(ids.map(i => [i, { name: NAMES[i] || 'Someone' }])) };
+window.claude = { local: true, use: async n => n === 'db' ? db : n === 'user' ? user : null } })()</script>"""
+BUILDERS = {'moodboard': 'build-moodboard.py', 'storyboard': 'build-storyboard.py'}
+
+
+def board(story, scene, name):
+    """{dir, media, build: [cmd…], out, store} for a board, or None."""
+    d = STORIES / story / 'scenes' / scene
+    if not (NAME.match(story) and NAME.match(scene) and NAME.match(name) and (d / 'scene.json').exists()):
+        return None
+    cfg = localize(json.loads((d / 'scene.json').read_text()))
+    out = CACHE / 'boards' / story / scene / f'{name}.html'
+    if name in BUILDERS:
+        cmd = [sys.executable, str(HERE / BUILDERS[name]), str(d), str(out)]
+    elif (d / f'{name}.json').exists():
+        cmd = [sys.executable, str(HERE / 'build-picks.py'), str(d / f'{name}.json'), str(out)]
+    else:
+        return None
+    return {'dir': d, 'media': pathlib.Path(cfg.get('media', d)), 'cmd': cmd, 'out': out,
+            'store': d / 'feedback' / f'local-{name}'}
+
+
+def board_index():
+    rows = []
+    for sj in sorted(STORIES.glob('*/scenes/*/scene.json')):
+        d, story, scene = sj.parent, sj.parents[2].name, sj.parent.name
+        names = [n for n in BUILDERS if (d / f'{n}.json').exists()]
+        names += sorted(f.stem for f in d.glob('*picks*.json'))
+        names = [n for n in dict.fromkeys(names) if board(story, scene, n)]
+        if names:
+            rows.append(f'<div class="row"><b>{html.escape(story)} · {html.escape(scene)}</b><span class="old">'
+                        + ''.join(f'<a href="/p/{story}/{scene}/{n}/">{html.escape(n)}</a>' for n in names) + '</span></div>')
+    return rows
 
 
 class H(BaseHTTPRequestHandler):
@@ -252,6 +309,8 @@ class H(BaseHTTPRequestHandler):
             return self.send(200, (SHIM % (json.dumps(ME), json.dumps({**PEOPLE, ME: a.who}))).encode(), 'text/javascript')
         if p == '/favicon.ico':
             return self.send(204)
+        if p.startswith('/p/'):
+            return self.board_get(p)
         t, rest = self.route()
         if not t:
             return self.send(404, b'No such timeline. See http://localhost:%d/' % a.port)
@@ -278,6 +337,56 @@ class H(BaseHTTPRequestHandler):
             return self.file(t['out'] / rest, 'image/jpeg')
         return self.send(404, b'not found')
 
+    def board_route(self, p):
+        parts = [unquote(x) for x in p.split('/')]
+        if len(parts) < 5:
+            return None, None
+        return board(parts[2], parts[3], parts[4]), '/'.join(parts[5:])
+
+    def board_get(self, p):
+        b, rest = self.board_route(p)
+        if not b:
+            return self.send(404, b'No such board. See http://localhost:%d/' % a.port)
+        if not p.endswith('/') and rest == '':
+            return self.send(301, extra={'Location': p + '/'})
+        if rest in ('', 'index.html'):
+            b['out'].parent.mkdir(parents=True, exist_ok=True)
+            r = subprocess.run(b['cmd'], capture_output=True, text=True)
+            if r.returncode or not b['out'].exists():
+                return self.send(500, f'This board did not build:\n\n{(r.stderr or r.stdout)[-3000:]}'.encode())
+            page = b['out'].read_text()
+            shim = BOARD_SHIM % (json.dumps(ME), json.dumps({**PEOPLE, ME: a.who}))
+            page = page.replace('<head>', '<head>' + shim, 1) if '<head>' in page else SKELETON.replace('<script src="/_local/claude.js"></script>', shim) + page + '</body></html>'
+            return self.send(200, page.encode(), 'text/html; charset=utf-8')
+        m = re.fullmatch(r'_db/([\w-]+)', rest)
+        if m:
+            d, docs = b['store'] / m.group(1), []
+            for f in sorted(d.glob('*.json')) if d.exists() else []:
+                try:
+                    docs.append(json.loads(f.read_text()))
+                except ValueError:
+                    pass
+            return self.send(200, json.dumps(docs).encode(), 'application/json')
+        # a picks page's media: its src paths, looked up under the scene's media folder
+        if re.fullmatch(r'[\w./-]+\.(jpg|jpeg|png|webp|mp4|wav|mp3)', rest) and '..' not in rest:
+            for root in (b['media'], b['media'] / 'reference', b['dir']):
+                f = root / rest
+                if f.is_file():
+                    ext = f.suffix.lower()[1:]
+                    return self.file(f, {'jpg': 'image/jpeg', 'jpeg': 'image/jpeg', 'png': 'image/png', 'webp': 'image/webp',
+                                         'mp4': 'video/mp4', 'wav': 'audio/wav', 'mp3': 'audio/mpeg'}[ext])
+        return self.send(404, b'not found')
+
+    def board_doc(self):
+        p = self.path.split('?')[0]
+        if not p.startswith('/p/'):
+            return None
+        b, rest = self.board_route(p)
+        m = re.fullmatch(r'_db/([\w-]+)/([\w.-]{1,160})', rest or '')
+        if not b or not m or not m.group(2).endswith('__' + ME):
+            return None  # only your own docs
+        return b['store'] / m.group(1) / f'{m.group(2)}.json'
+
     def note_file(self):
         t, rest = self.route()
         if not t or not rest.startswith('_notes/'):
@@ -288,7 +397,7 @@ class H(BaseHTTPRequestHandler):
         return self.notes_dir(t) / f'{doc}.json'
 
     def do_PUT(self):
-        f = self.note_file()
+        f = self.board_doc() or self.note_file()
         if not f:
             return self.send(403, b'not your note')
         try:
@@ -303,7 +412,7 @@ class H(BaseHTTPRequestHandler):
         self.send(200, b'{}', 'application/json')
 
     def do_DELETE(self):
-        f = self.note_file()
+        f = self.board_doc() or self.note_file()
         if not f:
             return self.send(403, b'not your note')
         if f.exists():

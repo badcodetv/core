@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r3/stills/d1-doorway-b.png",
+ "made": "2026-12-01T19:21:08.441Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A documentary press photograph on 35mm film: natural grain visible in the shadows, muted cool colour, deep black shadows, no colour grading push.\n\nScene: the same wet street at night as the reference image, seen from the pavement, no car and no window frame. In the recessed doorway of a shuttered shop a man in his sixties sits on flattened cardboard with a sleeping bag pulled up to his chest, knees drawn in, shoulders hunched, his hands pushed under his arms. His breath hangs white in the air. Rain drips from the lintel in front of him.\n\nCamera: across the pavement at his eye level, the dark doorway filling the middle third, wet paving in the foreground.\n\nLighting: one street lamp out of frame, the doorway mostly in shadow.\n\nDetails: real skin texture, visible pores, fine natural grain, ordinary and unstyled. No readable lettering on the shutters.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r2 at3054: doorways with people in them that look cold, against the line about empathy",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/9-1.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/9-1.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "df81027a-4177-4d7a-a836-fe59c1842b98"
+}

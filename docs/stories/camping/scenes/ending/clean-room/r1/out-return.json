@@ -1,0 +1,51 @@
+[
+  {
+    "id": "E11-a",
+    "beat": "He quits: the pass left on the bare desk",
+    "look": "Hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, flat overcast light, no lens flares, calm observational eye.",
+    "refs": ["r3-office-window.jpg"],
+    "prompt": "Use only the room from the office reference image: a high glass-walled corner office over grey London, thin pale window frames, a bare wooden desk. The room is empty and still. Low camera at desk height, close on the near end of the desk: a plain white security pass lies face-down on the bare wood, its dark lanyard loosely coiled beside it, a phone set down next to it with its screen dark. Behind, softly out of focus, the office chair is pushed neatly in under the desk with nothing on it, and through the floor-to-ceiling glass the city spreads out flat and grey under a low sky. Flat grey daylight from the windows only, soft sky reflections on the desk top, faint smudges on the glass. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame, quiet and still. Thanks."
+  },
+  {
+    "id": "E11-b",
+    "beat": "He quits: walking out past rows of staff",
+    "look": "Hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, flat overcast light, no lens flares, calm observational eye.",
+    "refs": ["tarquin-sheet.jpg", "r3-office-window.jpg"],
+    "prompt": "The man from the tarquin reference image, clean-shaven and groomed, in expensive casual clothes: a navy cashmere crew-neck, a dark wool overcoat worn open, dark jeans, brown suede boots, his hands empty. He walks down a long aisle of an open-plan office floor towards the camera, mid-stride, face calm and set, eyes ahead. On both sides rows of staff in shirts sit at desks with monitors; two or three glance up at him with small neutral looks, the rest keep working. Far behind him at the end of the aisle stands the glass-walled corner office from the office reference image, its door open, the bare desk and empty chair against the grey London sky. Long lens from the end of the aisle, slightly compressed; ordinary faces, real skin and pores. Flat grey window daylight mixed with even ceiling light. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame; screens show only soft blurred shapes. Thanks."
+  },
+  {
+    "id": "E11-c",
+    "beat": "He quits: out of the tower against the flow",
+    "look": "Hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, flat overcast light, no lens flares, calm observational eye.",
+    "refs": ["tarquin-sheet.jpg"],
+    "prompt": "The man from the tarquin reference image, groomed and clean, in a dark wool overcoat over a navy cashmere crew-neck and dark jeans, steps out through the glass doors of a tall City of London office tower onto a wet grey pavement. Camera across the street at head height, medium-wide. He walks out against the flow: a stream of office workers in dark coats, lanyards round their necks, heads in through the same doors, phones in hand, umbrellas half up. His own neck is bare and his hands are in his coat pockets. His expression is small and quiet, a faint loosening around the mouth, eyes on the street ahead. Fine drizzle, wet stone paving, pale grey sky mirrored in the tower glass above him. Flat grey daylight, no sun. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame; doors and building fronts are plain glass and stone. Thanks."
+  },
+  {
+    "id": "E12-a",
+    "beat": "The SUV arrives: wide from above",
+    "look": "Hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, flat overcast light, no lens flares, calm observational eye.",
+    "refs": ["r3-waitrose-2026.jpg"],
+    "prompt": "Use the supermarket car park from the reference image as the look and layout: wet dark tarmac, white bay lines, a glazed barrel-roofed trolley shelter, the brick shop front with its green lettering far off and soft, rows of ordinary parked cars, one worn blue and grey dome tent pitched alone in a bay, its door facing the lane. High wide view from lamp-post height. A big black SUV with blacked-out windows is mid-turn, nosing slowly into the empty bay right beside the tent, front wheels angled, brake lights glowing faint red on the wet ground, a thin spray off the tyres. The lane and the tent's doorway are quiet. Puddles hold the grey sky; drizzle softens the distance. Flat overcast daylight, no sun. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame; all lettering and plates small, soft and illegible. Thanks."
+  },
+  {
+    "id": "E12-b",
+    "beat": "Come and live with me: side-on, level at the door",
+    "look": "Hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, flat overcast light, no lens flares, calm observational eye.",
+    "refs": ["r3-two-bays.jpg", "tarquin-sheet.jpg", "bob-sheet.jpg"],
+    "prompt": "Use the car park, the black SUV and the blue and grey dome tent from the two-bays reference image as the place and layout: wet tarmac, white bay lines, grey mist. Camera low at crouching height, side-on from the lane, medium-wide. The SUV sits in the left bay, its right-hand driver's door left open toward the tent. The man from the tarquin reference image, groomed, in a dark wool overcoat and dark jeans, is crouched on his heels at the tent's open door, forearms on his knees, coat hem touching the wet ground. The man from the bob reference image sits just inside the doorway on a blanket, knees up, his face at the same height. A metre apart, mid-conversation: Tarquin leans in a little, speaking quietly; Bob looks straight at him, still, brow slightly drawn, not yet answering. Underplayed faces, real skin, stubble, rain on shoulders, both reflected in the wet tarmac. Flat grey daylight. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame. Thanks."
+  },
+  {
+    "id": "E12-c",
+    "beat": "Come and live with me: from inside the tent looking out",
+    "look": "Hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, flat overcast light, no lens flares, calm observational eye.",
+    "refs": ["bob-sheet.jpg", "tarquin-sheet.jpg", "r3-two-bays.jpg"],
+    "prompt": "Camera inside the small blue and grey dome tent, low, just behind and beside the man from the bob reference image, who sits on a rumpled sleeping bag and blankets: his shoulder, worn beanie and the edge of his weathered cheek fill the left of the frame, slightly soft. Through the open tent door, sharp, the man from the tarquin reference image crouches on the wet tarmac outside, level with him, groomed, in a dark wool overcoat, one hand resting open on his knee, looking into the tent with a plain quiet face, asking. Behind him fills the wet black flank of the big blacked-out SUV parked in the next bay with its driver's door open, as in the two-bays reference image, white bay lines and grey mist beyond. Flat grey daylight through the doorway; the tent interior dim and cool, nylon walls blue-grey. Ordinary faces, real skin and stubble. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame. Thanks."
+  },
+  {
+    "id": "E12-d",
+    "beat": "Come and live with me: tight two-shot, the answer forming",
+    "look": "Hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, flat overcast light, no lens flares, calm observational eye.",
+    "refs": ["tarquin-sheet.jpg", "bob-sheet.jpg", "r3-two-bays.jpg"],
+    "prompt": "Tight two-shot in profile, both heads at the same height, long lens from the lane in light rain. Frame left: the man from the tarquin reference image, crouched, groomed, the collar of his dark wool overcoat turned up, rain beading in his hair; he has just finished speaking and waits, lips closed, eyes steady on the other man. Frame right: the man from the bob reference image, sitting in the open doorway of the blue and grey dome tent in his worn beanie and stained hoodie; he has turned his face half away and looks down at his own hands, a small unsure breath, the start of something not yet a smile. Behind them, soft and out of focus, the black SUV's open driver's door and the wet tarmac with white bay lines from the two-bays reference image, grey mist. Real skin, pores, stubble, cold-reddened knuckles. Flat grey daylight. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame. Thanks."
+  }
+]

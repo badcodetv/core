@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E8c-b.png",
+ "made": "2026-12-02T15:47:25.983Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the steel fire barrel and its firelight. Days later, night, drizzle. Close two-shot from just across the barrel's edge, flames soft at the bottom of frame. The man from the second reference image, wearing a dark jacket over a grey hoodie, unshaven now, sits on a crate with his eyes half closed and his head drooping. Beside him, shoulder to shoulder, the man from the third reference image, dressed as in that image, nudges him with an elbow and nods sideways toward the tent behind them, out of frame, a small crooked smile. Lit warm from the fire, cold dark behind. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E8 have my tent: close two-shot",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-barrel.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-barrel.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "60c9a91c-2ed0-4538-9384-00465618e484"
+}

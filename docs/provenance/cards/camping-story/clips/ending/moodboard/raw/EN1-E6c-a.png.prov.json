@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E6c-a.png",
+ "made": "2026-12-02T15:46:13.253Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the steel fire barrel and the light. The camera is low at the barrel's rim, flames and a dark curling scrap of burning newspaper soft in the near foreground. Above and beyond, in focus, the man from the second reference image, dressed as in that image, and the man from the third reference image, wearing a dark jacket over a grey hoodie, stand close together in the rain looking down into the fire, lit warm from below, raindrops falling through the dark above them. The first is matter-of-fact; the second is quiet, taking it in. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E6 look at this: low angle from barrel rim",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-barrel.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-barrel.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "f6393069-6fb6-4521-97d4-aae745b23b13"
+}

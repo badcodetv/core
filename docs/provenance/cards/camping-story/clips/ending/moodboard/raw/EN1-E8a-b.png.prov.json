@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E8a-b.png",
+ "made": "2026-12-02T15:46:41.939Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the tent and barrel. Days later, night, light drizzle. The camera is outside and a little back, so the open door of a blue and grey dome tent sits at the right of frame and the steel fire barrel burns at the left. The man from the second reference image, dressed as in that image, and the man from the third reference image, wearing a dark jacket over a grey hoodie, now grubbier and more stubbled, sit side by side on an upturned crate and a pallet by the barrel. The second man slumps, elbows on knees, eyes heavy. The first jerks his thumb toward the open tent with a small dry smile. Easy and quiet, two men used to each other. Firelight is the only warmth. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E8 have my tent: medium two-shot by the barrel",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-tent-sit.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-tent-sit.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "9b9ca3cf-57cd-463c-a71e-acee282e33a2"
+}

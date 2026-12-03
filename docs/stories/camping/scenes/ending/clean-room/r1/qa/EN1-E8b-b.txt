@@ -1,0 +1,4 @@
+FAIL  EN1-E8b-b.png  (gemini-3.5-flash)
+   ✗ anatomy: Distorted pointing hand with fused fingers. [Bottom-left quadrant] → fix: re-roll; if one small figure, crop or blur it
+   ✗ text: Readable lettering on building fascia. [Top-right quadrant] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Building sign matches real-world retail store branding. [Top-right quadrant] → fix: describe it as plain and invented; re-roll

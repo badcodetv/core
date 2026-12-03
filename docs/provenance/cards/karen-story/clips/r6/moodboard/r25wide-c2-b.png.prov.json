@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r25wide-c2-b.png",
+ "made": "2026-12-03T10:55:08.127Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, night. Looking out of an airliner passenger window from cruising height, the curved edge of the window and a sliver of wing in the corner of the frame. Far below, a wide valley of suburbs and highways glitters orange, and spread across it, miles apart and of different sizes, three flat-roofed data center buildings are burning: one a big ragged blaze, one a smaller glow, one just a red smudge under its own smoke, their smoke leaning in the wind.",
+ "model": "Nano Banana Pro",
+ "why": "Kai r24 notes (at10748 + follow-up): QA pass 2, text and brands described away",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "f4802b8d-e93e-4290-b708-556a8351895d"
+}

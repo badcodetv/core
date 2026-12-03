@@ -1,0 +1,22 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-F1-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "count",
+    "fail": true,
+    "evidence": "Two standing figures appear on the left instead of only one.",
+    "where": "zoomed bottom-left quarter",
+    "fix": "state the count and name each one; regenerate"
+   },
+   {
+    "id": "stray-object",
+    "fail": true,
+    "evidence": "An additional dark figure stands on the far left edge.",
+    "where": "zoomed top-left quarter",
+    "fix": "leave it out of the prompt or name the clear space; re-roll"
+   }
+  ]
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "title": "Camping Story Inspiration",
+ "eyebrow": "Camping Story \u00b7 Unsplash inspiration",
+ "round": 2,
+ "heading": "Camping Story: inspiration from real photos",
+ "intro": "Real photos from Unsplash, one row per search, as a starting point for the generated stills (never a frame of the film). In each row: pick a photo and say whether it is for the look (colour, light, grain), the layout (where things are, where the camera stands) or both. Or pick none and say: use the story's own, or search again (the note says for what).",
+ "sections": [
+  {
+   "h": "Searches",
+   "lede": "Photos by their Unsplash photographers, named under each one.",
+   "groups": [
+    {
+     "slot": "ref-1",
+     "title": "City of London skyline Gherkin",
+     "line": "Pick the photo whose look this scene should start from.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "PUFgFo4PptI",
+       "src": "unsplash/PUFgFo4PptI.jpg",
+       "label": "London skyline with bridge and river at sunset \u00b7 Eduard Pretsi"
+      },
+      {
+       "id": "G5BXjfvTMMU",
+       "src": "unsplash/G5BXjfvTMMU.jpg",
+       "label": "a river running through a city next to tall buildings \u00b7 Fallon Michael"
+      },
+      {
+       "id": "Cu8WOiIzWEc",
+       "src": "unsplash/Cu8WOiIzWEc.jpg",
+       "label": "white and gray concrete building under white clouds during d \u00b7 Tadas Petrokas"
+      },
+      {
+       "id": "3fAQEsmSTaw",
+       "src": "unsplash/3fAQEsmSTaw.jpg",
+       "label": "Modern skyscrapers behind historic london buildings \u00b7 Daniel H\u00f6he"
+      },
+      {
+       "id": "S-I8kQUuXNU",
+       "src": "unsplash/S-I8kQUuXNU.jpg",
+       "label": "low-angle photography of a glass hotel building in the city  \u00b7 Will Kennard"
+      },
+      {
+       "id": "y_m-ivYJd94",
+       "src": "unsplash/y_m-ivYJd94.jpg",
+       "label": "aerial view of city buildings during daytime \u00b7 Andres Garcia"
+      },
+      {
+       "id": "KR7NLF-Hyyw",
+       "src": "unsplash/KR7NLF-Hyyw.jpg",
+       "label": "A boat traveling down a river next to tall buildings \u00b7 Martti Salmi"
+      },
+      {
+       "id": "44uURXJjoE4",
+       "src": "unsplash/44uURXJjoE4.jpg",
+       "label": "city skyline during night time \u00b7 Vitalijs Barilo"
+      }
+     ]
+    },
+    {
+     "slot": "ref-2",
+     "title": "Tower 42 London",
+     "line": "Pick the photo whose look this scene should start from.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "TAjC8ArVg0Q",
+       "src": "unsplash/TAjC8ArVg0Q.jpg",
+       "label": "gray and brown concrete building during daytime \u00b7 Seb Doe"
+      }
+     ]
+    },
+    {
+     "slot": "ref-3",
+     "title": "St Paul's Cathedral skyline City",
+     "line": "Pick the photo whose look this scene should start from.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "FFsrbYr2TL4",
+       "src": "unsplash/FFsrbYr2TL4.jpg",
+       "label": "aerial view of dome building surrounded with trees \u00b7 Daniel McCullough"
+      },
+      {
+       "id": "emuFFTCKIOo",
+       "src": "unsplash/emuFFTCKIOo.jpg",
+       "label": "a group of buildings with a statue on top \u00b7 Bryan Dickerson"
+      },
+      {
+       "id": "yv7Veg-by_E",
+       "src": "unsplash/yv7Veg-by_E.jpg",
+       "label": "St. peter's basilica stands majestically against blue sky \u00b7 Maria Rodideal"
+      },
+      {
+       "id": "DN49Zpaut7E",
+       "src": "unsplash/DN49Zpaut7E.jpg",
+       "label": "a street with buildings on either side \u00b7 Michael Fousert"
+      },
+      {
+       "id": "4YYhXulLbYE",
+       "src": "unsplash/4YYhXulLbYE.jpg",
+       "label": "St paul's cathedral dome against cloudy sky \u00b7 Chris DUNN"
+      },
+      {
+       "id": "NrpDzkKA3Yw",
+       "src": "unsplash/NrpDzkKA3Yw.jpg",
+       "label": "white painted mosque \u00b7 Mar\u00eda Is"
+      },
+      {
+       "id": "vDKuJCTD73c",
+       "src": "unsplash/vDKuJCTD73c.jpg",
+       "label": "St paul's cathedral illuminated at dusk over the river thame \u00b7 David Garrick - Bangbola"
+      },
+      {
+       "id": "XkVSkHAIpQ0",
+       "src": "unsplash/XkVSkHAIpQ0.jpg",
+       "label": "St. paul's cathedral and millennium bridge in london \u00b7 Filip Mishevski"
+      }
+     ]
+    },
+    {
+     "slot": "ref-4",
+     "title": "Tower 42 Old Broad Street",
+     "round": 2,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "film-r3-open-0m04",
+       "src": "film/r3-open-0m04.jpg",
+       "label": "From the film: cut-r3-0m04"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    },
+    {
+     "slot": "ref-5",
+     "title": "Bishopsgate City of London street",
+     "round": 2,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "film-r3-open-0m04",
+       "src": "film/r3-open-0m04.jpg",
+       "label": "From the film: cut-r3-0m04"
+      },
+      {
+       "id": "jAj5yVH8Ooc",
+       "src": "unsplash/jAj5yVH8Ooc.jpg",
+       "label": "aerial photography of buses on road between European styled  \u00b7 Alex Block"
+      },
+      {
+       "id": "iSYP6IWD-5k",
+       "src": "unsplash/iSYP6IWD-5k.jpg",
+       "label": "white and brown concrete building \u00b7 Ming Han Low"
+      },
+      {
+       "id": "uznoNqB5KyQ",
+       "src": "unsplash/uznoNqB5KyQ.jpg",
+       "label": "people walking on street between high rise buildings during  \u00b7 Dmitry Vechorko"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    },
+    {
+     "slot": "ref-6",
+     "title": "NatWest Tower London",
+     "round": 2,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "film-r3-open-0m04",
+       "src": "film/r3-open-0m04.jpg",
+       "label": "From the film: cut-r3-0m04"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    },
+    {
+     "slot": "ref-7",
+     "title": "Gherkin Tower 42 street view",
+     "round": 2,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "film-r3-open-0m04",
+       "src": "film/r3-open-0m04.jpg",
+       "label": "From the film: cut-r3-0m04"
+      },
+      {
+       "id": "O0Pyx-7vMTs",
+       "src": "unsplash/O0Pyx-7vMTs.jpg",
+       "label": "A city street filled with lots of traffic next to tall build \u00b7 Reese Ni"
+      },
+      {
+       "id": "ifSj2FGpFYY",
+       "src": "unsplash/ifSj2FGpFYY.jpg",
+       "label": "a very tall glass building towering over a city \u00b7 Tom Smeeton"
+      },
+      {
+       "id": "hqtCYC5JJP8",
+       "src": "unsplash/hqtCYC5JJP8.jpg",
+       "label": "A city street with cars parked on the side of it \u00b7 Claudio Schwarz"
+      },
+      {
+       "id": "6Mw4SbpvKt8",
+       "src": "unsplash/6Mw4SbpvKt8.jpg",
+       "label": "low angle photo of curtain glass wall building \u00b7 Val Bond"
+      },
+      {
+       "id": "febFvA5qZxQ",
+       "src": "unsplash/febFvA5qZxQ.jpg",
+       "label": "a black car parked in front of a tall building \u00b7 Georg Eiermann"
+      },
+      {
+       "id": "NQL2z_Tpvco",
+       "src": "unsplash/NQL2z_Tpvco.jpg",
+       "label": "a large building with a large glass dome with 30 St Mary Axe \u00b7 Mehmet Ali Eroglu"
+      },
+      {
+       "id": "EHZJrqdUebA",
+       "src": "unsplash/EHZJrqdUebA.jpg",
+       "label": "a city street filled with lots of traffic next to tall build \u00b7 Garvit Nama"
+      },
+      {
+       "id": "tunKaCCG_ug",
+       "src": "unsplash/tunKaCCG_ug.jpg",
+       "label": "a couple of buildings that are next to each other \u00b7 Yukko Tovarnajnyn"
+      },
+      {
+       "id": "s767gPTdiSc",
+       "src": "unsplash/s767gPTdiSc.jpg",
+       "label": "a car parked on the side of a road next to a tall building \u00b7 Georg Eiermann"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12a3-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "Vehicle features a clearly recognizable BMW kidney grille.",
+    "where": "center SUV",
+    "fix": "describe it as plain and invented; re-roll"
+   }
+  ]
+ }
+}

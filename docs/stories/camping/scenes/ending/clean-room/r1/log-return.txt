@@ -1,0 +1,12 @@
+- **E11-a**: The office reference room, empty: close on a face-down white pass and its coiled lanyard on the bare desk, with the empty chair pushed in and grey London through the glass.
+- **E11-b**: The Tarquin reference man, in a cashmere jumper and open overcoat with empty hands, walks toward a long lens down an open-plan aisle; a few staff glance up, and the open corner office is behind him.
+- **E11-c**: Seen from across a drizzly City street, he walks out of a glass tower with nothing round his neck, against a stream of office workers wearing lanyards and going in.
+- **E12-a**: A high wide shot of the car park reference: the blacked-out SUV turns into the bay beside the lone blue-grey tent, brake lights glowing on the wet tarmac.
+- **E12-b**: A low side-on shot: SUV driver's door open, Tarquin crouched at the tent door level with Bob sitting on a blanket, mid-ask, and Bob not yet answering.
+- **E12-c**: From inside the tent past Bob's soft shoulder and beanie: Tarquin crouched in the doorway, hand open on his knee, asking, with the SUV's wet side behind him.
+- **E12-d**: A tight profile two-shot at equal height: Tarquin waits after speaking while Bob looks down at his hands, close to a smile; the open SUV door is blurred behind them.
+
+All seven are in `out-return.json` and the file is valid JSON. Each prompt is 154–180 words, uses no more than 3 reference images, and ends with "Thanks." Shop lettering, number plates and screens are written as soft or unreadable, since your shot brief allows no readable text.
+
+Research sources: [Office Snapshots: London private-equity office](https://officesnapshots.com/2025/08/13/confidential-private-equity-client-offices-london/), [Start Safety: barrel-roof trolley shelter](https://startsafety.uk/products/autopa-barrel-roof-trolley-shelter), [Wanzl: Eco trolley shelter](https://www.wanzl.com/en_GB/products/exterior-equipment/best-seller-eco-standard-shelter~p5597), [Farnell: lanyards and ID holders](https://cpc.farnell.com/c/security-cctv/door-entry-systems/lanyards-id-card-holders)
+sealed-writer: wrote docs/stories/camping/scenes/ending/clean-room/r1/out-return.json

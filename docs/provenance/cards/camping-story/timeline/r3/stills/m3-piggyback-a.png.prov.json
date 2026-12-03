@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r3/stills/m3-piggyback-a.png",
+ "made": "2026-12-01T19:21:19.465Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Hyper-realistic documentary photograph, shot on 35mm Fujicolor Superia 400 pushed one stop — fine natural grain, a green bias off the fluorescent light, muted and cool. Naturalistic motivated lighting only, no lens flares, calm observational tone.\n\nScene: the man from the reference image rides piggyback on a heavy colleague in shirtsleeves in the middle of the same 2008 trading floor, one arm locked round the colleague's neck, the other punching the air, both of them bellowing. Traders on both sides, men and women, are up on their feet clapping and whooping, one standing on a chair.\n\nCamera: straight on from waist height in the aisle, the two of them filling the middle of the frame, applauding hands blurred at both edges.\n\nLighting: overhead fluorescent tubes, flat and greenish; every screen only a soft out-of-focus glow of colour.\n\nDetails: real skin texture, sweat, fine natural grain, ordinary and unstyled. Keep every screen and paper free of readable lettering.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r2 at647: more bankers-in-mania shots",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/36-1.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/36-1.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "f7750c9e-6cf6-4a1e-bbfc-90781c402de7"
+}

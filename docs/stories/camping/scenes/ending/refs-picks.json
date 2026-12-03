@@ -1,0 +1,390 @@
+{
+ "title": "Camping Story: the ending Inspiration",
+ "eyebrow": "Camping Story: the ending · Unsplash inspiration",
+ "round": 1,
+ "heading": "Camping Story: the ending: inspiration from real photos",
+ "intro": "Real photos from Unsplash, one row per search, as a starting point for the generated stills (never a frame of the film). In each row: pick a photo and say whether it is for the look (colour, light, grain), the layout (where things are, where the camera stands) or both. Or pick none and say: use the story's own, or search again (the note says for what).",
+ "sections": [
+  {
+   "h": "Searches",
+   "lede": "Photos by their Unsplash photographers, named under each one.",
+   "groups": [
+    {
+     "slot": "ref-1",
+     "title": "tent at night campfire",
+     "round": 1,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "film-r3-tent-sit",
+       "src": "film/r3-tent-sit.jpg",
+       "label": "From the film: the tent, r3 4:11"
+      },
+      {
+       "id": "film-r3-wake",
+       "src": "film/r3-wake.jpg",
+       "label": "From the film: waking in the tent, r3 4:08"
+      },
+      {
+       "id": "a3e7yEtQxJs",
+       "src": "unsplash/a3e7yEtQxJs.jpg",
+       "label": "a tent set up in the woods at sunset · Dave Hoefler"
+      },
+      {
+       "id": "eZiTbYKgDSs",
+       "src": "unsplash/eZiTbYKgDSs.jpg",
+       "label": "people sitting on camping chairs near bonfire during night t · Caleb Fisher"
+      },
+      {
+       "id": "aKwQX86DYKs",
+       "src": "unsplash/aKwQX86DYKs.jpg",
+       "label": "people sitting on bench near bonfire during night time · Michael B. Stuart"
+      },
+      {
+       "id": "3CscctLr2BM",
+       "src": "unsplash/3CscctLr2BM.jpg",
+       "label": "green and black tent with light inside under starry sky duri · Pars Sahin"
+      },
+      {
+       "id": "m9_Hk36qomk",
+       "src": "unsplash/m9_Hk36qomk.jpg",
+       "label": "a group of people around a campfire · Jacob Dyer"
+      },
+      {
+       "id": "g3lutX_kiys",
+       "src": "unsplash/g3lutX_kiys.jpg",
+       "label": "wood burning at night · Scott Osborn"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    },
+    {
+     "slot": "ref-2",
+     "title": "burning barrel night",
+     "round": 1,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "film-r3-barrel",
+       "src": "film/r3-barrel.jpg",
+       "label": "From the film: the burning paper, r3 4:18"
+      },
+      {
+       "id": "film-r3-camp-wide",
+       "src": "film/r3-camp-wide.jpg",
+       "label": "From the film: the camp at Waitrose, r3 4:15"
+      },
+      {
+       "id": "zpuhq7p4NRw",
+       "src": "unsplash/zpuhq7p4NRw.jpg",
+       "label": "silhouette photos of people near stage · lcs _vgt"
+      },
+      {
+       "id": "bh7gRiNLko4",
+       "src": "unsplash/bh7gRiNLko4.jpg",
+       "label": "a person standing next to a fire in the dark · erik cid"
+      },
+      {
+       "id": "I--2kW0H0g8",
+       "src": "unsplash/I--2kW0H0g8.jpg",
+       "label": "A stack of paper burning with bright orange flames on a dark · Magnolia"
+      },
+      {
+       "id": "x90QkIaFqpc",
+       "src": "unsplash/x90QkIaFqpc.jpg",
+       "label": "a large fire is burning in the dark · Rikokill"
+      },
+      {
+       "id": "GIYpnWM9VME",
+       "src": "unsplash/GIYpnWM9VME.jpg",
+       "label": "brown drum hanging on wall · David Levêque"
+      },
+      {
+       "id": "RHBVQKy_jxk",
+       "src": "unsplash/RHBVQKy_jxk.jpg",
+       "label": "red flame · Ady"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    },
+    {
+     "slot": "ref-3",
+     "title": "London skyline apartment window",
+     "round": 1,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "film-r3-office-window",
+       "src": "film/r3-office-window.jpg",
+       "label": "From the film: Tarquin's office, r3 1:20"
+      },
+      {
+       "id": "7KWEhF2uTEU",
+       "src": "unsplash/7KWEhF2uTEU.jpg",
+       "label": "a city with a ferris wheel · Shashank Sahay"
+      },
+      {
+       "id": "FZzHBdsUj9o",
+       "src": "unsplash/FZzHBdsUj9o.jpg",
+       "label": "London skyline with st paul's cathedral and river thames · Miguel Grigolo Vedana"
+      },
+      {
+       "id": "4XG64v4H8xY",
+       "src": "unsplash/4XG64v4H8xY.jpg",
+       "label": "Tower bridge reflected in a modern building window · María Del Mar García"
+      },
+      {
+       "id": "00wmsgBp6Oc",
+       "src": "unsplash/00wmsgBp6Oc.jpg",
+       "label": "Couple looking out at a cloudy city skyline · Moira Nazzari"
+      },
+      {
+       "id": "wQJAWdBABiE",
+       "src": "unsplash/wQJAWdBABiE.jpg",
+       "label": "An aerial view of St Paul's Cathedral and the surrounding ci · V"
+      },
+      {
+       "id": "_SjEi3laWwI",
+       "src": "unsplash/_SjEi3laWwI.jpg",
+       "label": "Modern cityscape with tall buildings at sunset · Phil Hearing"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    },
+    {
+     "slot": "ref-4",
+     "title": "newspapers on a shop rack",
+     "round": 1,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "QOn98GUI6NI",
+       "src": "unsplash/QOn98GUI6NI.jpg",
+       "label": "A metal display rack filled with postcards and paper fans ou · Kimm"
+      },
+      {
+       "id": "EwxQBexV0zI",
+       "src": "unsplash/EwxQBexV0zI.jpg",
+       "label": "A man crouching to organize small items beside a postcard di · Doğan Alpaslan DEMİR"
+      },
+      {
+       "id": "gJM9SImX4E4",
+       "src": "unsplash/gJM9SImX4E4.jpg",
+       "label": "A small shop filled with books and stationery under red Viet · Huy Tran"
+      },
+      {
+       "id": "zuHh2Mkgw_4",
+       "src": "unsplash/zuHh2Mkgw_4.jpg",
+       "label": "Many books on metal display racks and wooden shelves in a bo · Hossein Sabaei"
+      },
+      {
+       "id": "2zcox7tAEo4",
+       "src": "unsplash/2zcox7tAEo4.jpg",
+       "label": "Display shelves with books and items in a store · Sou Jest"
+      },
+      {
+       "id": "ooASYiNEoWo",
+       "src": "unsplash/ooASYiNEoWo.jpg",
+       "label": "A woman with a backpack browsing postcards on a wire display · AMONWAT DUMKRUT"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    },
+    {
+     "slot": "ref-5",
+     "title": "supermarket car park rain",
+     "round": 1,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "film-r3-waitrose-2026",
+       "src": "film/r3-waitrose-2026.jpg",
+       "label": "From the film: Waitrose 2026, r3 2:36"
+      },
+      {
+       "id": "film-r3-two-bays",
+       "src": "film/r3-two-bays.jpg",
+       "label": "From the film: the two bays, r3 2:55"
+      },
+      {
+       "id": "film-r3-camp-wide",
+       "src": "film/r3-camp-wide.jpg",
+       "label": "From the film: the camp at Waitrose 2031, r3 4:15"
+      },
+      {
+       "id": "CG-JHzp8RJE",
+       "src": "unsplash/CG-JHzp8RJE.jpg",
+       "label": "A metal shopping cart on a grassy verge in thick evening fog · Linus Belanger"
+      },
+      {
+       "id": "ELuh5EDaCqE",
+       "src": "unsplash/ELuh5EDaCqE.jpg",
+       "label": "Cars in a parking lot during a vibrant sunset · K T"
+      },
+      {
+       "id": "T_uWgM6TqCA",
+       "src": "unsplash/T_uWgM6TqCA.jpg",
+       "label": "man in yellow jacket and white knit cap standing beside blue · Krzysztof Hepner"
+      },
+      {
+       "id": "mprV0wMAPyo",
+       "src": "unsplash/mprV0wMAPyo.jpg",
+       "label": "Rows of red shopping carts at night · lesha tuman"
+      },
+      {
+       "id": "i4Ru2xSn0hA",
+       "src": "unsplash/i4Ru2xSn0hA.jpg",
+       "label": "Megavalue store at midnight with parked car · Cash Macanaya"
+      },
+      {
+       "id": "yIETotFTSM0",
+       "src": "unsplash/yIETotFTSM0.jpg",
+       "label": "Modern retail buildings with a parking lot and stairs · Lutz Stallknecht"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

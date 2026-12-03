@@ -1,0 +1,3 @@
+FAIL  EN2-E12q-b.png  (gemini-3.5-flash)
+   ✗ text: Readable text 'Waitrose' on building exterior and vehicle license plates. [top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Prominent real-world commercial brand logo 'Waitrose' displayed on store building. [top-left quarter] → fix: describe it as plain and invented; re-roll

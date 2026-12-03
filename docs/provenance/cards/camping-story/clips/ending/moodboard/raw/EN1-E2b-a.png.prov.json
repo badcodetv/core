@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E2b-a.png",
+ "made": "2026-12-02T15:43:38.375Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the tent interior, the night rain and the barrel fire outside the door. Tight close-up of the man from the second reference image, wearing a dark jacket over a grey hoodie, hood bunched at his neck, just woken and sitting up inside the tent. The camera is inside the tent near the door, looking back at him. Warm flicker from the barrel fire outside lights one side of him; the other side falls into cool shadow against the pale crumpled tent wall. His hair is flat on one side from sleep. He is puzzled and curious, eyes moving to take in the strange place, one corner of his mouth tight, calm and steady. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E2 lost: tight close-up, firelit side",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-wake.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-wake.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "fa1103d6-d0eb-4ab8-839a-86faed510091"
+}

@@ -1,0 +1,120 @@
+[
+ {
+  "kind": "edit",
+  "key": "BRH5-a-f-a-t",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH5-a-f-a-t.jpg",
+  "referenceImages": [
+   "/home/kai/.cache/br2-refs/BRH5-a-f-a.jpg"
+  ],
+  "why": "Kai 2026-12-02: policeman in a dark tunic, because hi-vis says Barry",
+  "prompt": "Using the provided image, change only the small police officer at the bright alley mouth: he now wears a plain dark navy police tunic and a dark custodian helmet, with no yellow and no lettering. Keep everything else exactly as it is."
+ },
+ {
+  "kind": "image",
+  "key": "BRH9-a",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 1,
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH9-a.jpg",
+  "why": "Draft 6 still 9 (swing A, Kai 2026-12-02): the policeman looks at the empty bags, then turns away. Dark tunic, Kai 2026-12-02",
+  "prompt": "Dusk, a narrow brick alley beside an English bank, wet cobbles. The camera sits on the cobbles at holdall height between two men in black suits, 35mm lens. Two plain black zipped holdalls hang large and soft at the left and right edges of frame, out of focus, completely empty, folded flat and limp, nothing inside them. On the left a pink leather glove holds one strap; on the right a black-and-white checked leather glove holds the other. Between the bags, in sharp focus at the bright alley mouth, a solid middle-aged English police constable in a plain dark navy tunic and a custodian helmet faces us, his head tipped down, eyes on the flat bags, mild and unbothered. Behind him an orange sodium streetlamp, the brightest thing in frame, lights drifting red and blue smoke. A cold blue-white bulkhead lamp above us edges the bags. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ },
+ {
+  "kind": "image",
+  "key": "BRH9-b",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 1,
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH9-b.jpg",
+  "why": "Draft 6 still 9 (swing A, Kai 2026-12-02): the policeman looks at the empty bags, then turns away. Dark tunic, Kai 2026-12-02",
+  "prompt": "Dusk, an alley beside an English bank. Low on the wet cobbles, 50mm lens, looking out towards the alley mouth. Framing the shot left and right, close and blurred: two empty black zipped holdalls, hanging flat and folded with nothing in them, from a pink-gloved hand and a checked black-and-white-gloved hand, the suited legs behind them. In focus between them, ten yards away, an ordinary police constable in a plain dark navy tunic, no hi-vis, custodian helmet, hands behind his back, facing us and glancing down at the bags, eyebrows slightly raised. Red and blue flare smoke drifts past an orange streetlamp behind him, the strongest light; a cold white lamp over a steel door lights the bags from above. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ },
+ {
+  "kind": "image",
+  "key": "BRH10-a",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 1,
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH10-a.jpg",
+  "why": "Draft 6 still 10: the walk down the bank steps after the card 'One successful bank robbery later'",
+  "prompt": "Morning, from the foot of a stone English bank's front steps, camera low on the pavement, 35mm lens, looking up the steps. Four men in black suits come down the steps towards us, abreast and in step: flat matt full-face motorcycle helmets with dark mirrored visors down, one pink with pink gloves and a long black overcoat, one red with red gloves, one blue with blue gloves, one in small black-and-white check with matching gloves. Each carries one black zipped holdall, full and heavy, hanging low and pulling at the arm. Behind them the tall bank doors stand open on an empty, dim hall. Low pale winter sun from the side, the brightest light, throws their four long shadows down the steps; the stone is still wet, litter and spent red and blue flare canisters on the bottom step. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ },
+ {
+  "kind": "image",
+  "key": "BRH10-b",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 1,
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH10-b.jpg",
+  "why": "Draft 6 still 10: the walk down the bank steps after the card 'One successful bank robbery later'",
+  "prompt": "Early morning on an English high street, a long 85mm lens from across the road, a black bollard soft in the foreground right. A stone bank with columns; down its front steps walk four men in black suits, side by side and in step, each in a scuffed full-face motorcycle helmet of one flat matt colour, dark visor down, gloves to match: pink, red, blue, black-and-white check. Each holds one zipped black holdall, bulging and heavy. The bank's doors are open behind them on darkness. Cold blue shadow on the street, warm low sun catching the top of the steps and the four helmets, the brightest thing in frame. A street sweeper's cart and a few torn placards on the pavement from the night before. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ },
+ {
+  "kind": "edit",
+  "key": "BRH5-a-f-a-t-a-f",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH5-a-f-a-t-a-f.jpg",
+  "referenceImages": [
+   "/home/kai/.cache/br2-refs/BRH5-a-f-a-t-a.jpg"
+  ],
+  "why": "Scan: the policeman read as facing us; draft 6 needs his back in this shot",
+  "prompt": "Using the provided image, change only the small police officer in the dark tunic at the far end of the alley: turn him round so we see his back and the back of his helmet, as he looks out at the smoky street. Keep everything else exactly as it is."
+ },
+ {
+  "kind": "edit",
+  "key": "BRH9-a-f",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH9-a-f.jpg",
+  "referenceImages": [
+   "/home/kai/.cache/br2-refs/BRH9-a.jpg"
+  ],
+  "why": "My check: the bags still look part full; the shot is about them being empty. Left glove read as skin",
+  "prompt": "Using the provided image, change only the two black holdalls and the hand on the left: both holdalls are empty, hanging completely flat and limp from their straps like folded cloth, and the hand on the left wears a flat matt pink leather glove. Keep the policeman, his downward look and everything else exactly as it is."
+ },
+ {
+  "kind": "edit",
+  "key": "BRH10-b-f",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH10-b-f.jpg",
+  "referenceImages": [
+   "/home/kai/.cache/br2-refs/BRH10-b.jpg"
+  ],
+  "why": "Scan: lettering on the paper on the sweeper's cart",
+  "prompt": "Using the provided image, change only the street sweeper's cart on the right: the paper on it is plain and blank, no print or lettering anywhere on the cart. Keep everything else exactly as it is."
+ },
+ {
+  "kind": "edit",
+  "key": "BRH5-v",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH5-v.jpg",
+  "referenceImages": [
+   "/home/kai/.cache/br2-refs/BRH5-a-f-a-t-a-f-b.jpg"
+  ],
+  "why": "My check: the check robber's helmet was open-faced with a face showing (already in Kai's pick BRH5-a-f-a); the gang has no faces",
+  "prompt": "In this picture, alter just the man in the black-and-white checked motorcycle helmet: make it a full-face helmet with the chin bar closed and a dark mirrored visor pulled down, so no part of his face can be seen. Leave the rest of the picture untouched."
+ },
+ {
+  "kind": "edit",
+  "key": "BRH9-e",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH9-e.jpg",
+  "referenceImages": [
+   "/home/kai/.cache/br2-refs/BRH9-a-f-a.jpg"
+  ],
+  "why": "Pass 3: the bags still read as part full, and the left hand as bare skin",
+  "prompt": "In this picture, alter just the two holdalls and the left-hand glove. Each holdall is deflated: its two sides pressed together, thin and straight as an empty pillowcase, swinging from the strap with nothing inside. The hand on the left is covered by a pink leather glove up to the wrist. Leave the policeman and the rest of the picture untouched."
+ }
+]

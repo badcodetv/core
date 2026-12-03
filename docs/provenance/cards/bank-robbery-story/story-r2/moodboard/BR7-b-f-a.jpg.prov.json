@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BR7-b-f-a.jpg",
+ "made": "2026-12-02T15:39:06.697Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the hand: it wears a thick pink knitted wool glove, the same pink as a ski mask, with a black coat cuff at the wrist. Keep everything else exactly as it is. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Claude's eye check: the hand wears a rubber glove, not the knitted one",
+ "parent": "/home/kai/.cache/br2-refs/BR7-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BR7-b.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "ff583cfe-5fb0-47d1-b060-87f8570766bc"
+}

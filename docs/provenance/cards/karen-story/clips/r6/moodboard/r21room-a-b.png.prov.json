@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21room-a-b.png",
+ "made": "2026-12-01T18:19:41.721Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A new framing of the first image's wood-panelled room at night, from closer, camera at seated eye height beside the table, looking at the open doorway. @Karen, the woman of the second and third images, stands just inside the doorway with her face clear and lit by the lamp: her exact face, age, shoulder-length swept dark auburn hair, fine necklace, camel cardigan, cream blouse. The man in the dark suit from the first image, the same man, stands at the far end of the table near the door, one arm's length to her left, at her distance from the camera; he is only a head taller than her and the same build as the agents. He faces her, one open hand offering her an empty chair at the table. The officers of the first image stay seated along both sides of the table, the Black woman in green among them, turned to look at her. Same grainy film look, warm lamp, soft deep blacks.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai r20 at7819: not our Karen; the President is twice as tall as he should be",
+ "parent": "/home/kai/.cache/karen-r21/r20room.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/karen-r21/r20room.jpg",
+   "/home/kai/.cache/karen-r21/karen-table.png",
+   "/home/kai/.cache/karen-r21/karen-portrait.png"
+  ],
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 4
+ },
+ "source_id": "d95e2a74-b8d8-48b5-9b4d-079d423ebfec"
+}

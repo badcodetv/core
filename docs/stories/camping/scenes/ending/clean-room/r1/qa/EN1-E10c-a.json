@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E10c-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Readable text present on newspaper masthead, date line, and headline.",
+    "where": "center top",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   }
+  ]
+ }
+}

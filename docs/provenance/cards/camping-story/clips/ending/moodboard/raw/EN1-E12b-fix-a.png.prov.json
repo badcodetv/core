@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E12b-fix-a.png",
+ "made": "2026-12-02T16:07:43.080Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the car park, the plain black SUV with smooth unbadged wheels and the blue and grey dome tent from the first reference image as the place and layout: wet tarmac, white bay lines, grey mist. Camera low at crouching height, side-on from the lane, medium-wide. The SUV sits in the left bay, its right-hand driver's door left open toward the tent. The man from the second reference image, groomed, in a dark wool overcoat and dark jeans, is crouched on his heels at the tent's open door, forearms on his knees, coat hem touching the wet ground. The man from the third reference image sits just inside the doorway on a blanket, knees up, his face at the same height. A metre apart, mid-conversation: Tarquin leans in a little, speaking quietly; Bob looks straight at him, still, brow slightly drawn, not yet answering. Underplayed faces, real skin, stubble, rain on shoulders, both reflected in the wet tarmac. Flat grey daylight. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA fix pass 1: car badge on the wheel",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-two-bays.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-two-bays.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "dbadf990-1973-43cc-b851-193ba6841441"
+}

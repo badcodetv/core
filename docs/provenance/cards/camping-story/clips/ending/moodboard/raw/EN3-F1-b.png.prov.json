@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-F1-b.png",
+ "made": "2026-12-02T20:21:22.680Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, the left edge of the frame now holds only the man's dark silhouette standing against black rainy night and wet ground, with nothing burning beside him. His long shadow still falls across the tent wall. Tarquin sits inside the tent exactly as before, lit by the pale glow of the tent. Same camera, framing, rain and grade.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, storyboard frame 1: keep the shadow, lose the fire bin (a man stood there could not cast that shadow with the fire beside him).",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/NOW-E1.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/NOW-E1.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "e3f6736c-cf44-4694-a3fc-203d38bad97e"
+}

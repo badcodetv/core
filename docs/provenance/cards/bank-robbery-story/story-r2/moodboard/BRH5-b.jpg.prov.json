@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH5-b.jpg",
+ "made": "2026-12-02T16:03:52.276Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Dusk, a narrow alley down the side of an English bank, wet cobbles. Camera fixed high in the wall corner above a grey steel side door, looking down, 18mm, a drainpipe bracket blurred across the top right. Below, a man in a black suit, white shirt, thin black tie and long black overcoat, a scuffed, ordinary full-face motorcycle helmet in flat matt pink, dark mirrored visor down, pink gloves, leans on a short crowbar jammed in the door's edge. At his shoulder, a suited man in a full-face helmet in small black-and-white check and matching gloves, carrying two plain black zipped holdalls. Warm tungsten light from a frosted pub window opposite, the brightest thing in frame, throws their shadows onto the door; a flickering green-white fluorescent tube washes the bricks. At the bright alley mouth, red and blue smoke drifts past one small police officer in a plain unmarked yellow hi-vis jacket, back to the alley. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: helmets instead of ski masks, so the gang can never be mistaken for BadCode's balaclava",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "819bc727-bb85-4425-881a-a17cb7a2e78f"
+}

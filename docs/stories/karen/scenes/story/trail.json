@@ -257,5 +257,56 @@
   "decided": [
    "phone in water back 'at least two seconds'; 'does not look like our Karen'; 'she walks right through the table'; drop 'all it needs is a Karen'; 'needs to take half the time'; 'Karen has two million Karens all asking to speak to the manager'; text shaking"
   ]
+ },
+ {
+  "at": "2026-12-01T19:11:56+00:00",
+  "stage": "timeline",
+  "round": 21,
+  "url": "http://localhost:8765/t/karen/story/",
+  "what": "cut r21: Kai's notes on r20 (feedback/timeline-local/cut-r20); 7:42; local timeline",
+  "rebuild": "KAREN_SEG=~/.cache/karen-seg-r21 python3 scripts/karen/story-cut-r21.py",
+  "decided": [
+   "'the subway's gone away… recut'; the crowd 'very much closer to the phone box', still r21crowdnear-a-c 'is the perfect shot for the crowd'; 'does not look like our Karen'; 'the president looks like he's twice as tall'; 5:36 close-up is 'the reference shot'"
+  ]
+ },
+ {
+  "at": "2026-12-02T15:05:12+00:00",
+  "stage": "timeline",
+  "round": 22,
+  "url": "http://localhost:8765/t/karen/story/",
+  "what": "cut r22: Kai's three notes on r21 (London voice, Marthas everywhere, the burning data centres and the music fade)",
+  "rebuild": "KAREN_SEG=~/.cache/karen-seg-r22 python3 scripts/karen/story-cut-r22.py",
+  "decided": [
+   "at8399: London in the normal narrator's voice",
+   "at10293: Marthas everywhere are busy turning off Sean's cooling water, while the Karens keep him distracted",
+   "at10562: music silent a second earlier, no burst of the next bar; after 'the humans prevail' (narrated) data centres around the world catch fire as a visual news story with the music over the top, then Ten years later"
+  ]
+ },
+ {
+  "at": "2026-12-02T19:52:59+00:00",
+  "stage": "timeline",
+  "round": 23,
+  "url": "http://localhost:8765/t/karen/story/",
+  "what": "cut r23: Kai's six notes on r22",
+  "rebuild": "KAREN_SEG=~/.cache/karen-seg-r23 python3 scripts/karen/story-cut-r23.py",
+  "decided": [
+   "no London word (at8398)",
+   "Two million Karens, all asking to speak to the manager (at9044)",
+   "servers longer with 'Sean is now overwhelmed with phone calls from Karens all around the world'; PLEASE HOLD and Rookie mistake cut; straight to the polaroids (at9252, at9401, at9465)",
+   "'And then, finally... Sean goes offline' over one more burning data centre, then a pause before Ten years later (at10735)"
+  ]
+ },
+ {
+  "at": "2026-12-02T20:25:48+00:00",
+  "stage": "timeline",
+  "round": 24,
+  "url": "http://localhost:8765/t/karen/story/",
+  "what": "cut r24: Kai's four notes on r23",
+  "rebuild": "KAREN_SEG=~/.cache/karen-seg-r24 python3 scripts/karen/story-cut-r24.py",
+  "decided": [
+   "no narrator on the humans-prevail card (at10406)",
+   "last fire re-made away from water, no narrator, the band does it (at10691, at10704)",
+   "song fades out 1 s earlier at the end (at11297)"
+  ]
  }
 ]

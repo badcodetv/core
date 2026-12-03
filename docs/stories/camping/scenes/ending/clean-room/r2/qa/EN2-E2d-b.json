@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E2d-b.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "famous-face",
+    "fail": true,
+    "evidence": "Clear likeness of actor Ewan McGregor.",
+    "where": "center of frame",
+    "fix": "make a big portrait of the character first and attach it; never name the real person; regenerate"
+   }
+  ]
+ }
+}

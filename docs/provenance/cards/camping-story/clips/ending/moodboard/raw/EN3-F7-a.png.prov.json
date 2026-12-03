@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-F7-a.png",
+ "made": "2026-12-02T20:23:22.770Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A closer, lower photograph of the same moment: the two men stand shoulder to shoulder behind the fire barrel, framed from the chest down to the barrel rim so their bodies fill the frame. On the left, a filthy stained grey hoodie; on the right, a battered dark leather jacket over a grey hoodie. Their hands rest on the rusty rim, firelight bright on their fingers and clothes. The top edge of the frame cuts across their necks. Rain, night, warm flames below.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, storyboard frame 7: the men are far too small against the bin; show both their bodies much bigger, without their faces (Bob's face has not been shown yet).",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN1-E6c-fix-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E6c-fix-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "bb6e6de5-284c-47b2-bb96-4f63a44b4acf"
+}

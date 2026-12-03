@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-crowd25r21-r21crowd25.mp4",
+ "made": "2026-12-01T18:50:15+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. Evening, the lamps glowing. The woman in the camel cardigan stays in the phone box, talking firmly into the receiver. Behind the green railings and on the sidewalk at the left the crowd laughs, nudges each other and holds phones up, everyone staying on their own side of the railings. The stairs stay empty and lit. Cars move slowly on the avenue. Sound: a growing murmur, laughter, traffic. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21crowd25.jpg",
+ "why": "Kai's r20 notes at5376 (the subway entrance), at7819 and at7996 (our Karen; the President's height)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21crowd25.jpg",
+  "character": "Karen",
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "crowd25r21",
+  "frame": 24,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T18:29:28.177Z"
+ }
+}

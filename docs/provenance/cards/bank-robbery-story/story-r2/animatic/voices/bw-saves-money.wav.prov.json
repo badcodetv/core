@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/bw-saves-money.wav",
+ "made": "2026-12-02T20:22:10+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "Saves money.",
+ "inputs": {
+  "profile": "Accent: British, a plain English accent.\nStyle: a practical man in his forties, dry and economical, two words where others use ten. Talking to the man beside him, not performing.\nPace: natural.\n",
+  "profile_file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/bw-saves-money.note"
+ },
+ "settings": {
+  "voice": "Zubenelgenubi",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "director's note"
+ }
+}

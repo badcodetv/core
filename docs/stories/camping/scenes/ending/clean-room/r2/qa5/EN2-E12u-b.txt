@@ -1,0 +1,4 @@
+FAIL  EN2-E12u-b.png  (gemini-3.5-flash)
+   ✗ text: Legible 'Waitrose' store branding on building face. [top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Displays real supermarket brand Waitrose. [top-left quarter] → fix: describe it as plain and invented; re-roll
+   ✗ staging: SUV is angled diagonally across bay lines instead of parked parallel inside the bay. [center / bottom-right quarter] → fix: stage the space in words: where everything is and which way it faces; regenerate, never edit a layout

@@ -1,0 +1,2 @@
+FAIL  EN2-E12a3-a.png  (gemini-3.5-flash)
+   ✗ real-brand: Vehicle features a clearly recognizable BMW kidney grille. [center SUV] → fix: describe it as plain and invented; re-roll

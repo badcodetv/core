@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/red-nazi-scum.wav",
+ "made": "2026-12-02T20:22:12+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "Nazi scum!",
+ "inputs": {
+  "profile": "Accent: British, north London, educated.\nStyle: an English politician of the left in his mid fifties, SHOUTING into a megaphone at a protest, furious, self-righteous, full voice, every word hit hard.\nPace: fast and punchy.\n",
+  "profile_file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/red-nazi-scum.note"
+ },
+ "settings": {
+  "voice": "Achird",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "director's note"
+ }
+}

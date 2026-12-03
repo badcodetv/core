@@ -1,0 +1,182 @@
+{
+  "story": "camping",
+  "scene": "ending",
+  "prefix": "en",
+  "title": "Camping Story: the ending",
+  "heading": "Camping Story <span class=\"tri\">▲</span> the ending",
+  "moodboard_intro": "Round 2: only the new stills are below, answering your notes (Bob in E2, bridge nights 2 and 3, the car square in its bay). Your round 1 picks are in the strip at the top. Tap This, Maybe or No; leave a note per beat.",
+  "storyboard_intro": "The ending in story order, one shot per frame, from the shadow on the tent to the credits. Pick a take where a frame has two, and leave a note on any frame. Present shows one frame per screen.",
+  "media": "/mnt/d/badcode-videos/camping-story/clips/ending",
+  "flow_project": "9b729074-da88-4668-a442-458e9a0f15ac",
+  "parent": "scenes/story",
+  "beats": [
+    {
+      "key": "E1",
+      "name": "The shadow is Bob",
+      "blurb": "The shadow outside the tent turns out to be Bob: 'Oi, what are you doing in my tent?'"
+    },
+    {
+      "key": "E2",
+      "name": "Lost",
+      "blurb": "Tarquin has no idea where he is."
+    },
+    {
+      "key": "E3",
+      "name": "What year",
+      "blurb": "Bob asks the year; Tarquin: 2026, of course."
+    },
+    {
+      "key": "E4",
+      "name": "2031",
+      "blurb": "It's 2031; he's the third one this week."
+    },
+    {
+      "key": "E5",
+      "name": "It's my doing",
+      "blurb": "The narrator admits this is their doing."
+    },
+    {
+      "key": "E6",
+      "name": "Look at this",
+      "blurb": "Bob shows him the burning newspaper."
+    },
+    {
+      "key": "E7",
+      "name": "The friendship bridge",
+      "blurb": "Everyone's jobless, Tarquin's homeless, and he and Bob become mates. Short."
+    },
+    {
+      "key": "E8",
+      "name": "Have my tent",
+      "blurb": "Tarquin's exhausted; Bob gives him his tent."
+    },
+    {
+      "key": "E9",
+      "name": "Eyes open",
+      "blurb": "He wakes in his penthouse over London: 'What the fuck?'"
+    },
+    {
+      "key": "E10",
+      "name": "The date",
+      "blurb": "He races out to the first newspaper: 15 December 2026."
+    },
+    {
+      "key": "E11",
+      "name": "He quits",
+      "blurb": "He quits the private equity firm."
+    },
+    {
+      "key": "E12",
+      "name": "Come and live with me",
+      "blurb": "The BAD C0DE car pulls into the Waitrose car park; he invites Bob to live with him."
+    },
+    {
+      "key": "E13",
+      "name": "Credits",
+      "blurb": "Text on screen: nobody is safe from their job."
+    }
+  ],
+  "existing": {
+    "E1": [
+      [
+        "NOW-E1",
+        "In the cut now (r3 4:10): the shadow outside the tent; kept, the reveal follows it",
+        "moodboard/current/NOW-E1.jpg"
+      ]
+    ],
+    "E6": [
+      [
+        "NOW-E6",
+        "In the cut now (r3 4:17): the burning paper; kept as the close after the two men",
+        "moodboard/current/NOW-E6.jpg"
+      ]
+    ],
+    "E12": [
+      [
+        "NOW-E12",
+        "In the cut now (r3 4:24): the BAD C0DE car; it arrives here, and the plate is the sign-off",
+        "moodboard/current/NOW-E12.jpg"
+      ]
+    ]
+  },
+  "video": {
+    "model": "Omni 1.2 Flash",
+    "aspect": "16:9",
+    "mode": "Frames",
+    "duration": 8
+  },
+  "boards": {
+    "moodboard": "http://localhost:8765/p/camping/ending/moodboard/",
+    "storyboard": "http://localhost:8765/p/camping/ending/storyboard/"
+  },
+  "board_round": [
+    2,
+    3
+  ],
+  "picked": [
+    [
+      "NOW-E1",
+      "E1: the shadow (from the cut)"
+    ],
+    [
+      "EN1-E1b-a",
+      "E1: from inside the tent, Bob at the door"
+    ],
+    [
+      "EN1-E2a-b",
+      "E2: Tarquin wakes (round 2 adds Bob)"
+    ],
+    [
+      "EN1-E3b-b",
+      "E3: the year"
+    ],
+    [
+      "EN1-E4a-b",
+      "E4: 2031"
+    ],
+    [
+      "EN1-E6c-fix-a",
+      "E6: the burning newspaper (after the barrel look)"
+    ],
+    [
+      "NOW-E6",
+      "E6: both at the barrel (from the cut)"
+    ],
+    [
+      "EN1-E7d-b",
+      "E7: bridge, night 1"
+    ],
+    [
+      "EN1-E8c-a",
+      "E8: have my tent"
+    ],
+    [
+      "EN1-E9b-b",
+      "E9: the penthouse"
+    ],
+    [
+      "EN1-E10b-fix-a",
+      "E10: the newspaper"
+    ],
+    [
+      "EN1-E10c-a",
+      "E10: the date close-up"
+    ],
+    [
+      "EN1-E11a-b",
+      "E11: he quits"
+    ],
+    [
+      "EN1-E12a-a",
+      "E12: the invitation"
+    ],
+    [
+      "EN1-E12b-fix-b",
+      "E12: wide"
+    ],
+    [
+      "NOW-E12",
+      "E12: the car (from the cut)"
+    ]
+  ]
+}

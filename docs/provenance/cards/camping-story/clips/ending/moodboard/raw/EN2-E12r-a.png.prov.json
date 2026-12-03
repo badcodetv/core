@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12r-a.png",
+ "made": "2026-12-02T19:45:43.032Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Turn the black SUV in this photograph about forty-five degrees clockwise. Its bonnet now points toward the upper right of the frame and its whole body runs parallel to the white bay lines that slope up to the right. It sits fully inside the empty bay just to the left of the tent, centred between those two sloping lines, tail lights toward the lower left by the T-shaped line ends at the aisle. Leave the rest of the picture untouched: the same high viewpoint, the Waitrose shopfront, the trolley shelter, the tent, the other cars and the wet grey tarmac.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, E12 note: same r3 shot, parked properly in a bay. The bays slope up to the right; the car pointed straight up the frame, which is what read as diagonal.",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-park-diagonal.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-park-diagonal.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "000bc739-c27c-4ece-8f5e-91240c56eefc"
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH9-e-a.jpg",
+ "made": "2026-12-02T19:46:54.050Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "In this picture, alter just the two holdalls and the left-hand glove. Each holdall is deflated: its two sides pressed together, thin and straight as an empty pillowcase, swinging from the strap with nothing inside. The hand on the left is covered by a pink leather glove up to the wrist. Leave the policeman and the rest of the picture untouched.",
+ "model": "Nano Banana 2.1",
+ "why": "Pass 3: the bags still read as part full, and the left hand as bare skin",
+ "parent": "/home/kai/.cache/br2-refs/BRH9-a-f-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BRH9-a-f-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "1b452670-ba00-4252-9305-aa7e460ef589"
+}

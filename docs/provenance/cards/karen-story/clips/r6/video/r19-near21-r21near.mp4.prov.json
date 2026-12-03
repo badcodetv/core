@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-near21-r21near.mp4",
+ "made": "2026-12-01T19:06:24+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. Evening. The woman in the camel cardigan stays in the phone box and talks firmly into the receiver, shaking her head once. The people in front, seen from behind, keep filming her, their phones swaying slightly; one leans to his neighbour and laughs. Behind the railings and behind the glass people smile, whisper and raise phones. Everyone keeps their place. Sound: a murmuring crowd, laughter, traffic. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21near.jpg",
+ "why": "Kai's pick for the crowd, 2026-12-01: 'this is the perfect shot for the crowd' (closer to the box; at5376)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21near.jpg",
+  "character": "Karen",
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "near21",
+  "frame": 25,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-01T19:05:16.853Z"
+ }
+}

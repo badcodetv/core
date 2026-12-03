@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E7d-b.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Printed warning text is visible on the side of the white bucket.",
+    "where": "bottom-right quarter",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   }
+  ]
+ }
+}

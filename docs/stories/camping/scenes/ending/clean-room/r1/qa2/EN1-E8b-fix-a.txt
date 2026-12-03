@@ -1,0 +1,3 @@
+FAIL  EN1-E8b-fix-a.png  (gemini-3.5-flash)
+   ✗ text: Clear, readable text spelling 'Waitrose' is displayed on the background building. [top-right background] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: The prominent 'Waitrose' supermarket brand sign is clearly visible. [top-right background] → fix: describe it as plain and invented; re-roll

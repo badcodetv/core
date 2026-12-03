@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH5-v-b.jpg",
+ "made": "2026-12-02T19:45:22.085Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "In this picture, alter just the man in the black-and-white checked motorcycle helmet: make it a full-face helmet with the chin bar closed and a dark mirrored visor pulled down, so no part of his face can be seen. Leave the rest of the picture untouched.",
+ "model": "Nano Banana 2.1",
+ "why": "My check: the check robber's helmet was open-faced with a face showing (already in Kai's pick BRH5-a-f-a); the gang has no faces",
+ "parent": "/home/kai/.cache/br2-refs/BRH5-a-f-a-t-a-f-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BRH5-a-f-a-t-a-f-b.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "04082cb0-0965-4da8-8416-eb45c85f87a9"
+}

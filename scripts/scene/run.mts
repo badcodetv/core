@@ -157,7 +157,8 @@ async function download(i: number, out: string) {
       const orig = page.locator('.cdk-overlay-container [role="menuitem"]').filter({ hasText: /Original size/i }).first()
       await orig.waitFor({ state: 'visible', timeout: 15_000 })
       const hd = page.locator('.cdk-overlay-container [role="menuitem"]').filter({ hasText: /1080p\s*Upscaled/i }).first()
-      if (await hd.isVisible().catch(() => false)) await hd.click()
+      // FLOW_DL=720 takes the original instead, for when Flow's upscaler hangs (2026-12-01: DOWNLOAD_TIMEOUT three times).
+      if (process.env.FLOW_DL !== '720' && await hd.isVisible().catch(() => false)) await hd.click()
       else await orig.click()
       const guid = await done
       copyFileSync(join(dir, guid), out)

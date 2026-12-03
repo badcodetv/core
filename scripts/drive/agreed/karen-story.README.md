@@ -1,8 +1,17 @@
+# Karen story on Drive: r21 (Kai, 2026-12-01)
+
+Kai: "send this … upload to Google Drive so that our version is uploaded".
+
+- `karen-story.list` is now cut r21: every file inside the story folder that its `edl.json` plays (clips, voices, music, the 119 finished shots in `timeline/cut-r21/seg`, the sound stems), the `edl.json`, and the finished film `renders/karen-story-r21-2026-12-01-youtube.mp4`. Pushed with `scripts/drive/push-agreed.sh karen-story --go`.
+- **No Premiere project in it:** r21 is not in Premiere. Nothing of Jack's was touched.
+- Not in it: 49 working files outside the story folder (the globe renders, polaroids and cards, two GPOM clips). The finished shots in `seg/` already contain them.
+- The list below (Jack's) is kept as `karen-story-karen-v4.list`.
+
 # Karen story on Drive (Jack, 2026-11-13)
 
 Jack: "Karen vid.prproj please only upload what is neccary to this file/cut, not the whole folder".
 
-- `karen-story.list` holds `Karen vid.prproj` plus every file it references inside `Karen VID NEW!` (105 paths). It is pushed with `scripts/drive/push-agreed.sh karen-story --go`.
+- `karen-story-karen-v4.list` (was `karen-story.list`) holds `Karen vid.prproj` plus every file it references inside `Karen VID NEW!` (105 paths). It is pushed with `scripts/drive/push-agreed.sh karen-story --go`.
 - `karen-story.outside.list` holds the 174 files the project references outside that folder:
   - `Karen/narration-v2`
   - `Karen/narrator-auditions`

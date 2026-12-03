@@ -1,0 +1,48 @@
+[
+ {
+  "at": "2026-12-02T16:22:09+00:00",
+  "stage": "moodboard",
+  "round": 1,
+  "url": "https://claude.ai/artifact/7Cwe1ijZ3gvbvEgyEvGgMM",
+  "what": "Look test: 8 frames, two ski-mask and two helmet takes each (helmets on Kai's call, 2026-12-02); scanner fixes in two passes, leftover faults named in the intro",
+  "rebuild": "python3 scripts/scene/build-moodboard.py docs/stories/bank-robbery/scenes/story-r2 <out.html>"
+ },
+ {
+  "at": "2026-12-02T16:24:26+00:00",
+  "stage": "moodboard",
+  "round": 1,
+  "what": "Kai's votes dumped to feedback/moodboard-r1",
+  "decided": [
+   "Kai picked helmets on every frame: BRH1-b-f-a, BRH2-a-f-a, BRH3-a, BRH4-b-f-a, BRH5-a-f-a, BRH6-a, BRH7-a, BRH8-a. No notes."
+  ],
+  "feedback": "feedback/moodboard-r1",
+  "feedback_docs": 8
+ },
+ {
+  "at": "2026-12-02T19:48:11+00:00",
+  "stage": "picks",
+  "round": 1,
+  "url": "https://claude.ai/artifact/79W3pcdzpVET5Rzfi66Jab",
+  "what": "Draft 6 frames: side door in a dark tunic (visor closed), the policeman looks at the bags, the walk down the steps",
+  "rebuild": "python3 scripts/scene/build-picks.py docs/stories/bank-robbery/scenes/story-r2/picks.json <out.html>"
+ },
+ {
+  "at": "2026-12-02T19:53:28+00:00",
+  "stage": "picks",
+  "round": 1,
+  "what": "Kai's picks on the three new frames, no notes",
+  "decided": [
+   "f5-door: BRH5-v-b; f9-look: BRH9-b; f10-walk: BRH10-a"
+  ],
+  "feedback": "feedback/picks-r1",
+  "feedback_docs": 3
+ },
+ {
+  "at": "2026-12-02T20:30:24+00:00",
+  "stage": "timeline",
+  "round": 1,
+  "url": "http://localhost:8765/t/bank-robbery/story-r2/",
+  "what": "Draft 6 animatic: 36 shots, picked stills plus cut 7g stand-ins, narrator brisk takes, cast voiced (Guv'nor, B&W, policeman placeholders), rough sounds; both endings in a row",
+  "rebuild": "python3 scripts/bank-robbery/animatic-r2.py --round 1"
+ }
+]

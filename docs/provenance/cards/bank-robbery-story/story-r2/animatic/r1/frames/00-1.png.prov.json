@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/r1/frames/00-1.png",
+ "made": "2026-12-02T20:31:55+00:00",
+ "by": "claude",
+ "kind": "image",
+ "engine": "PIL",
+ "tool": "scripts/bank-robbery/animatic-r2.py",
+ "why": "animatic text card",
+ "prompt": "Black. A pull-cord: one bare bulb, a blackboard.\nA chalk street plan: BANK, FRONT DOOR, SIDE DOOR, VAULT.\nOne arrow, in at the side door."
+}

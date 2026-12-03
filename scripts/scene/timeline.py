@@ -91,7 +91,7 @@ def build(data, preview, out, local=False):
             'flags': data.get('flags', []), 'sequence': seq,
             'hq': {'parts': hq_parts, 'codec': 'video/mp4; codecs="avc1.640028, mp4a.40.2"'},
             'replies': data.get('replies', {}), 'plan': data.get('plan', []), 'round': data.get('round'),
-            'record': data.get('record'), 'people': data.get('people', {}),
+            'record': data.get('record'), 'history': data.get('history', []), 'people': data.get('people', {}),
             'heading': data.get('heading', seq),
             'intro': data.get('intro', f'The {seq} cut. Play it, click any beat, clip, line or sound, and leave a note '
                                         "in its yellow slip. Notes save as you type. Tell Claude when you're done.")}

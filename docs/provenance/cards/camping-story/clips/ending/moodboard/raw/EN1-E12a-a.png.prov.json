@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E12a-a.png",
+ "made": "2026-12-02T15:50:41.555Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the supermarket car park from the reference image as the look and layout: wet dark tarmac, white bay lines, a glazed barrel-roofed trolley shelter, the brick shop front with its green lettering far off and soft, rows of ordinary parked cars, one worn blue and grey dome tent pitched alone in a bay, its door facing the lane. High wide view from lamp-post height. A big black SUV with blacked-out windows is mid-turn, nosing slowly into the empty bay right beside the tent, front wheels angled, brake lights glowing faint red on the wet ground, a thin spray off the tyres. The lane and the tent's doorway are quiet. Puddles hold the grey sky; drizzle softens the distance. Flat overcast daylight, no sun. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame; all lettering and plates small, soft and illegible. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E12: the SUV arrives, wide from above",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-waitrose-2026.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-waitrose-2026.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "b9bed06d-b8b0-42fd-86b8-ba1403fd3349"
+}

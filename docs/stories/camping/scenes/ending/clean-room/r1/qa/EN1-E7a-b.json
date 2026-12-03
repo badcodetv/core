@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E7a-b.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "anatomy",
+    "fail": true,
+    "evidence": "Fingers on the seated man's right hand near the fire appear distorted and fused.",
+    "where": "top-left quarter",
+    "fix": "re-roll; if one small figure, crop or blur it"
+   }
+  ]
+ }
+}

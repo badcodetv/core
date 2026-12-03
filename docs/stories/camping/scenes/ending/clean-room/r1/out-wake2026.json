@@ -1,0 +1,51 @@
+[
+  {
+    "id": "E9-a",
+    "beat": "E9 eyes open",
+    "look": "wide, foot of bed",
+    "refs": ["penthouse-photo.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the penthouse-photo reference image for the look and layout: tall floor-to-ceiling glass panes in thin dark frames, a pale concrete overhang above, the river and the bridge with two stone towers seen through and faintly reflected in the glass. Wide shot from the far corner of a minimal bedroom, camera at chest height. A low bed stands with its side against the glass wall. The man from the tarquin-sheet reference image has just jerked upright in it, bare-chested, white duvet slid to his waist, one hand flat on the mattress, head turned toward the window, brow tight, mouth slightly open mid-word. Hair flattened from sleep, stubble, real skin. Grey London morning outside, the bridge small and soft in the middle pane, the river flat pewter below. Rumpled sheets, a phone face down on a side table. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. Calm, observational framing. Thanks."
+  },
+  {
+    "id": "E9-b",
+    "beat": "E9 eyes open",
+    "look": "medium close, pillow height",
+    "refs": ["penthouse-photo.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the penthouse-photo reference image for the look and layout of the glass and the view: thin dark window frames, tall panes, the river and the bridge with two stone towers beyond. Medium close-up from beside the bed at pillow height. The man from the tarquin-sheet reference image is half sat up on one elbow in the foreground at frame left, face in three-quarter profile, squinting toward the glass, a pillow crease on his cheek, stubble and pores in soft daylight. Behind him, slightly out of focus, a floor-to-ceiling pane fills the right two thirds of the frame, the bridge's two towers small and grey over the flat river, his own faint reflection hanging in the glass. The expression is small: confusion, a frown, lips parted mid-word. White pillowcase, grey wool throw. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. Shallow depth, quiet and unglamorous. Thanks."
+  },
+  {
+    "id": "E9-c",
+    "beat": "E9 eyes open",
+    "look": "reflection in the glass",
+    "refs": ["penthouse-photo.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the penthouse-photo reference image for the look and the layout: the view seen through a tall glass pane and reflected in it at once, thin dark vertical frames, the pale overhang at the top of frame. The camera stands close to the window wall, angled along the glass, so one pane fills most of the frame. Through it, the grey river and the bridge with two stone towers sit in the lower middle. Laid over that view as a soft ghostly reflection is the bedroom behind: the man from the tarquin-sheet reference image sitting bolt upright in a low bed, duvet bunched at his waist, one hand dragging down his face, staring out at the city. Reflection and city overlap like a double exposure. Even overcast light, cool tones, faint smudges on the glass. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. A still, observational moment. Thanks."
+  },
+  {
+    "id": "E10-a",
+    "beat": "E10 the date",
+    "look": "street, running",
+    "refs": ["tarquin-sheet.jpg"],
+    "prompt": "Grey weekday morning on a wet central London street of brick and stone shopfronts. The man from the tarquin-sheet reference image runs along the pavement straight toward camera, half-dressed: an expensive navy overcoat thrown open over an untucked, half-buttoned white shirt, grey pyjama trousers, unlaced white leather trainers with bare ankles, hair unbrushed, stubble. Long lens from low on the pavement, so the street compresses behind him: a red double-decker bus on the left side of the road, black cabs, commuters in dark coats turning to look. Ahead of him at frame right, soft, a corner newsagent with a wire rack of folded newspapers outside its door. His face is set and breathless, the effort small and real. Puddles, wet kerbs, flat overcast sky. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. Candid street-photography feel. Thanks."
+  },
+  {
+    "id": "E10-b",
+    "beat": "E10 the date",
+    "look": "street, the grab",
+    "refs": ["tarquin-sheet.jpg"],
+    "prompt": "Medium-wide shot at a London Underground station entrance on a grey wet morning: tiled entrance, steps going down, a flow of commuters in dark coats and scarves. Beside the entrance stands a metal free-paper stand stacked with folded newspapers. The man from the tarquin-sheet reference image, half-dressed in an open dark overcoat over a crumpled white shirt, pyjama trousers and bare-ankled trainers, has just reached it and is snatching the top paper with one hand, his body still leaning from the run, breath misting in the cold. Commuters step around him, one glancing sideways. Camera across the pavement at eye level from the kerb side, the blurred edge of a passing bus at frame left. Mastheads and printed pages are soft and indistinct. Wet paving, grey sky, cool neutral tones. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. Unposed, observed from a distance. Thanks."
+  },
+  {
+    "id": "E10-c",
+    "beat": "E10 the date",
+    "look": "insert, over the shoulder",
+    "refs": ["tarquin-sheet.jpg"],
+    "prompt": "Close insert over the shoulder of the man from the tarquin-sheet reference image on a grey London pavement. His hands, real skin with knuckles and fine hairs, the cuff of a crumpled white shirt under a dark wool coat sleeve, hold a folded newspaper up toward camera, slightly creased, dotted with drizzle. Focus falls sharply on one thin line under the masthead: the date, printed in small black serif type, reading exactly \"15 December 2026\". The large masthead above sits just past the focus plane, an invented title in heavy black letters softened into blurred shapes; the headline and columns below dissolve into soft grey. His thumb presses into the paper beside the date. Background a blur of wet pavement and dark coats. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. Tight, still, documentary. Thanks."
+  },
+  {
+    "id": "E10-d",
+    "beat": "E10 the date",
+    "look": "insert, top-down",
+    "refs": ["tarquin-sheet.jpg"],
+    "prompt": "Overhead close insert looking straight down at the top of a newspaper held in two hands, the paper trembling slightly. The hands belong to the man from the tarquin-sheet reference image: real skin, a crumpled white shirt cuff and the open edge of a dark overcoat at frame edge. The newsprint is slightly grey and soft, one corner bent. In crisp focus across the middle of the frame, a single date line in plain black type reading exactly \"15 December 2026\". The masthead above it, an invented title in tall black letters, melts into soft blur; photographs and headlines below are blurred grey blocks. Beneath the paper, out of focus, wet grey paving stones and the toes of white trainers. Flat overcast daylight, soft and even. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. Quiet and exact. Thanks."
+  }
+]

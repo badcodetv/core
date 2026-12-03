@@ -55,6 +55,7 @@ Cheap first looks: many options per beat, not finished frames. **Stills cost no 
   start from real photos: `python3 scripts/scene/unsplash-refs.py <scene-dir> "<query>" ...` and the picks page. A real
   photo carries correct physics, proportions and traffic for free; the generator only has to restyle it. Jack: "the
   Unsplash fix does seem to solve a lot of these problems".
+- **Unsplash inspiration, not a frame** (Kai, 2026-12-02, after a page of woodland campfires for a Waitrose car park camp: "Unsplash is never going to have the picture that we actually need"). On the page each row asks, per photo, what it is for: **the look** (colour, light, grain), **the layout** (where things are, where the camera stands) or **both**; or, with no photo, **use the story's own** (its locked look or its own frames, which `--film label=image` puts in the row beside the photos) or **search again** (the note says for what; rerun with `--add --new-round`). Read `use` and `instead` from the dumped picks and brief the writers with only that part of the photo. A place the story already shows is referenced by its own frames first.
 - **Writers must not see the repo.** A `general-purpose` subagent loads the whole CLAUDE.md and the memory index
   (tested 2026-11-17), so a "sealed" writer is not sealed. Run every clean-room writer with
   `scripts/variations/sealed-writer.sh <round-dir> <brief files...> -- <output.json>` (an empty temp folder,

@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/r1/frames/32-E2.png",
+ "made": "2026-12-02T20:32:27+00:00",
+ "by": "claude",
+ "kind": "image",
+ "engine": "PIL",
+ "tool": "scripts/bank-robbery/animatic-r2.py",
+ "why": "animatic text card",
+ "prompt": "Ending 2"
+}

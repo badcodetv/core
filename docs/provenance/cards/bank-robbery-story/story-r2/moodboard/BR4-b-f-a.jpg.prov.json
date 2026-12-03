@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BR4-b-f-a.jpg",
+ "made": "2026-12-02T15:38:11.592Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the litter bin in the right foreground: its front is plain black metal with nothing written on it. Keep everything else exactly as it is. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Claude's eye check: misspelt lettering on the litter bin",
+ "parent": "/home/kai/.cache/br2-refs/BR4-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BR4-b.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "36ff4dd7-5488-4068-9a37-b6f9e8882c6c"
+}

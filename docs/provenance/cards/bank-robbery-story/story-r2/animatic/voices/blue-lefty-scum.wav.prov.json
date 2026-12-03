@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/blue-lefty-scum.wav",
+ "made": "2026-12-02T20:22:12+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "Lefty scum!",
+ "inputs": {
+  "profile": "Accent: British, a Midlands businessman.\nStyle: an English politician of the right in his mid fifties, SHOUTING into a megaphone at a protest, loud, blunt and indignant, jabbing each word, building up to point at someone.\nPace: fast and punchy.\n",
+  "profile_file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/blue-lefty-scum.note"
+ },
+ "settings": {
+  "voice": "Orus",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "director's note"
+ }
+}

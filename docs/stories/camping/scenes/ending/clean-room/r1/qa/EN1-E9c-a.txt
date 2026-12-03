@@ -1,0 +1,2 @@
+FAIL  EN1-E9c-a.png  (gemini-3.5-flash)
+   ✗ real-brand: Tower Bridge is clearly recognizable in the background reflection. [bottom-right quarter] → fix: describe it as plain and invented; re-roll

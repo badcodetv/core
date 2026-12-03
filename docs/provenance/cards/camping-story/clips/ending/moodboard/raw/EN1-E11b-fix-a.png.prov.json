@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E11b-fix-a.png",
+ "made": "2026-12-02T16:07:05.351Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "The man from the first reference image, clean-shaven and groomed, in expensive casual clothes: a navy cashmere crew-neck, a dark wool overcoat worn open, dark jeans, brown suede boots, his hands empty. He walks down a long aisle of an open-plan office floor towards the camera, mid-stride, face calm and set, eyes ahead. On both sides rows of staff in shirts sit at desks with monitors; two or three glance up at him with small neutral looks, the rest keep working. Clearly visible far behind him, centred at the end of the aisle, stands the glass-walled corner office from the second reference image, its door open, the bare desk and empty chair against the grey London sky. Long lens from the end of the aisle, slightly compressed; ordinary faces, real skin and pores. Flat grey window daylight mixed with even ceiling light. The people around him are a mixed London crowd: Black, South Asian, East Asian and white faces, young and old. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame; screens show only soft blurred shapes. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA fix pass 1: crowd all one ethnicity; corner office missing",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-office-window.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "09bd0df1-d35e-46de-a425-029ab7a27495"
+}

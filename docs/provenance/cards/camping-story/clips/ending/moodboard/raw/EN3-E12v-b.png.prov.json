@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-E12v-b.png",
+ "made": "2026-12-02T19:56:03.134Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "The black SUV now stands three bays further to the left, with two empty painted bays between it and the tent. It is parked with textbook precision: its flanks exactly parallel to the white lines of its bay, centred in the box, bumpers tucked inside the line ends, not a degree out. Same camera height and angle, same supermarket front, trolley shelter, tent, other parked cars and wet overcast afternoon.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai on EN2-E12u-a: 'just one rotation more so it's literally straight on the line... literally in the box perfectly. Also... it should be parked a few spaces away from Bob's tent, respectfully.'",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN2-E12u-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN2-E12u-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "e1ec4113-8924-467d-9ab2-f778aab881e5"
+}

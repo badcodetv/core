@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-F3-a.png",
+ "made": "2026-12-02T20:22:03.876Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, the left side of the frame shows the tent's grey fabric wall and dark rainy night beyond the door, lit only by the cool glow from inside the tent. Tarquin sits in the bedding with his hand in his hair exactly as before, same face, pose, clothes and camera.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, storyboard frame 3: use this take, without the bin and the fire in the background.",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN1-E2a-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E2a-b.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "46da87c2-b6ea-46bc-bc30-5cbe01735bf8"
+}

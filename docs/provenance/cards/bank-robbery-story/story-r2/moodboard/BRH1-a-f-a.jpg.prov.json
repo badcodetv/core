@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH1-a-f-a.jpg",
+ "made": "2026-12-02T16:16:04.625Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Edit this picture in two places only. On the wall blackboard, the chalk is nothing but bare lines and arrows. By the stairs on the floor, three zipped black holdalls sit in a row. All the rest stays as it is. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA pass 2: chalk lettering on the board; two holdalls where three were asked for",
+ "parent": "/home/kai/.cache/br2-refs/BRH1-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BRH1-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "3aebe675-0db8-4c7b-bfe9-d0947599054d"
+}

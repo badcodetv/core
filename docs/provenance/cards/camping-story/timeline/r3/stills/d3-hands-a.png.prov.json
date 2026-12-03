@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r3/stills/d3-hands-a.png",
+ "made": "2026-12-01T19:20:47.097Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A documentary press photograph on 35mm film: natural grain visible in the shadows, muted cool colour, deep black shadows, no colour grading push.\n\nScene: close on a young woman sitting in a doorway at night in the same city as the reference image, a thick scarf and a wool hat, her bare cracked hands cupped together in front of her mouth as she blows into them. She looks down, tired. Behind her the metal shutter is beaded with rain.\n\nCamera: close, a metre away, at her eye level, her hands and face sharp, the shutter soft behind.\n\nLighting: cold light from a passing car on one cheek, the rest in shadow.\n\nDetails: real skin texture, visible pores, reddened knuckles, fine natural grain, ordinary and unstyled.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r2 at3054: doorways with people in them that look cold",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/9-1.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/9-1.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "5a6c4b72-0620-457c-a0f1-14f77f295ec0"
+}

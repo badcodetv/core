@@ -1,0 +1,2 @@
+FAIL  EN1-E10c-b.png  (gemini-3.5-flash)
+   ✗ text: Printed text and gibberish typography visible on newspaper. [center newspaper] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

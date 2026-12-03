@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12t-a.png",
+ "made": "2026-12-02T19:49:35.534Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A new photograph from exactly this viewpoint, high above a supermarket car park on a wet grey afternoon: the same shopfront, trolley shelter, painted grid of bays and blue and grey dome tent pitched in one bay. In the bay immediately beside the tent a black SUV is parked as neatly as the hatchbacks in the rows behind it: the same direction as those cars, its roof a clean rectangle sitting inside the white lines, an even gap on each side, all four wheels in the bay. The car is still and empty, its rear lights glowing faintly in the rain.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, E12 note: same r3 shot, parked properly. Pass 3: edits kept the car at its own angle; anchor it to the parked rows instead.",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-park-diagonal.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-park-diagonal.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "5e89d21e-2a88-4e4f-bcbe-d81afecd125f"
+}

@@ -1,0 +1,2 @@
+FAIL  EN3-F13a-a.png  (gemini-3.5-flash)
+   ✗ real-brand: Tower Bridge is a recognizable real-world landmark. [background window view] → fix: describe it as plain and invented; re-roll

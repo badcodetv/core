@@ -337,6 +337,17 @@ takes about 45 s per clip. Recipe cards record `resolution: 1080p (Flow upscale 
 clip made before this, open it in Flow and download the 1080p row (`scripts/scene/probe-upscale.mts <project> <tile>
 <out>` with `ROW=1080p`), save it beside the original as `…-1080.mp4` in `video-1080/`, and match it to the 720p
 file by a frame comparison. 4K stays a decision for the final cut only (50 credits a clip, Ultra plan).
+For a whole scene, `scripts/scene/upscale.mts <scene-dir>` takes every tile of the scene's project; clips made by the
+pool mostly sit in its worker projects (`<media>/video/inbox/pool.json`), so run it once more per worker with
+`FLOW_PROJECT=<id>` (2026-12-02, Camping r3: 4 of 10 clips in the scene's project, 6 in the workers). Flow's 1080p
+file is the same render frame for frame but one frame short (119 of 120).
+**Only the clips a cut uses (2026-12-02, Karen r22):** `scripts/scene/upscale-match.mts` (`thumbs <dir> <projects…>`,
+then `get <plan.json>`) saves each project's video thumbnails, matches them to the cut's 720p files, and downloads only
+those. Two traps it handles: the grid is virtual and scrolls inside `div.cdk-virtual-scrollable` (wheel with the mouse
+over the grid; tiles unmount off-screen), and **thumbnail links are signed and change on every page load**, so a tile is
+found by its position in the grid, not its link. Downloads go through CDP into a temp folder (as `probe-upscale.mts`);
+Playwright's own download event fails with ENOENT. Takes of one still share a first frame, so check each download
+against the 720p file at a few frames before using it.
 
 ## Omni Flash video defaults — 720p x2 8s, an 8s prompt carries two beats, never suggest a 360p draft.
 
@@ -540,6 +551,14 @@ Fast, Veo 3.1 Quality and Omni 1.1 Flash from Flow on 5 Dec 2026 (Omni 1.2 and V
 2 better / 2 ties / 0 worse. 1.2 costs about twice 1.1 at 720p; it can insert a cut of its own, so ask for one
 continuous shot; length is a 3-15 s slider. Untested on 1.2: start+end frame, cast Characters, "Do not X" phrasing.
 Record: `docs/google-flow/2026-11-09-omni-1-2-sweep.md`; re-test with `scripts/flow-tests/model-ab.mts`.
+
+## 2026-12-02: `flow_queue` stills can come back as another job's file, or another story's video
+Camping ending mood board r1 (36 edits, 8 tabs, run `20261202-153844-camping-ulpo`): 5 of 72 "stills" were 8-second
+MP4s saved as `.png` (one a Karen office clip, so a helper tab harvested a tile that was not its own), and one still
+was another job's picture saved under the wrong key (an E10 newspaper grab filed as E12a). The run reported all 36
+done. **After every queue run:** check each file's real type (`file -b`), look at a contact sheet against each job's
+prompt, move wrong ones to `raw/_wrong/` with their recipe cards, and re-file a misfiled still with a corrected card.
+Cause not found yet (a guess: tiles from other runs left in the helper projects' grids).
 
 ## Check every Flow output by content, never by the return value [flow-late-tile-shifts-batch]
 

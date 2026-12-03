@@ -1,0 +1,22 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E12d-fix-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Readable letter emblem visible on beanie.",
+    "where": "top-right quarter",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   },
+   {
+    "id": "famous-face",
+    "fail": true,
+    "evidence": "Crouched man strongly resembles actor Jason Bateman.",
+    "where": "top-left quarter",
+    "fix": "make a big portrait of the character first and attach it; never name the real person; regenerate"
+   }
+  ]
+ }
+}

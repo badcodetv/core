@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/chant-crowd-a2.wav",
+ "made": "2026-12-02T20:22:16+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "Scum! Scum! Scum!",
+ "inputs": {
+  "profile": "Accent: British, a young man from Manchester.\nStyle: one voice in an angry protest crowd at dusk, SCREAMING across a police barrier at the other side, full lungs, raw and furious, every word hit hard. Not performing; really shouting.\nPace: fast and punchy.\n",
+  "profile_file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/chant-crowd-a2.note"
+ },
+ "settings": {
+  "voice": "Fenrir",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "director's note"
+ }
+}

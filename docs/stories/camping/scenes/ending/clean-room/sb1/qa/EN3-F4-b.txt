@@ -1,0 +1,2 @@
+FAIL  EN3-F4-b.png  (gemini-3.5-flash)
+   ✗ famous-face: Strong likeness to actor Jason Bateman. [center, man sitting in tent] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate

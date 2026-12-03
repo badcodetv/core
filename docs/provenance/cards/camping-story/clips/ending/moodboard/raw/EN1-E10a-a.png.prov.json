@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E10a-a.png",
+ "made": "2026-12-02T15:49:27.465Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Grey weekday morning on a wet central London street of brick and stone shopfronts. The man from the first reference image runs along the pavement straight toward camera, half-dressed: an expensive navy overcoat thrown open over an untucked, half-buttoned white shirt, grey pyjama trousers, unlaced white leather trainers with bare ankles, hair unbrushed, stubble. Long lens from low on the pavement, so the street compresses behind him: a red double-decker bus on the left side of the road, black cabs, commuters in dark coats turning to look. Ahead of him at frame right, soft, a corner newsagent with a wire rack of folded newspapers outside its door. His face is set and breathless, the effort small and real. Puddles, wet kerbs, flat overcast sky. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. Candid street-photography feel. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E10 the date: street, running",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "0141d104-db97-4831-8f29-6be65f4bb6ca"
+}

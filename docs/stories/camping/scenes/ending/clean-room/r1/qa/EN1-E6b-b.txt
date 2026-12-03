@@ -1,0 +1,2 @@
+FAIL  EN1-E6b-b.png  (gemini-3.5-flash)
+   ✗ text: Text-like markings and numbers visible on background structure and burning paper. [top-right background sign and fire barrel] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

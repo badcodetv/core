@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r3/stills/s10b-tent-sit-a.png",
+ "made": "2026-12-01T19:21:58.983Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A documentary press photograph on 35mm film: natural grain visible in the shadows, muted cool colour, deep black shadows, no colour grading push.\n\nScene: the same tent, fire, standing silhouette and seated man as the reference image. He has only just woken. His face is slack and heavy with sleep, his eyelids half lowered against the firelight, his mouth closed, his forehead smooth; he is looking down past the fire at the ground outside, working out where he is. One hand rests in the blanket, the other rubs the back of his neck. The floor holds only blankets.\n\nCamera: the same position as the reference.\n\nLighting: the fire the only warm light, deep black shadows.\n\nConstraints: he is calm and puzzled, not frightened, not staring.\n\nDetails: real skin texture, visible pores, stubble and uneven tone, fine natural grain, ordinary and unstyled.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r2 at7439: classic AI overly emotional face; less wide-eyed, caught-in-headlights",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/picked/s10-tent-sit.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/picked/s10-tent-sit.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "dcf91aa2-c03e-4b9b-ae41-761317b2af08"
+}

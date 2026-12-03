@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/r1/voices/blue-lefty-scum.wav",
+ "made": "2026-12-02T20:30:54+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "ffmpeg",
+ "tool": "scripts/bank-robbery/animatic-r2.py",
+ "parent": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/blue-lefty-scum.wav",
+ "why": "animatic take, silence trimmed and megaphone filter"
+}

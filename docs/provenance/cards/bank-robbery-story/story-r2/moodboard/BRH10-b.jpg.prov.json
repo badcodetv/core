@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH10-b.jpg",
+ "made": "2026-12-02T19:40:17.944Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Early morning on an English high street, a long 85mm lens from across the road, a black bollard soft in the foreground right. A stone bank with columns; down its front steps walk four men in black suits, side by side and in step, each in a scuffed full-face motorcycle helmet of one flat matt colour, dark visor down, gloves to match: pink, red, blue, black-and-white check. Each holds one zipped black holdall, bulging and heavy. The bank's doors are open behind them on darkness. Cold blue shadow on the street, warm low sun catching the top of the steps and the four helmets, the brightest thing in frame. A street sweeper's cart and a few torn placards on the pavement from the night before. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Draft 6 still 10: the walk down the bank steps after the card 'One successful bank robbery later'",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "7237fa84-6e8d-49f1-99a8-81f04a8fb8cf"
+}

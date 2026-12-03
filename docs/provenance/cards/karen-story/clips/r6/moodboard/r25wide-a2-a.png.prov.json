@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r25wide-a2-a.png",
+ "made": "2026-12-03T10:55:25.046Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Present day, night. A real astronaut's handheld photograph from the space station window, slightly soft and noisy, looking down at a slant over the eastern United States: the orange web of city lights, rivers and highways, the black ocean at the coast. Far apart, three small fires, each a hot orange point with a faint thin grey smear of smoke drifting the same way in the wind, barely visible at this height: data center campuses burning. The thin blue line of the atmosphere along the top. No text, no labels.",
+ "model": "Nano Banana Pro",
+ "why": "Kai r24 at10748: QA pass 2 (CGI smoke)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "c49d0217-973b-45c1-af43-70a63e2e3a11"
+}

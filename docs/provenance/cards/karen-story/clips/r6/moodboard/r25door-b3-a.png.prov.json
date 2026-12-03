@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r25door-b3-a.png",
+ "made": "2026-12-03T11:01:08.265Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "STYLE LOCK (keep identical every time):\n\nCapture look only (NOT time period): cinestyle 800+, grainy, super 8, vintage, polaroid, vibrant colours — apply only as film-emulation texture/color, while the depicted world remains present-day.\n\nPresent-day constraint: modern clothing, modern vehicles, modern architecture, contemporary street design and signage; no retro/period props or era-specific styling.\n\nTexture: visible film grain, slight gate-weave/micro-jitter feel, occasional dust/specks, gentle halation around bright highlights.\n\nColor: punchy, vibrant palette with warm skin tones; mild film-like color cast; deep but soft blacks (not HDR).\n\nOptics: slightly soft edges, mild vignetting, shallow-to-moderate depth of field; highlights bloom subtly (not foggy).\n\nExposure: preserve highlight detail; avoid crushed shadows; keep the main subject readable.\n\nOutput: high detail, natural imperfections, candid snapshot energy.\n\nExclusions: no added text, no logos, no watermark, no AI \"hyper-sharp HDR\" look, no historical setting/era shift.\n\nPresent day, a bright morning, a low close shot through an open front doorway of an American suburban house, the camera at waist height just inside the door. On the doorstep, an internet installer in a plain navy polo shirt with a blue lanyard holds out a plain white cardboard box with no printing on it in both hands at waist height; the frame shows his torso, arms and the box, cropped at the collar. Behind him, soft and out of focus, a plain white van at the kerb and a leafy street in sunshine.",
+ "model": "Nano Banana Pro",
+ "why": "Kai r24 notes: the installer at the door; QA pass 3 (pass 2 lost his head)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "79d5c1c3-75e6-420c-bba8-4534eab435d9"
+}

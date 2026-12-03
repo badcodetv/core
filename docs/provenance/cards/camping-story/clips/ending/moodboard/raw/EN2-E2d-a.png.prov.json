@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E2d-a.png",
+ "made": "2026-12-02T16:21:40.351Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the first reference image as it is: the same tent interior, the same man sitting up in the bedding with one hand in his hair, the same camera and light. Add the man from the second reference image, in his beanie, stained hoodie and camo trousers, standing just outside the open tent door at the left edge of the frame in the rain, half in shot, cut by the frame edge at the shoulder, bent slightly to look in, one hand on the tent pole, firelight from the barrel on his side. He watches the man inside, unimpressed. Same documentary 35mm film look, real skin, small underplayed expressions. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai's E2 note: 'Bob should be in the scene', a continuation of the previous shot",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN1-E2a-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E2a-b.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "ea903a75-fea3-4d46-ae75-c3c541cacba7"
+}

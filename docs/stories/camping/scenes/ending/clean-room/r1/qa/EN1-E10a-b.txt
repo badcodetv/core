@@ -1,0 +1,4 @@
+FAIL  EN1-E10a-b.png  (gemini-3.5-flash)
+   ✗ text: Bus displays readable number '55'. [zoomed top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ diversity: All clearly visible faces present as Caucasian. [whole frame] → fix: describe the nearest faces one by one with heritage; give the crowd a stated mix
+   ✗ crowd-diversity: Visible background figures lack racial mix. [whole frame] → fix: name a mixed London crowd (Black, South Asian, East Asian and white faces, all ages); re-roll

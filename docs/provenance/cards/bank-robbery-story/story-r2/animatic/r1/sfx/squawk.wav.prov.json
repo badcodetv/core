@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/r1/sfx/squawk.wav",
+ "made": "2026-12-02T20:30:52+00:00",
+ "by": "claude",
+ "kind": "sfx",
+ "engine": "ffmpeg",
+ "tool": "scripts/bank-robbery/animatic-r2.py",
+ "why": "animatic rough sound: squawk"
+}

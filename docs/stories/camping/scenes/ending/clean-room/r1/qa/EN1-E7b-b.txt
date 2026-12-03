@@ -1,0 +1,3 @@
+FAIL  EN1-E7b-b.png  (gemini-3.5-flash)
+   ✗ text: Clear readable text 'Waitrose' on background building. [top-right background] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Real supermarket brand name 'Waitrose' is visible. [top-right background] → fix: describe it as plain and invented; re-roll

@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12s-a.png",
+ "made": "2026-12-02T19:45:30.550Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "In this aerial car park photograph, the black SUV has been reversed neatly into the bay beside the tent, the same way the rows of cars on the right are parked. Seen from above, its roof is a rectangle lying inside the painted rectangle of the bay, edges parallel with the bay lines, which run diagonally up toward the right of the frame. Its tail lights glow red at the bay's open end near the lower left. Every other part of the photograph is unchanged: viewpoint, shop front, trolley shelter, tent, parked cars, rain-wet ground and soft grey light.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, E12 note: same r3 shot, parked properly in a bay (second phrasing).",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-park-diagonal.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-park-diagonal.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "e9159f43-21cf-4ceb-af1f-08fbfb59f60b"
+}

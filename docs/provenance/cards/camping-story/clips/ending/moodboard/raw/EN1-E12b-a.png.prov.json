@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E12b-a.png",
+ "made": "2026-12-02T15:48:55.088Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the car park, the black SUV and the blue and grey dome tent from the first reference image as the place and layout: wet tarmac, white bay lines, grey mist. Camera low at crouching height, side-on from the lane, medium-wide. The SUV sits in the left bay, its right-hand driver's door left open toward the tent. The man from the second reference image, groomed, in a dark wool overcoat and dark jeans, is crouched on his heels at the tent's open door, forearms on his knees, coat hem touching the wet ground. The man from the third reference image sits just inside the doorway on a blanket, knees up, his face at the same height. A metre apart, mid-conversation: the crouching man leans in a little, speaking quietly; the seated man looks straight at him, still, brow slightly drawn, not yet answering. Underplayed faces, real skin, stubble, rain on shoulders, both reflected in the wet tarmac. Flat grey daylight. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E12 come and live with me: side-on, level at the door",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-two-bays.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-two-bays.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "6874ed0c-97dc-498f-b8f1-79c5c99f25f5"
+}

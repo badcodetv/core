@@ -65,5 +65,41 @@
   "decided": [
    "I trust you to animate these stills nicely. So let's just jump straight into a final version."
   ]
+ },
+ {
+  "at": "2026-12-01T19:59:08+00:00",
+  "stage": "timeline",
+  "round": 4,
+  "url": "http://localhost:8765/t/camping/story/",
+  "what": "cut r3: Kai's 28 notes on r2 (cut-notes-r2.json): 10 new shots (12 clips came back: d1 and d2 re-rolled; m4 and d3 refused by Flow, re-made from new stills), 5 lines re-recorded, levels matched, Jack's blink and reversed eye restored, clip sound off except named effects",
+  "rebuild": "python3 scripts/camping/story-cut-r3.py",
+  "decided": [
+   "Let's get everything cut in as I've said here, and then we can work on the ending."
+  ]
+ },
+ {
+  "at": "2026-12-02T14:03:27+00:00",
+  "stage": "timeline",
+  "round": 4,
+  "what": "cut r3 rebuilt in place with Flow's 1080p upscale of the 10 new 720p clips (timing unchanged); timeline page now shows earlier rounds' notes with answers",
+  "decided": [
+   "Kai 2026-12-02: if there are videos in 720p that we could upscale, please can we do that"
+  ]
+ },
+ {
+  "at": "2026-12-02T14:46:04+00:00",
+  "stage": "picks",
+  "round": 1,
+  "url": "http://localhost:8765/p/camping/story/refs-picks/",
+  "what": "real photos of the City of London for the opening shot (Kai r3 note at113), local page",
+  "rebuild": "python3 scripts/scene/build-picks.py docs/stories/camping/scenes/story/refs-picks.json <out.html>"
+ },
+ {
+  "at": "2026-12-03T10:38:20+00:00",
+  "stage": "picks",
+  "round": 2,
+  "url": "http://localhost:8765/p/camping/story/refs-picks/",
+  "what": "narrower Unsplash search for the 2008 City opening (Tower 42, Bishopsgate, Gherkin street views); 18 off-topic photos dropped",
+  "rebuild": "python3 scripts/scene/build-picks.py docs/stories/camping/scenes/story/refs-picks.json <out.html>"
  }
 ]

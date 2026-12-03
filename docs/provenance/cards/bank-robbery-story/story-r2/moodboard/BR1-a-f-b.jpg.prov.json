@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BR1-a-f-b.jpg",
+ "made": "2026-12-02T15:38:28.672Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the first image, change only two things. The ski masks: every mask is the same design as the masks in the second image, one wide opening across the eyes and the knit closed over the nose and mouth, each keeping its own colour or check. The blackboard: chalk lines and arrows only, no numbers or letters. Keep everything else exactly as it is. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA: chalk numbers on the board; masks to match the reference (one eye opening, knit closed over the mouth)",
+ "parent": "/home/kai/.cache/br2-refs/BR1-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BR1-a.jpg",
+   "/home/kai/.cache/br2-refs/mask-ref.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "83ed4c99-b494-4d5d-8daa-03e9b61aff00"
+}

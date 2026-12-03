@@ -1,0 +1,250 @@
+{
+ "acts": [
+  {
+   "id": "tent",
+   "title": "2031: the tent"
+  },
+  {
+   "id": "barrel",
+   "title": "The barrel"
+  },
+  {
+   "id": "sleep",
+   "title": "Sleep, and wake"
+  },
+  {
+   "id": "back",
+   "title": "Back in 2026"
+  },
+  {
+   "id": "credits",
+   "title": "Credits"
+  }
+ ],
+ "frames": [
+  {
+   "n": 1,
+   "act": "tent",
+   "title": "The shadow on the tent",
+   "stills": [
+    "EN3-F1-b"
+   ],
+   "status": "new",
+   "move": "The shadow of a man falls across the tent; Tarquin inside.",
+   "flag": "The fire bin is gone, per your note. The cut has this as a clip, so it gets animated again from this still."
+  },
+  {
+   "n": 2,
+   "act": "tent",
+   "title": "Who is that?",
+   "stills": [
+    "EN3-F2-a",
+    "EN3-F2-b"
+   ],
+   "status": "new",
+   "line": "Bob: \"Oi, what are you doing in my tent?\"",
+   "move": "From inside the tent: a black silhouette at the door, backlit by the fire in the bin."
+  },
+  {
+   "n": 3,
+   "act": "tent",
+   "title": "Lost",
+   "stills": [
+    "EN3-F3-a",
+    "EN3-F3-b"
+   ],
+   "status": "new",
+   "line": "Tarquin: \"I've got no fucking idea where I am.\"",
+   "move": "Hand in his hair, looking round.",
+   "flag": "Your round 1 pick, with the bin and fire gone."
+  },
+  {
+   "n": 4,
+   "act": "tent",
+   "title": "What year",
+   "stills": [
+    "EN3-F4-a"
+   ],
+   "status": "new",
+   "line": "Bob: \"Hang on, what year do you think it is?\" · Tarquin: \"2026, of course.\"",
+   "move": "Over Bob's shoulder onto Tarquin.",
+   "flag": "Bin and fire gone; Tarquin's face matched to his character sheet. Bob's face still unseen."
+  },
+  {
+   "n": 5,
+   "act": "tent",
+   "title": "2031",
+   "stills": [
+    "EN1-E4a-b"
+   ],
+   "status": "new",
+   "line": "Bob: \"Mate, it's 2031. You're the third one we've had this week.\" · Tarquin: \"What do you mean?\"",
+   "move": "Hold on the close-up as it lands."
+  },
+  {
+   "n": 6,
+   "act": "barrel",
+   "title": "Look at this",
+   "stills": [
+    "EN3-F7-a",
+    "EN3-F7-b"
+   ],
+   "status": "new",
+   "line": "Bob: \"Look, come here, look at this.\"",
+   "move": "The two men big in frame at the barrel, cut at the neck: no faces yet.",
+   "flag": "Their hands rest on the rim of a burning barrel; in the clip have them lean in without touching."
+  },
+  {
+   "n": 7,
+   "act": "barrel",
+   "title": "The burning newspaper",
+   "stills": [
+    "NOW-E6"
+   ],
+   "status": "have",
+   "move": "Kept from the cut: \"Britain's last worker replaced by AI\" burns."
+  },
+  {
+   "n": 8,
+   "act": "barrel",
+   "title": "The friendship bridge",
+   "stills": [
+    "EN1-E7d-b"
+   ],
+   "status": "new",
+   "move": "One shot, held: the two men by the fire (your pick over nights 2 and 3).",
+   "flag": "A tiny printed mark (scanner flag); blur it if it shows."
+  },
+  {
+   "n": 9,
+   "act": "barrel",
+   "title": "Have my tent",
+   "stills": [
+    "EN1-E8c-a"
+   ],
+   "status": "new",
+   "line": "Tarquin: so tired, can he sleep? · Bob: \"Course, mate, I've got space in other tents. Have mine.\"",
+   "move": "Close two-shot, shoulder to shoulder."
+  },
+  {
+   "n": 10,
+   "act": "sleep",
+   "title": "Into Bob's tent",
+   "stills": [
+    "EN3-F12b-a",
+    "EN3-F12b-b"
+   ],
+   "status": "new",
+   "move": "Tarquin crawls into Bob's tent, exhausted."
+  },
+  {
+   "n": 11,
+   "act": "sleep",
+   "title": "Eyes close",
+   "stills": [
+    "NOW-eyes"
+   ],
+   "status": "edit",
+   "move": "The same eye close-up as when he first woke in the tent (r3 3:27), played backwards so the eye closes."
+  },
+  {
+   "n": 12,
+   "act": "sleep",
+   "title": "Eyes open: the window",
+   "stills": [
+    "EN3-F13a-a",
+    "EN3-F13a-b"
+   ],
+   "status": "new",
+   "move": "We are Tarquin: eyes open on the penthouse window, soft then sharp (blink and blur done in the edit).",
+   "flag": "Tower Bridge kept on purpose (your pick, it says London)."
+  },
+  {
+   "n": 13,
+   "act": "back",
+   "title": "Back in the penthouse",
+   "stills": [
+    "EN1-E9b-b"
+   ],
+   "status": "new",
+   "line": "Tarquin: \"What the fuck?\"",
+   "move": "Cut to third person: him in the bed by the window."
+  },
+  {
+   "n": 14,
+   "act": "back",
+   "title": "Out to the street",
+   "stills": [
+    "EN1-E10b-fix-a"
+   ],
+   "status": "new",
+   "move": "He grabs the first newspaper he sees.",
+   "flag": "The Underground sign is kept on purpose."
+  },
+  {
+   "n": 15,
+   "act": "back",
+   "title": "The date",
+   "stills": [
+    "EN3-F15-a",
+    "EN3-F15-b"
+   ],
+   "status": "new",
+   "line": "Tarquin: \"I'm back.\"",
+   "move": "Over his shoulder onto the paper. The masthead and \"15 December 2026\" are set in the edit, small, where a real paper prints its date.",
+   "flag": "The page is left blank on purpose, so the edit puts on a real-looking front page."
+  },
+  {
+   "n": 16,
+   "act": "back",
+   "title": "He quits",
+   "stills": [
+    "EN1-E11a-b"
+   ],
+   "status": "new",
+   "move": "The empty desk high over London: his lanyard and phone left behind."
+  },
+  {
+   "n": 17,
+   "act": "back",
+   "title": "Parked properly",
+   "stills": [
+    "EN3-E12w-a"
+   ],
+   "status": "new",
+   "move": "The same high shot of Waitrose as the r3 cut: this time he parks square in the bay, a bay away from the tent.",
+   "line": "Callback to \"Parking in the only way he knows how.\" Words: Kai and Jack.",
+   "flag": "The Waitrose sign is kept on purpose."
+  },
+  {
+   "n": 18,
+   "act": "back",
+   "title": "The hug",
+   "stills": [
+    "EN3-F18-a"
+   ],
+   "status": "new",
+   "move": "Tarquin gives Bob a hug. That's all."
+  },
+  {
+   "n": 19,
+   "act": "back",
+   "title": "BAD C0DE",
+   "stills": [
+    "NOW-E12"
+   ],
+   "status": "have",
+   "move": "Kept from the cut: the plate, and we're out."
+  },
+  {
+   "n": 20,
+   "act": "credits",
+   "title": "Credits",
+   "stills": [],
+   "status": "edit",
+   "line": "On screen: \"Nobody is safe from their job. Get real.\" (Kai's gist; the exact words are his)",
+   "move": "Text on black, made in the edit.",
+   "flag": "You said \"cut to bad code car... and it's done\": cut this frame if the plate is the end."
+  }
+ ]
+}

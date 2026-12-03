@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r25wide-a-b.png",
+ "made": "2026-12-03T10:43:39.682Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Present day, night. A photograph taken from very high altitude, about forty kilometres up, looking down at a slant over a wide stretch of the eastern United States: the orange web of city lights, the dark ribbons of rivers and highways, the coast and black ocean at the edge. Far apart across this landscape, three separate fires burn, each a bright orange bloom with a long grey smoke plume trailing in the same wind: each one is a data center campus on fire. The rest of the land is calm and ordinary. Photoreal, clean, no grain, the thin blue line of the atmosphere along the top of the frame. No text, no labels, no map graphics.",
+ "model": "Nano Banana Pro",
+ "why": "Kai r24 at10748: a zoomed-out last fire shot, two or three data centres burning, 'this is happening everywhere'",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "8c8a54f5-a3e6-4d57-8219-ab509174d99b"
+}

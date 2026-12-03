@@ -1,0 +1,22 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12q-b.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Readable text 'Waitrose' on building exterior and vehicle license plates.",
+    "where": "top-left quarter",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   },
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "Prominent real-world commercial brand logo 'Waitrose' displayed on store building.",
+    "where": "top-left quarter",
+    "fix": "describe it as plain and invented; re-roll"
+   }
+  ]
+ }
+}

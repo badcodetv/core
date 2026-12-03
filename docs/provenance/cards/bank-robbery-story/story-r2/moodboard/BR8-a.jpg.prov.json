@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BR8-a.jpg",
+ "made": "2026-12-02T15:28:44.990Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "16:9 still, camera resting on the cold paving slabs of a small English high street, 24mm wide lens, a black cast-iron bollard dark and soft at the left edge. Four men in black suits stand in a row with their backs to us, facing an estate agent's window: a pink knitted ski mask and pink gloves on the man in a long black overcoat, red mask and red gloves, blue mask and blue gloves, a small black-and-white check mask with matching gloves, each mask tucked into a white collar. A bunch of brass house keys hangs from every gloved hand. The window is rows of backlit panels holding blank white cards with photographs of terraced houses. Low golden winter sun from behind the camera is the brightest light, laying their long shadows up the glass; cool white light from the panels edges their heads. Racing-green shopfront, blank fascia, frost on the sill. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: look test before animating, especially the ski masks",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "513d861f-5cfc-45d7-b544-2e67896a2f7a"
+}

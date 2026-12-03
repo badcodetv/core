@@ -1,0 +1,4 @@
+FAIL  EN1-E8b-a.png  (gemini-3.5-flash)
+   ✗ anatomy: Left character's pointing hand has distorted, elongated fingers. [Center-left foreground] → fix: re-roll; if one small figure, crop or blur it
+   ✗ text: Readable 'Waitrose' sign on top background building. [Top-right quadrant] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Features real-world supermarket brand 'Waitrose'. [Top-right quadrant] → fix: describe it as plain and invented; re-roll

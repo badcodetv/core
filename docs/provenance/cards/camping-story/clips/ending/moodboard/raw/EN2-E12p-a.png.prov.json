@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12p-a.png",
+ "made": "2026-12-02T19:42:37.868Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the black SUV. It now sits neatly parked inside a single marked bay, squarely between two white painted lines, its sides parallel to the lines and its rear facing the camera, wheels fully inside the bay, the bay directly to the left of the tent. Keep everything else exactly the same: the same high camera angle, the Waitrose shopfront, the trolley shelter, the blue and grey tent, the rows of parked cars, the wet tarmac and the grey evening light.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, E12 note: the same high shot of Waitrose with the tent, but this time the black car is parked properly in a bay.",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-park-diagonal.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-park-diagonal.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "478cfab7-9f51-4824-8f29-20875416951b"
+}

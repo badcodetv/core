@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/timing/n07-brisk.wav",
+ "made": "2026-12-02T20:12:20+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "Barry built half this town. He rents a room in it.",
+ "inputs": {
+  "profile": "Accent: British (London, working class, an ordinary bloke from Walthamstow in east London; everyday, not posh, not stagey cockney).\nStyle: deadpan and completely straight. A middle-aged man stating plain facts. Flat, dry, matter-of-fact, never amused, never performs or signals a joke, no smile in the voice.\nPace: brisk and even, clear articulation, short pauses.\n",
+  "profile_file": "docs/stories/bank-robbery/scenes/story/restructure-r1/timing/note-brisk.txt"
+ },
+ "settings": {
+  "voice": "Sadaltager",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "director's note"
+ }
+}

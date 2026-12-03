@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/timing/n03-slow.wav",
+ "made": "2026-12-02T20:12:16+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "Mr Red. Mr Blue.",
+ "inputs": {
+  "profile": "Accent: British (London, working class, an ordinary bloke from Walthamstow in east London; everyday, not posh, not stagey cockney).\nStyle: deadpan and completely straight. A middle-aged man stating plain facts. Flat, dry, matter-of-fact, never amused, never performs or signals a joke, no smile in the voice.\nPace: unhurried and even, clear articulation, a full pause between sentences.\n",
+  "profile_file": "docs/stories/bank-robbery/scenes/story/restructure-r1/timing/note-slow.txt"
+ },
+ "settings": {
+  "voice": "Sadaltager",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "director's note"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-fireoff-r23fireoff.mp4",
+ "made": "2026-12-02T19:46:47+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move, handheld from the riverside railing, slight sway. Night. Across the river the dark data centre keeps burning along its roof; heavy black smoke rolls up and drifts slowly left, lit orange from below, and the fire's reflection shimmers on the black water. The last small lights at the base of the building flicker and go out. The three people at the railing stand still, watching. Nothing explodes. Sound: a distant roar of fire, water lapping, a siren far off. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r23fireoff.jpg",
+ "why": "Kai r22 at10735: 'and then finally, Sean goes offline', with one more burning data centre",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r23fireoff.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "fireoff",
+  "frame": 33,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-02T19:44:52.242Z"
+ }
+}

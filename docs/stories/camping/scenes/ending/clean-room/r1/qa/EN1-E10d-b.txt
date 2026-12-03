@@ -1,0 +1,2 @@
+FAIL  EN1-E10d-b.png  (gemini-3.5-flash)
+   ✗ text: Readable text including 'THE GLEAT PIRESS' and '15 December 2026'. [top and middle of newspaper] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

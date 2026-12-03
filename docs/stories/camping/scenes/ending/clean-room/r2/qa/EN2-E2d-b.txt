@@ -1,0 +1,2 @@
+FAIL  EN2-E2d-b.png  (gemini-3.5-flash)
+   ✗ famous-face: Clear likeness of actor Ewan McGregor. [center of frame] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate

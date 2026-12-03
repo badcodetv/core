@@ -1,0 +1,3 @@
+FAIL  EN1-E11c-b.png  (gemini-3.5-flash)
+   ✗ diversity: All visible faces belong to a single ethnic demographic. [top-left quarter] → fix: describe the nearest faces one by one with heritage; give the crowd a stated mix
+   ✗ crowd-diversity: Visible crowd members lack ethnic diversity. [whole frame] → fix: name a mixed London crowd (Black, South Asian, East Asian and white faces, all ages); re-roll

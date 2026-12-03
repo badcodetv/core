@@ -1,0 +1,4 @@
+FAIL  EN2-E12t-b.png  (gemini-3.5-flash)
+   ✗ text: Readable brand text 'Waitrose' on building fascia [top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Real supermarket brand name 'Waitrose' displayed [top-left quarter] → fix: describe it as plain and invented; re-roll
+   ✗ staging: Black SUV parked misaligned across bay lines instead of parallel inside bay [bottom-right quarter] → fix: stage the space in words: where everything is and which way it faces; regenerate, never edit a layout

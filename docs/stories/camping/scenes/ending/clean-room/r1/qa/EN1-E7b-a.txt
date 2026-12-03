@@ -1,0 +1,3 @@
+FAIL  EN1-E7b-a.png  (gemini-3.5-flash)
+   ✗ text: Clear, readable text reading 'Waitrose' is present on the building facade. [top right background shopfront] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Features prominent 'Waitrose' supermarket brand name. [top right background storefront] → fix: describe it as plain and invented; re-roll

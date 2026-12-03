@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BR6-a.jpg",
+ "made": "2026-12-02T15:28:03.653Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Night in an old English bank strongroom, played straight like a serious crime film, 16:9. Camera on the concrete floor at the back of the vault, under the lowest shelf, 24mm lens looking out at the open doorway; that shelf's dark edge blurs across the left of frame. Grey-green steel shelving rises floor to ceiling on three walls, every shelf bare and dusty. The thick round steel vault door stands open. In the doorway, two ordinary men in black suits, white shirts, thin black ties, cheap knitted ski masks tucked into collars, one wide slot across the eyes: one pink with pink gloves, long black overcoat, short crowbar; one in small black-and-white check with matching gloves. Their raised torches cast warm amber beams across the bare shelves, the brightest thing in the picture. A cold blue-white corridor tube behind them throws their long shadows towards us. Holdalls at their feet. Strongroom green, brass, mask pink. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: look test before animating, especially the ski masks",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "0668e72c-028a-49ea-8cd5-dea57d6386c8"
+}

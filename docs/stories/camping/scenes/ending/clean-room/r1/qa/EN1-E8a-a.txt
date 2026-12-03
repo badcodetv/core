@@ -1,0 +1,2 @@
+FAIL  EN1-E8a-a.png  (gemini-3.5-flash)
+   ✗ text: EPAL pallet stamp mark visible on the wooden pallet block. [zoomed bottom-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

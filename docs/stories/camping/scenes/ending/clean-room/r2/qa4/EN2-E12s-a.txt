@@ -1,0 +1,4 @@
+FAIL  EN2-E12s-a.png  (gemini-3.5-flash)
+   ✗ text: Readable 'Waitrose' store signage and vehicle license plates visible. [top-left and center-bottom] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Prominent real-world Waitrose store branding. [top-left quarter] → fix: describe it as plain and invented; re-roll
+   ✗ staging: SUV positioned diagonally across painted bay markings rather than aligned properly. [center and bottom-right quarter] → fix: stage the space in words: where everything is and which way it faces; regenerate, never edit a layout

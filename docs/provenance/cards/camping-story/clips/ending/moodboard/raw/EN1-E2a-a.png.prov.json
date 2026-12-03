@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E2a-a.png",
+ "made": "2026-12-02T15:41:44.942Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the place, the tent interior and the light, with the camera moved closer, just outside the open door at sitting height. The man from the second reference image, wearing a dark jacket over a grey hoodie, sits up in the tangled blankets and sleeping bag, framed from the waist up, one hand pushing back his hair. He looks out past the camera toward the door with mild surprise and plain bafflement: brows slightly raised, mouth a little open as if about to ask something, shoulders relaxed. Warm barrel firelight from frame left falls across one side of him; the tent walls behind are cold grey-blue. Rain drips from the door edge in the foreground. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E2 lost: outside the door, medium close on Tarquin",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-tent-sit.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-tent-sit.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "816de1a9-8184-4363-8f1f-c5f1f1c0ecb6"
+}

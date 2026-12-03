@@ -38,10 +38,10 @@
   },
   {
    "id": "reference",
-   "q": "If a REFERENCE image was given, does the matching subject (place, character, product) match it?",
-   "fail_if": "a clearly different design",
+   "q": "If a REFERENCE image was given, does the matching subject (place, character, product) match it, with the place's fixed landmarks (a subway entrance, railings) still there?",
+   "fail_if": "a clearly different design, a different person, or a landmark gone",
    "fix": "attach the reference and describe its key features; re-roll",
-   "source": "generic"
+   "source": "generic; 'the subway's gone away', 'the Karen does not look like our Karen'"
   },
   {
    "id": "real-brand",
@@ -76,7 +76,7 @@
    "q": "Is any person or object the wrong size for its depth or next to the others (a giant, a tiny prop, comically large keys)?",
    "fail_if": "anything clearly out of scale",
    "fix": "state sizes against each other in the prompt; regenerate",
-   "source": "'Maggie is about twice as big as she should be', 'the guy in the middle is a giant', 'the keys are comically large'"
+   "source": "'Maggie is about twice as big as she should be', 'the guy in the middle is a giant', 'the keys are comically large', 'the president looks like he's twice as tall as he should be'"
   },
   {
    "id": "perspective",
@@ -217,6 +217,13 @@
    "fail_if": "a clear mismatch (needs --prompt)",
    "fix": "name the expression and the reason for it; regenerate",
    "source": "'the old woman shouldn't be so happy', 'it looks like she willfully throws it'"
+  },
+  {
+   "id": "overacted",
+   "q": "Does a face carry the classic AI over-emotional look: eyes stretched wide, brows high, mouth agape, tearful or theatrically distraught, where a real person would show a small expression?",
+   "fail_if": "any overacted, movie-trailer face",
+   "fix": "name a small, ordinary expression and its reason ('puzzled, frowning slightly'); real skin; regenerate",
+   "source": "Kai, Camping r2: 'classic AI, overly emotional face'; r3: 'still surprised, just not quite as surprised'"
   },
   {
    "id": "ai-look",
@@ -446,10 +453,10 @@
   },
   {
    "id": "reference",
-   "q": "If a REFERENCE (the start still or an earlier shot) was given, does the clip change the set, props, layout, light, a character's condition or their face from it (is it still the same person)?",
+   "q": "If a REFERENCE (the start still or an earlier shot) was given, does the clip change the set, its fixed landmarks (a subway entrance, railings), props, layout, light, a character's condition or their face from it (is it still the same person)?",
    "fail_if": "a continuity break",
    "fix": "attach the reference as the start frame; re-roll",
-   "source": "'this arrangement of chairs does not line up', 'we still have dirty Maddy', 'this does not look like our Karen'"
+   "source": "'this arrangement of chairs does not line up', 'we still have dirty Maddy', 'this does not look like our Karen', 'the subway's gone away'"
   },
   {
    "id": "end-jump",
@@ -520,6 +527,13 @@
    "fail_if": "a person gliding or walking backwards",
    "fix": "re-roll, naming the direction of travel",
    "source": "Kai 2026-12-01: 'He's walking backwards through the door here'"
+  },
+  {
+   "id": "overacted",
+   "q": "Does a face carry the classic AI over-emotional look: eyes stretched wide, brows high, mouth agape, tearful or theatrically distraught, where a real person would show a small expression?",
+   "fail_if": "any overacted, movie-trailer face",
+   "fix": "name a small, ordinary expression and its reason ('puzzled, frowning slightly'); real skin; regenerate",
+   "source": "Kai, Camping r2: 'classic AI, overly emotional face'; r3: 'still surprised, just not quite as surprised'"
   }
  ]
 }

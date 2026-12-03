@@ -1,0 +1,2 @@
+FAIL  EN3-F18-b.png  (gemini-3.5-flash)
+   ✗ famous-face: Man in dark coat strongly resembles actor Tom Cruise. [center top] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate

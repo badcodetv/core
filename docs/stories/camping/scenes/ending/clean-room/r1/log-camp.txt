@@ -1,0 +1,44 @@
+**TL;DR:** I wrote `out-camp.json` with all 18 prompts (3 options for each of the 6 camp scenes), but I couldn't run a check that the file is valid JSON (the data format the brief asks for) because the command needed your approval.
+
+**In plain terms:**
+- The brief asks for written instructions an image tool will use to edit stills for the film's 2031 camp scenes, set at night in the rain in a supermarket car park.
+- Each prompt says which reference pictures to use: one of our own frames for the place, plus the character sheets for Bob's and Tarquin's faces.
+- I did two web searches on how UK tent camps and fire barrels look. Neither turned up much, so the visual detail comes mostly from your reference frames.
+
+**The prompts, one line each:**
+- **E1-a** (Bob turns out to be the shadow): same view as the sitting-in-the-tent frame; Bob, wet, leans in at the door on the left with the barrel's fire behind him; Tarquin sits up inside.
+- **E1-b**: from low inside the tent; Bob's head and shoulders fill the door, lit from behind by the fire; Tarquin's knees soft in the foreground.
+- **E1-c**: side-on from the lane; Bob bends into the door in profile; Tarquin small inside; rows of dripping tents behind.
+- **E2-a** (Tarquin lost): medium close from the door; Tarquin pushes back his hair, mildly baffled, firelight from the left.
+- **E2-b**: tight close-up from inside; half his face lit by the fire, half cold; puzzled and calm.
+- **E2-c**: from the back corner of the tent; Tarquin, seen from behind, looks round the cramped tent; the barrel burns outside the door.
+- **E3-a** (what year): two-shot from outside; Bob crouched at the door asking; Tarquin listening inside.
+- **E3-b**: over Bob's soft, fire-rimmed shoulder onto Tarquin, frowning as he thinks.
+- **E3-c**: over Tarquin's shoulder from inside onto Bob crouched at the door, giving him a dry, level look, fire behind him.
+- **E4-a** (it's 2031): close-up of Tarquin going still as the news lands.
+- **E4-b**: Tarquin in profile looking down at his hands; Bob soft in the foreground, unbothered.
+- **E4-c**: wide from the lane; Bob walks back to the barrel; Tarquin sits frozen in the lit doorway.
+- **E6-a** (look at this): wide from across the lane; the two men either side of the barrel, looking down at burning newspaper.
+- **E6-b**: high angle down on the two men at the barrel, tents crowding round, long shadows on the wet tarmac.
+- **E6-c**: low from the barrel's rim, flames and paper soft up front; both faces lit from below.
+- **E8-a** (have my tent): days later; both sit on a crate and a pallet; Tarquin slumped; Bob thumbs toward the tent with a dry smile.
+- **E8-b**: wide at ground level across the camp; two small figures at their fire; Bob points Tarquin to the tent.
+- **E8-c**: close two-shot shoulder to shoulder; Bob nudges a drooping Tarquin and nods toward the tent.
+
+**State:**
+- ✅ **Read the files**: all 9 named files, including all 6 images.
+- ✅ **Web research**: done, but it added little.
+- ✅ **out-camp.json**: written, 18 entries, each well under 200 words, ending "Thanks.", with at most 3 references listed in the order the prompt names them.
+- 🟡 **JSON check**: not run. I wrote the file carefully, but a machine check hasn't confirmed it.
+- 🔴 **Leftover script**: an unused helper script is at `/tmp/campgen/make.py`, outside this folder. It never ran.
+
+**You decide:**
+- **Bob's tent colour**: the place frames show a pale tent, but `geometry.md` says blue and grey. I wrote blue and grey, as the layout notes say. If the frames should win, the tent colour in the prompts needs changing.
+- **Supermarket sign**: the wide camp frame has a readable shop sign. My prompts never ask for it, and the overhead prompts aim the camera down so it's out of shot. It could still be copied from the reference, so check E6-b and E8-b first.
+
+**Your move:**
+- ✅ Approve `python3 -I -m json.tool out-camp.json` to confirm the file is valid JSON.
+- 🧹 Delete `/tmp/campgen/` if you don't want the leftover script.
+
+Sources: [Big Issue on a London tent village](https://www.bigissue.com/news/housing/tent-village-london-strand-homeless-encampment), [Rise in rough sleepers living in tents](https://www.inkl.com/news/tented-britain-rise-in-rough-sleepers-taking-shelter-under-canvas)
+sealed-writer: wrote docs/stories/camping/scenes/ending/clean-room/r1/out-camp.json

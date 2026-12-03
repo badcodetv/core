@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BR5-b.jpg",
+ "made": "2026-12-02T15:28:06.032Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Dusk, a narrow alley down the side of an English bank, wet cobbles. Camera fixed high in the wall corner above a grey steel side door, looking down, 18mm, a drainpipe bracket blurred across the top right. Below, a man in a black suit, white shirt, thin black tie and long black overcoat, a plain pink knitted ski mask tucked into his collar, one wide eye opening, solid knit over nose and mouth, pink gloves, leans on a short crowbar jammed in the door's edge. At his shoulder, a suited man in a small black-and-white check knitted mask and matching gloves, carrying two plain black zipped holdalls. Warm tungsten light from a frosted pub window opposite, the brightest thing in frame, throws their shadows onto the door; a flickering green-white fluorescent tube washes the bricks. At the bright alley mouth, red and blue smoke drifts past one small police officer in a plain yellow hi-vis jacket, back to the alley. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: look test before animating, especially the ski masks",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "c9863995-e047-4107-9bfd-821df1eef444"
+}

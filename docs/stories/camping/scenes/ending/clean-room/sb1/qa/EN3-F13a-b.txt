@@ -1,0 +1,2 @@
+FAIL  EN3-F13a-b.png  (gemini-3.5-flash)
+   ✗ real-brand: Recognisable depiction of Tower Bridge in London. [background through window] → fix: describe it as plain and invented; re-roll

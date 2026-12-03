@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E10b-fix-b.png",
+ "made": "2026-12-02T16:05:00.208Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Medium-wide shot at a London Underground station entrance on a grey wet morning: tiled entrance, steps going down, a flow of commuters in dark coats and scarves. Beside the entrance stands a metal free-paper stand stacked with folded newspapers. The man from the first reference image, half-dressed in an open dark overcoat over a crumpled white shirt, pyjama trousers and bare-ankled trainers, has just reached it and is snatching the top paper with one hand, his body still leaning from the run, breath misting in the cold. Commuters step around him, one glancing sideways. Camera across the pavement at eye level from the kerb side, the blurred edge of a passing bus at frame left. Mastheads and printed pages are soft and indistinct. Wet paving, grey sky, cool neutral tones. The people around him are a mixed London crowd: Black, South Asian, East Asian and white faces, young and old. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. Unposed, observed from a distance. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA fix pass 1: crowd all one ethnicity",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "7c163ac9-e1e3-48c2-a6c9-15420cc1d33e"
+}

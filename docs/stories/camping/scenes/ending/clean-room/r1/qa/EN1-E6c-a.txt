@@ -1,0 +1,2 @@
+FAIL  EN1-E6c-a.png  (gemini-3.5-flash)
+   ✗ famous-face: Man on the right strongly resembles actor Dennis Quaid. [top-right quarter] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate

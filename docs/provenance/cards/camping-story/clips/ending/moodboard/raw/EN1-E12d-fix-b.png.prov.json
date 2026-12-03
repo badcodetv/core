@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E12d-fix-b.png",
+ "made": "2026-12-02T16:03:47.588Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Tight two-shot in profile, both heads at the same height, long lens from the lane in light rain. Frame left: the man from the first reference image, crouched, groomed, the collar of his dark wool overcoat turned up, rain beading in his hair; he has just finished speaking and waits, lips closed, eyes steady on the other man. Frame right: the man from the second reference image, sitting in the open doorway of the blue and grey dome tent in his worn beanie and stained hoodie; he has turned his face half away and looks down at his own hands, a small unsure breath, the start of something not yet a smile. Behind them, soft and out of focus, the black SUV's open driver's door and the wet tarmac with white bay lines from the third reference image, grey mist. Real skin, pores, stubble, cold-reddened knuckles. Flat grey daylight. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA fix pass 1: famous-face",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-two-bays.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "8d96d287-00b8-4f45-9555-2c06df69dbd2"
+}

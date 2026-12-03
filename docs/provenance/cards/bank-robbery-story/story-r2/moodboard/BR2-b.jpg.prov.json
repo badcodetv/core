@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BR2-b.jpg",
+ "made": "2026-12-02T15:27:44.050Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "16:9 still. Camera wedged high in a cobwebbed ceiling corner of a brick basement, 85mm lens looking steeply down onto a trestle table; a furred black water pipe blurs across the top edge. Mr Red and Mr Blue stand shoulder to shoulder in black suits, white shirts, thin black ties, cheap ribbed acrylic ski masks, flat red and flat blue, tucked into the collar, the knit fuzzy and pilled, one wide eye slot showing real eyes fixed on the biscuit. Mr Blue's blue glove offers half a custard cream, its fern stamp crisp; Mr Red's red glove hovers to take it. Two dented yellow megaphones lie between them. A bare bulb on a twisted flex hangs at upper right, blazing warm white, the brightest thing, throwing their shadows hard across the tabletop; a cold blue LED camping lantern on the floor rims their shoulders from below. Rust-orange brick. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: look test before animating, especially the ski masks",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "7aff7207-731f-4c3b-a934-f4b56c0a7b74"
+}

@@ -1,0 +1,5 @@
+FAIL  EN2-E12t-a.png  (gemini-3.5-flash)
+   ✗ text: Readable text 'Waitrose' on storefront and text on license plate. [top-left and bottom-right quarters] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Recognisable supermarket brand 'Waitrose' on building. [top-left quarter] → fix: describe it as plain and invented; re-roll
+   ✗ staging: SUV is angled across bay lines rather than parallel inside bay. [bottom-right quarter] → fix: stage the space in words: where everything is and which way it faces; regenerate, never edit a layout
+   ✗ missing: SUV failed placement requirement of being parallel within bay. [bottom-right quarter] → fix: name the missing person or prop early in the prompt; regenerate

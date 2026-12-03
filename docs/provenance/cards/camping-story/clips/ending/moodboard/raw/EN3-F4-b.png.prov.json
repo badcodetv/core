@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-F4-b.png",
+ "made": "2026-12-02T20:22:19.528Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the first image, keep the over-the-shoulder shot of the man in the beanie looking into the tent. The left edge of the frame becomes dark rainy night and the tent's grey fabric, lit only by the cool glow from inside the tent. The man sitting in the tent has the face of the man in the second image: same hair, jaw and eyes, still in the brown jacket among the blankets. Same camera and grade.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, storyboard frame 4: 'this shot is perfect... Tarquin doesn't quite look like him... remove the bin and the fire'.",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN1-E3b-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E3b-b.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "13daddba-b3ae-4add-b51d-01c62653420e"
+}

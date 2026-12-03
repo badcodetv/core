@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E7b-b.png",
+ "made": "2026-12-02T15:41:55.544Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the camp: rows of tents in painted parking bays, scattered fire barrels, wet tarmac, the supermarket shop front far behind with its green lettering soft and out of focus. Use the second reference image for Bob's blue and grey dome tent and the steel fire barrel just left of its door, and for the second man's dark jacket over a grey hoodie. Night, rain. Camera locked high on a low rooftop edge, looking down at about forty degrees, 16:9, Bob's bay filling the middle third of the frame. The man from the third reference image sits on a flattened pallet beside the burning barrel, small, lit orange from one side. The second man, in the dark jacket and grey hoodie, sits alone on a crate two bay-widths away to the right, at the edge of the light, facing half away. The white painted bay lines run straight between them, two clear empty bays of shining black tarmac, rain hitting puddles; that empty strip in the centre of the frame is the gap. Other barrels glow faintly in the distance; nothing else is warm. Hyper-realistic documentary press photograph on 35mm film, fine grain, muted cool-neutral colour, no lens flares, calm observational eye. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E7 friendship bridge, night 1: high wide looking down on the bay",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-camp-wide.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-camp-wide.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-tent-sit.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "aa4d2f59-a563-4e1b-9349-bb71fe94b54d"
+}

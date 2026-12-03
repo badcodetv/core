@@ -1,0 +1,22 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E12b-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "BMW emblem logo visible on car wheel center cap.",
+    "where": "bottom-left quarter",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   },
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "Recognizable BMW brand logo on wheel cap.",
+    "where": "bottom-left quarter",
+    "fix": "describe it as plain and invented; re-roll"
+   }
+  ]
+ }
+}

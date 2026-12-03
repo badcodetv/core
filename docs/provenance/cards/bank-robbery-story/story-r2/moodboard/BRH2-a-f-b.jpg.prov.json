@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH2-a-f-b.jpg",
+ "made": "2026-12-02T16:15:53.416Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Edit this picture in one place only: a second battered cream megaphone lies on its side on the table at the right edge, matching the one at the left. All the rest stays as it is. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA pass 2: one megaphone where two were asked for",
+ "parent": "/home/kai/.cache/br2-refs/BRH2-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BRH2-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "0f266fbb-c9d0-4fde-9213-091d384413c7"
+}

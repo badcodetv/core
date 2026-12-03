@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r3/stills/m4-mug-r2-a.png",
+ "made": "2026-12-01T19:47:26.780Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Hyper-realistic documentary photograph, shot on 35mm Fujicolor Superia 400 pushed one stop — fine natural grain, a green bias off the fluorescent light, muted and cool. Naturalistic motivated lighting only, no lens flares, calm observational tone.\n\nScene: the desk and the man in the dark suit from the reference image, pouring into the mug until froth runs over the rim, smirking. Where the other man sat there is now an East Asian woman in her forties in a grey blouse, face half turned away from us, shoulders shaking with laughter, pushing a second empty mug across the papers towards him.\n\nCamera: as in the reference, between the two monitors.\n\nLighting: as in the reference.\n\nDetails: visible pores, uneven skin tone, ordinary and unstyled. Plain labels, plain papers.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r2 at647; Flow refused to animate the first still six times, so the laughing colleague is a new person",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/39-1.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/39-1.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "6ccd7ce1-7328-4521-a4a4-a0181e1c6265"
+}

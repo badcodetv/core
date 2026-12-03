@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E12c-a.png",
+ "made": "2026-12-02T15:50:00.492Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Camera inside the small blue and grey dome tent, low, just behind and beside the man from the first reference image, who sits on a rumpled sleeping bag and blankets: his shoulder, worn beanie and the edge of his weathered cheek fill the left of the frame, slightly soft. Through the open tent door, sharp, the man from the second reference image crouches on the wet tarmac outside, level with him, groomed, in a dark wool overcoat, one hand resting open on his knee, looking into the tent with a plain quiet face, asking. Behind him fills the wet black flank of the big blacked-out SUV parked in the next bay with its driver's door open, as in the third reference image, white bay lines and grey mist beyond. Flat grey daylight through the doorway; the tent interior dim and cool, nylon walls blue-grey. Ordinary faces, real skin and stubble. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E12 come and live with me: from inside the tent looking out",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-two-bays.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "ec9625db-2f82-4aef-ac91-526dac56e17e"
+}

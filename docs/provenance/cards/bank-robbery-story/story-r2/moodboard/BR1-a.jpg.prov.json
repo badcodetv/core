@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BR1-a.jpg",
+ "made": "2026-12-02T15:26:56.886Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "A camera lies on the brick floor of a damp cellar under a shop, 24mm lens tilted up past the dark, blurred leg of a wooden trestle table at the left edge. Four ordinary men in black suits, white shirts and thin black ties; each wears a cheap rib-knit acrylic ski mask over the whole head, tucked into the collar, one wide eye slit showing real eyes, solid flat knit over nose and mouth, gloves to match: pink, red, blue, small black-and-white check. Pink stands in a long black overcoat, leaning on the table, short crowbar in hand; the other three sit, watching him. A bare tungsten bulb on a cord burns amber, the brightest thing, casting their shadows down across the table. Cold teal dusk seeps through glass pavement blocks in the ceiling behind. A blackboard of chalk lines and arrows; three zipped holdalls in shadow by the stairs. Moss green on crumbling limewash. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: look test before animating, especially the ski masks",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "d61efe13-893d-4980-a9e0-e3a92b7b171a"
+}

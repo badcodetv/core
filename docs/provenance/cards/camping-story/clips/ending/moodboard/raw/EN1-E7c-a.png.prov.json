@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E7c-a.png",
+ "made": "2026-12-02T15:41:23.800Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the setting and the clothes: the blue and grey dome tent with its door open, a steel fire barrel outside it. Night, rain. Camera locked low on the far side of the barrel, looking back toward the tent, 16:9. The barrel's scorched, rust-streaked rim sits soft and out of focus across the bottom left of the frame, flames and sparks rising out of it, rain hissing on the hot metal. Beyond it, facing the camera, the man from the second reference image sits left of centre on an upturned crate right up by the heat, forearms on his knees. The man from the third reference image, in the dark jacket over the grey hoodie from the first reference image, sits at the right edge of the frame, about three metres from him, on the wet kerb, collar up, eyes on the fire but body turned away. The open tent door is dark behind them. The empty space between the two men sits in the centre-right of the frame: wet tarmac, a dropped blanket, firelight fading into it. Fire is the only warm light. Real skin, pores, rain on stubble, small closed expressions. Hyper-realistic documentary press photograph on 35mm film, fine grain, muted cool-neutral colour, no lens flares, calm observational eye. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E7 friendship bridge, night 1: across the fire, facing both men",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-tent-sit.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-tent-sit.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "8583ef80-eadf-49dc-98b1-2192f47a81c8"
+}

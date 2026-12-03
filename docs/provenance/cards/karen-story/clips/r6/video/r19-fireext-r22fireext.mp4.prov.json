@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-fireext-r22fireext.mp4",
+ "made": "2026-12-02T14:43:21+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. Night. Flames roar higher out of the rooftop cooling units and a fresh burst of fire flares along the roof edge; thick black smoke rolls and billows upward, lit orange from below. Embers drift across the car park. The perimeter floodlights flicker once. Sound: a deep roar of fire, crackling, a distant alarm. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r22fireext.jpg",
+ "why": "Kai r21 at10562: after the humans prevail, data centres around the world catch fire, a bang finish",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r22fireext.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "fireext",
+  "frame": 27,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-02T14:40:41.683Z"
+ }
+}

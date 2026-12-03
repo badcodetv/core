@@ -1,43 +1,31 @@
 {
- "round": 3,
+ "round": 4,
  "plan": [
   {
-   "h": "New in cut r2",
+   "h": "New in cut r3",
    "items": [
-    "All 10 new shots are moving clips. The confetti and waking shots were re-made once, the car outside twice.",
-    "No shot plays backwards: the short ones are slowed. The fog shot of Bob and Tarquin runs at about half speed."
+    "All 28 notes on r2 are in. 4:32 (was 5:29).",
+    "14 new or re-made pieces: four mania shots, three cold doorways, the tent close, the waking shot without bottles, the calmer face; five re-recorded lines.",
+    "Jack's blink and the opening pupil are back."
    ]
   },
   {
-   "h": "What's in cut r1 (from your 42 notes)",
+   "h": "Also changed",
    "items": [
-    "The opening in the 2008 words: CDOs, triple A, credit default swaps; then \"Causing economic collapse. / Nice tie, mate. / He's completely oblivious… / He is also unaware…\" over the locksmith shot. The treadmill section is gone.",
-    "The flash before Bob's \"She wanted to leave early\" shot is cut out.",
-    "Tarquin: \"Thank you for helping me get my bonus\", then \"It is a tad chilly, though\" on a new angle, and the narrator's empathy bridge to Bob.",
-    "Bob's whole speech replaced: the narrator brings him in, he answers her, the sandwich, then the human line inside the tent.",
-    "The therapy speech in your words; the drive and \"Will that even cut it?\" gone; the car park opens on \"Tarquin stops for supplies…\".",
-    "Bob from the tent (\"I hate these wank tanks… I miss my wife\"), \"two worlds collide\", and only two of Tarquin's insults; Bob's lines trimmed; no 4x4s.",
-    "The trip: the vortex out, the fog, the bending trees, the river turning into a snake and the river of gold, fading into each other.",
-    "\"Sweet dreams, Tarquin.\" and \"Where the fuck am I?\""
+    "Every line is now the same loudness: the takes came back up to 20 dB apart, which also makes one voice sound like two.",
+    "The black before the crash was dark grey in r1 and r2. Now black."
    ]
   },
   {
-   "h": "Still to come",
+   "h": "Your notes on r2",
    "items": [
-    "The trip's words (script page, http://localhost:8766/): the visions are still 34 s.",
-    "The ending. Jack's own effects come back when it goes into Premiere."
-   ]
-  },
-  {
-   "h": "Your round-1 notes",
-   "items": [
-    "Your 42 notes and my answers are in the repo (feedback/timeline-r1 and cut-notes-r1.json). They are left off this page because every moment moved."
+    "Each answered in cut-notes-r2.json in the scene folder; they stay on the r2 page because every moment has moved."
    ]
   },
   {
    "h": "You decide",
    "items": [
-    "Note this cut as usual."
+    "Note this cut as usual. Then the ending."
    ]
   }
  ],

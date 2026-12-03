@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E11c-a.png",
+ "made": "2026-12-02T15:47:55.847Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "The man from the first reference image, groomed and clean, in a dark wool overcoat over a navy cashmere crew-neck and dark jeans, steps out through the glass doors of a tall City of London office tower onto a wet grey pavement. Camera across the street at head height, medium-wide. He walks out against the flow: a stream of office workers in dark coats, lanyards round their necks, heads in through the same doors, phones in hand, umbrellas half up. His own neck is bare and his hands are in his coat pockets. His expression is small and quiet, a faint loosening around the mouth, eyes on the street ahead. Fine drizzle, wet stone paving, pale grey sky mirrored in the tower glass above him. Flat grey daylight, no sun. A hyper-realistic documentary press photograph on 35mm film: fine natural grain, muted cool-neutral colour, no lens flares, a calm observational eye. 16:9 frame; doors and building fronts are plain glass and stone. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E11 he quits: out of the tower against the flow",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "db68e424-97ea-4b9a-b4fb-3759b78d3878"
+}

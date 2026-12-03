@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12q-b.png",
+ "made": "2026-12-02T19:42:28.473Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, move the black SUV into the empty parking bay beside the tent and park it perfectly straight: it points the same way as the bay's white lines, centred between them, with equal space on both sides, the way a careful driver parks. Its brake lights glow red. Everything else in the photograph stays as it is: the camera position high above the car park, the Waitrose store front, the trolley shelter, the tent, the other parked cars, the rain-wet ground and the dull daylight.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, E12 note: the same high shot of Waitrose with the tent, but this time the black car is parked properly in a bay (second phrasing).",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-park-diagonal.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-park-diagonal.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "a20fd16c-8bcf-4902-a365-e39f9a636829"
+}

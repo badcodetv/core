@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E9b-a.png",
+ "made": "2026-12-02T15:49:54.825Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the look and layout of the glass and the view: thin dark window frames, tall panes, the river and the bridge with two stone towers beyond. Medium close-up from beside the bed at pillow height. The man from the second reference image is half sat up on one elbow in the foreground at frame left, face in three-quarter profile, squinting toward the glass, a pillow crease on his cheek, stubble and pores in soft daylight. Behind him, slightly out of focus, a floor-to-ceiling pane fills the right two thirds of the frame, the bridge's two towers small and grey over the flat river, his own faint reflection hanging in the glass. The expression is small: confusion, a frown, lips parted mid-word. White pillowcase, grey wool throw. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. Shallow depth, quiet and unglamorous. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E9 eyes open: medium close, pillow height",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/penthouse-photo.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/penthouse-photo.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "c3dc5619-713d-4837-a0c2-cf1c46eec7dd"
+}

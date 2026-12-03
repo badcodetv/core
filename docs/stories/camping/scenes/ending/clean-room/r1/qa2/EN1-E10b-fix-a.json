@@ -1,0 +1,22 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E10b-fix-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Legible 'UNDERGROUND' text on station sign.",
+    "where": "top center",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   },
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "Recognizable London Underground roundel logo.",
+    "where": "top center",
+    "fix": "describe it as plain and invented; re-roll"
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12a2-b.png",
+ "made": "2026-12-02T16:26:15.059Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the first reference image as it is: the same high view over the wet supermarket car park, the shopfront, the trolley shelter, the rows of parked cars and the small dome tent. Change only the black SUV: it is reversed neatly into the empty painted space beside the tent, centred between its two white side lines, its long side running exactly parallel to those lines, its rear bumper level with the back line, just like the tidy cars parked in the row at the top of the picture. Same grey daylight, same documentary 35mm film look. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai's E12 note, second try: the first edit still left the SUV angled across its bay",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN1-E12a-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E12a-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "1968ffce-9ef0-44da-8935-e968c240a836"
+}

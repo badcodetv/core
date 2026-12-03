@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BR4-b.jpg",
+ "made": "2026-12-02T15:27:52.504Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "A tense crime-film still at dusk, 16:9. The camera sits in the gutter, 85mm lens compressing the street, a black litter bin out of focus along the right edge. Far down a tired English high street of boarded, blank shopfronts stands a stone bank, front steps and columns, seen straight on. Left of centre, a packed crowd in red flare smoke; right, a matching crowd in blue flare smoke; police in plain yellow high-visibility jackets between. Work coats, a pushchair, a dog on a lead, every back turned to us, facing the bank. On the steps, two small figures in black suits, plain red knitted ski mask and red gloves, blue mask and blue gloves, megaphones raised. Brass lanterns beside the bank doors burn warm gold, the brightest thing, casting the masked men's shadows down the steps; a blank lit bus-stop panel on the left throws cold green-white light over wet tarmac. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: look test before animating, especially the ski masks",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "7201259e-6d0d-4cc2-8a28-2d95771dc81c"
+}

@@ -1,0 +1,84 @@
+{
+ "labels": {
+  "waitrose": "Scanner flag kept on purpose: the Waitrose sign. The story is set in the Waitrose car park and the cut already shows it; say if you want it plain.",
+  "tower": "Scanner flag kept on purpose: Tower Bridge. It came from the Tower Bridge photo Kai picked for the penthouse view.",
+  "paper": "Scanner flag kept on purpose: text on the burning newspaper. The paper is the beat.",
+  "news": "Scanner flag: the paper's name is nonsense. The date reads right; the real masthead goes on in the edit.",
+  "tube": "Scanner flag kept on purpose: the London Underground sign at the station.",
+  "mark": "Scanner flag: a tiny printed mark (a bucket label or a pallet stamp). It gets blurred if this take is picked.",
+  "street": "Scanner flag: small street text (a bus number, a number plate, magazine covers). Blurred if picked.",
+  "car": "Scanner flag: a car-maker badge on the SUV. Blurred if picked."
+ },
+ "per": {
+  "EN1-E6b-a": [
+   "waitrose",
+   "paper"
+  ],
+  "EN1-E6b-b": [
+   "paper"
+  ],
+  "EN1-E6a-b": [
+   "paper"
+  ],
+  "EN1-E7b-a": [
+   "waitrose"
+  ],
+  "EN1-E7b-b": [
+   "waitrose"
+  ],
+  "EN1-E7d-b": [
+   "mark"
+  ],
+  "EN1-E8a-a": [
+   "mark"
+  ],
+  "EN1-E12a-a": [
+   "waitrose"
+  ],
+  "EN1-E9c-a": [
+   "tower"
+  ],
+  "EN1-E10b-a": [
+   "tube"
+  ],
+  "EN1-E10c-a": [
+   "news"
+  ],
+  "EN1-E10c-b": [
+   "news"
+  ],
+  "EN1-E10d-a": [
+   "news"
+  ],
+  "EN1-E10d-b": [
+   "news"
+  ],
+  "EN1-E10a-fix-a": [
+   "street"
+  ],
+  "EN1-E10a-fix-b": [
+   "street"
+  ],
+  "EN1-E10b-fix-a": [
+   "tube"
+  ],
+  "EN1-E10b-fix-b": [
+   "street"
+  ],
+  "EN1-E12b-fix-b": [
+   "car"
+  ],
+  "EN1-E12d-fix-b": [
+   "car"
+  ],
+  "EN1-E6a-fix-a": [
+   "paper"
+  ],
+  "EN1-E6a-fix-b": [
+   "paper"
+  ],
+  "EN1-E8b-fix-a": [
+   "waitrose"
+  ]
+ }
+}

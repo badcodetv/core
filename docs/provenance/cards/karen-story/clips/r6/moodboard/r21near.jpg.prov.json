@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21near.jpg",
+ "made": "2026-12-01T19:02:51+00:00",
+ "by": "claude",
+ "kind": "image",
+ "engine": "local",
+ "tool": "PIL (scale to 1080p)",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21crowdnear-a-c.png",
+ "why": "Kai's pick"
+}

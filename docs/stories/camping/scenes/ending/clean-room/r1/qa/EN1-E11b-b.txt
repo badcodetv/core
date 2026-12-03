@@ -1,0 +1,3 @@
+FAIL  EN1-E11b-b.png  (gemini-3.5-flash)
+   ✗ diversity: All visible faces belong to a single Caucasian demographic. [office workers throughout frame] → fix: describe the nearest faces one by one with heritage; give the crowd a stated mix
+   ✗ crowd-diversity: Visible background staff lack ethnic diversity. [office workers] → fix: name a mixed London crowd (Black, South Asian, East Asian and white faces, all ages); re-roll

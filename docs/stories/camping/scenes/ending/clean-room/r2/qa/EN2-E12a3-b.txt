@@ -1,0 +1,3 @@
+FAIL  EN2-E12a3-b.png  (gemini-3-flash-preview)
+   ✗ anatomy: The seated figure has distorted, fused lower limbs. [bottom-right quarter] → fix: re-roll; if one small figure, crop or blur it
+   ✗ real-brand: The vehicle features a recognizable BMW kidney grille. [center] → fix: describe it as plain and invented; re-roll

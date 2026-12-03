@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r3/stills/m3-piggyback-r2-b.png",
+ "made": "2026-12-01T19:29:59.586Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Hyper-realistic documentary photograph, shot on 35mm Fujicolor Superia 400 pushed one stop — fine natural grain, a green bias off the fluorescent light, muted and cool. Naturalistic motivated lighting only, no lens flares, calm observational tone.\n\nScene: the man from the reference image sits back in a wheeled office chair in the aisle of the same 2008 trading floor, shoes up off the carpet, both arms flung wide, howling with laughter. Behind the chair a Black British colleague in his thirties pushes it at a run, leaning into it, grinning. At the desk on the left a South Asian woman in a blue blouse throws her head back laughing; at the desk on the right an East Asian man in shirtsleeves claps. Everyone else stays seated at their screens further back.\n\nCamera: low in the aisle, straight on, the chair coming towards us, the carpet running into the foreground.\n\nLighting: overhead fluorescent tubes, flat and greenish; every screen and wall board only a soft out-of-focus glow of colour.\n\nDetails: real skin texture, visible pores, uneven tone, fine natural grain, ordinary and unstyled. Keep every screen and paper free of readable lettering.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA pass 2: floating man, extra arm, one-ethnicity crowd in m3-piggyback",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/36-1.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/36-1.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "16958cc2-e207-4ab0-bf18-f2782317b1f0"
+}

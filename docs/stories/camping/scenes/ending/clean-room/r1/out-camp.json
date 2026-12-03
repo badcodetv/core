@@ -1,0 +1,128 @@
+[
+  {
+    "id": "E1-a",
+    "beat": "E1 the shadow is Bob",
+    "look": "eye-level, outside the door, medium wide",
+    "refs": ["r3-tent-sit.jpg", "bob-sheet.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-tent-sit reference image for the place, camera position and light: night, rain, camera outside looking straight into the open door of a blue and grey dome tent pitched in a painted parking bay, a steel fire barrel burning at frame left just outside the door. Now the man from the bob-sheet reference image, dressed as in that image and soaked, stands where the shadow was and leans in at the left edge of the doorway, one hand on the tent pole, his back and shoulder edged orange by the barrel fire, rain streaking past him. Inside, the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, sits up in the tangled blankets and sleeping bag, turned toward the door, caught mid-movement. The only warm light is the barrel fire; the rest is cold blue night. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E1-b",
+    "beat": "E1 the shadow is Bob",
+    "look": "inside the tent looking out, low, close foreground",
+    "refs": ["r3-wake.jpg", "bob-sheet.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-wake reference image for the place and viewpoint: from low inside the tent, looking out through the open door onto the wet car park at night in rain, the steel fire barrel burning just outside to the right of the door. The man from the bob-sheet reference image, dressed as in that image and dripping, has stooped into the doorway so his head and shoulders fill most of the opening, backlit by the barrel fire, rain running off his hat. In the near foreground, soft and out of focus, the knees and blanket-covered legs of the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, propped up on one elbow. Flat cold night beyond, warm firelight only from the barrel. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E1-c",
+    "beat": "E1 the shadow is Bob",
+    "look": "side-on from the lane, wide",
+    "refs": ["r3-tent-sit.jpg", "bob-sheet.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-tent-sit reference image for the tent, barrel and light, but move the camera round to the side, standing in the wet lane between parking bays so the blue and grey dome tent and its open door are seen side-on, the steel fire barrel burning beside the door. The man from the bob-sheet reference image, dressed as in that image and wet through, bends at the waist and leans his head and shoulders into the doorway, seen in profile, firelight on his back. Through the open door, in profile and smaller, the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, sits up in the blankets facing him. Behind them, other tents in a row along the bays, dark and dripping, one more barrel glowing far off. Rain visible in the firelight, puddles on the tarmac. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E2-a",
+    "beat": "E2 lost",
+    "look": "outside the door, medium close on Tarquin",
+    "refs": ["r3-tent-sit.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-tent-sit reference image for the place, the tent interior and the light, with the camera moved closer, just outside the open door at sitting height. The man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, sits up in the tangled blankets and sleeping bag, framed from the waist up, one hand pushing back his hair. He looks out past the camera toward the door with mild surprise and plain bafflement: brows slightly raised, mouth a little open as if about to ask something, shoulders relaxed. Warm barrel firelight from frame left falls across one side of him; the tent walls behind are cold grey-blue. Rain drips from the door edge in the foreground. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E2-b",
+    "beat": "E2 lost",
+    "look": "tight close-up, firelit side",
+    "refs": ["r3-wake.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-wake reference image for the tent interior, the night rain and the barrel fire outside the door. Tight close-up of the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, hood bunched at his neck, just woken and sitting up inside the tent. The camera is inside the tent near the door, looking back at him. Warm flicker from the barrel fire outside lights one side of him; the other side falls into cool shadow against the pale crumpled tent wall. His hair is flat on one side from sleep. He is puzzled and curious, eyes moving to take in the strange place, one corner of his mouth tight, calm and steady. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E2-c",
+    "beat": "E2 lost",
+    "look": "from the back of the tent toward the door, wide interior",
+    "refs": ["r3-wake.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-wake reference image for the tent, the door opening and the view out onto the wet car park at night. Move the camera to the back corner of the low tent, looking past the man from the tarquin-sheet reference image toward the open door. He sits up in the blankets and sleeping bag, wearing a dark jacket over a grey hoodie, seen from behind at three-quarter, turning his head to look around the cramped tent: a few belongings, a bottle, a folded jumper, a plastic bag. Through the door the steel fire barrel burns on the right, rain falling on shining tarmac and other dark tents beyond. Firelight spills in across the blankets; everything else is cold and dim. He holds a corner of the blanket, puzzled, still. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E3-a",
+    "beat": "E3 what year",
+    "look": "two-shot from outside, three-quarter",
+    "refs": ["r3-tent-sit.jpg", "bob-sheet.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-tent-sit reference image for the place and light, with the camera a little to the right of the door at crouching height. The man from the bob-sheet reference image, dressed as in that image and wet, crouches on his heels in the doorway at the left, forearms on his knees, head tilted, asking a question. The steel fire barrel burns just behind him at frame left, lighting his back and one side of him. Inside the blue and grey dome tent, the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, sits up in the blankets facing him, listening. Both are in frame with space between them. Rain falls through the firelight; the tent walls glow faintly. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E3-b",
+    "beat": "E3 what year",
+    "look": "over Bob's shoulder onto Tarquin",
+    "refs": ["r3-tent-sit.jpg", "bob-sheet.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-tent-sit reference image for the tent interior and the light. The camera sits low behind the man from the bob-sheet reference image, who crouches in the doorway dressed as in that image: his wet hat, shoulder and hood fill the left foreground, soft, rimmed orange by the barrel fire at frame left. Over his shoulder, in focus, the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, sits up in the blankets inside the tent, looking straight at him, thinking about the question, a faint frown. Rain drips from the door frame between them; the tent walls behind are cold grey-blue. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E3-c",
+    "beat": "E3 what year",
+    "look": "from inside, over Tarquin's shoulder onto Bob",
+    "refs": ["r3-wake.jpg", "tarquin-sheet.jpg", "bob-sheet.jpg"],
+    "prompt": "Use the r3-wake reference image for the view from inside the tent out through the door: night, rain, wet car park, the steel fire barrel burning just outside to the right. The camera is behind the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, whose shoulder and the back of his head fill the near left of frame, soft. In the doorway, in focus, the man from the bob-sheet reference image, dressed as in that image, crouches on his heels, elbows on knees, looking in with a dry, level look, the barrel fire behind him lighting the rain and edging his outline. Beyond him, dark tents in the bays and a far barrel glowing. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E4-a",
+    "beat": "E4 2031",
+    "look": "close-up reaction",
+    "refs": ["r3-tent-sit.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-tent-sit reference image for the tent interior and the warm barrel light from the left. Close-up of the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, sitting in the blankets, head and shoulders filling the frame. He is taking in what he has just been told: very still, eyes unfocused for a moment and fixed somewhere past the camera, lips slightly parted, a slow breath. A quiet stop, nothing more. Firelight on one cheek, cold grey-blue on the other, the pale tent wall soft behind him. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E4-b",
+    "beat": "E4 2031",
+    "look": "profile close, Bob soft in foreground",
+    "refs": ["r3-tent-sit.jpg", "tarquin-sheet.jpg", "bob-sheet.jpg"],
+    "prompt": "Use the r3-tent-sit reference image for the place and light. The camera looks along the doorway from the left side, so the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, is seen in profile inside the tent, sharp, sitting up in the blankets and looking down at his own hands as the news lands. In the near foreground, out of focus, the wet shoulder and hat of the man from the bob-sheet reference image, dressed as in that image, crouched at the door, half-turned away, unbothered, as if this is routine. The barrel fire behind him throws warm light across both of them; rain glints in the gap. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E4-c",
+    "beat": "E4 2031",
+    "look": "medium-wide from the lane, Tarquin small in the tent",
+    "refs": ["r3-tent-sit.jpg", "bob-sheet.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-tent-sit reference image for the tent, door and barrel, with the camera pulled back across the wet lane: a blue and grey dome tent pitched in a painted parking bay, door open, the steel fire barrel burning at the left of the door. The man from the bob-sheet reference image, dressed as in that image, has straightened up and turned away from the door, hands in his hoodie pocket, stepping toward the barrel. Inside the tent, small and centred in the lit doorway, the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, sits motionless in the blankets, staring out into the rain. Other tents line the bays on either side, dark, a couple of distant barrels glowing. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E6-a",
+    "beat": "E6 look at this",
+    "look": "wide from across the lane",
+    "refs": ["r3-barrel.jpg", "bob-sheet.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-barrel reference image for the steel fire barrel, its rusted inside and the flames, now seen from across the wet lane at night: the barrel stands just outside the door of a blue and grey dome tent pitched in a painted parking bay. The man from the bob-sheet reference image, dressed as in that image, and the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, stand on either side of the barrel in the rain, both looking down into it at a sheet of newspaper curling and blackening in the flames. Firelight lights them from below; rain glistens on their shoulders. Behind them, rows of tents in the bays recede into the dark, one or two more barrels burning far off. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E6-b",
+    "beat": "E6 look at this",
+    "look": "high angle looking down on the two men",
+    "refs": ["r3-camp-wide.jpg", "bob-sheet.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-camp-wide reference image for the camp and its look: a big car park of tents and makeshift shelters in painted bays, wet tarmac, scattered fire barrels, night rain, a heavy dark sky. The camera is high, looking steeply down on one steel fire barrel beside a blue and grey dome tent. Around it stand the man from the bob-sheet reference image, dressed as in that image, and the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, heads bowed, both looking into the barrel where a sheet of newspaper burns. Their long shadows stretch across the shining tarmac. The tents around them crowd in, dark and dripping. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E6-c",
+    "beat": "E6 look at this",
+    "look": "low angle from barrel rim, firelit faces",
+    "refs": ["r3-barrel.jpg", "bob-sheet.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-barrel reference image for the steel fire barrel and the light. The camera is low at the barrel's rim, flames and a dark curling scrap of burning newspaper soft in the near foreground. Above and beyond, in focus, the man from the bob-sheet reference image, dressed as in that image, and the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, stand close together in the rain looking down into the fire, lit warm from below, raindrops falling through the dark above them. The first is matter-of-fact; the second is quiet, taking it in. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E8-a",
+    "beat": "E8 have my tent",
+    "look": "medium two-shot by the barrel",
+    "refs": ["r3-tent-sit.jpg", "bob-sheet.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-tent-sit reference image for the tent and barrel. Days later, night, light drizzle. The camera is outside and a little back, so the open door of a blue and grey dome tent sits at the right of frame and the steel fire barrel burns at the left. The man from the bob-sheet reference image, dressed as in that image, and the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, now grubbier and more stubbled, sit side by side on an upturned crate and a pallet by the barrel. The second man slumps, elbows on knees, eyes heavy. The first jerks his thumb toward the open tent with a small dry smile. Easy and quiet, two men used to each other. Firelight is the only warmth. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E8-b",
+    "beat": "E8 have my tent",
+    "look": "wide at ground level, camp around them",
+    "refs": ["r3-camp-wide.jpg", "bob-sheet.jpg", "tarquin-sheet.jpg"],
+    "prompt": "Use the r3-camp-wide reference image for the camp and its look, but at ground level and wide: wet car park at night, rows of tents and makeshift shelters in painted bays, scattered fire barrels glowing, a few figures far off. In the middle ground, beside a blue and grey dome tent, two men sit on crates by a burning steel barrel: the man from the bob-sheet reference image, dressed as in that image, and the man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, worn and unshaven. The second has his head tipped back, exhausted; the first leans over and points him toward the tent door. Small figures in a big dark place, warm only around their fire. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  },
+  {
+    "id": "E8-c",
+    "beat": "E8 have my tent",
+    "look": "close two-shot, shoulder to shoulder",
+    "refs": ["r3-barrel.jpg", "tarquin-sheet.jpg", "bob-sheet.jpg"],
+    "prompt": "Use the r3-barrel reference image for the steel fire barrel and its firelight. Days later, night, drizzle. Close two-shot from just across the barrel's edge, flames soft at the bottom of frame. The man from the tarquin-sheet reference image, wearing a dark jacket over a grey hoodie, unshaven now, sits on a crate with his eyes half closed and his head drooping. Beside him, shoulder to shoulder, the man from the bob-sheet reference image, dressed as in that image, nudges him with an elbow and nods sideways toward the tent behind them, out of frame, a small crooked smile. Lit warm from the fire, cold dark behind. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks."
+  }
+]

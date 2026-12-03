@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E7e-a.png",
+ "made": "2026-12-02T16:22:29.052Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the first reference image exactly as it is: the same camera position behind the two seated men, the same burning steel barrel in the centre, the same blue and grey dome tent behind it, the same wet car park, the same rain and firelight. It is the next night. The man on the right has moved his upturned white bucket halfway in toward the barrel, so the two men now sit about a metre and a half apart, both turned toward the fire. His dark jacket is now muddied at the hem and shoulders, a sleeve torn at the cuff, his hair lank with rain. The man on the left sits as before on his wooden crate, hands out to the heat. A second scrap of pallet wood leans against the barrel. Same lens, same light, same grain: a hyper-realistic documentary press photograph on 35mm film, muted cool-neutral colour, fire the only warm light. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Bridge night 2 from Kai's night-1 pick EN1-E7d-b (brief: same locked frame, closer each night, Tarquin's clothes wearing down)",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN1-E7d-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E7d-b.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "cd05aac7-f153-4350-afe1-03dc11cdee85"
+}

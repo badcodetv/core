@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E7a-a.png",
+ "made": "2026-12-02T15:41:31.848Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the place and the clothes: the blue and grey dome tent, its open door, and the rusted steel fire barrel standing just left of that door. Night, steady rain, a supermarket car park turned camp. Camera locked in the lane at seated eye level, square-on, 16:9. The tent fills the back of the frame; the barrel stands left of centre, a 200-litre oil drum with air holes punched round its base, pallet wood burning, sparks lifting into the rain. The man from the second reference image, in his beanie, stained hoodie and camo trousers, sits on an upturned plastic crate close to the barrel's right side, hands out to the heat. The man from the third reference image, wearing the dark jacket over the grey hoodie from the first reference image, sits hunched on a crate at the far right, a good three metres off, half outside the firelight, arms folded. Between them, across the centre-right of the frame, lies an empty stretch of wet tarmac with a white bay line running through it, catching orange reflections. Fire is the only warm light; everything else is cold blue dark. Real skin, stubble, small guarded expressions. Hyper-realistic documentary press photograph on 35mm film, fine grain, muted cool-neutral colour, no lens flares, calm observational eye. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E7 friendship bridge, night 1: side-on at seated eye level",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-tent-sit.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-tent-sit.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "5d4c697c-59e1-4656-93c2-f4ad249cf4a9"
+}

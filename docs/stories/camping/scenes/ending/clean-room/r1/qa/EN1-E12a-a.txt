@@ -1,0 +1,3 @@
+FAIL  EN1-E12a-a.png  (gemini-3.5-flash)
+   ✗ text: Clear, readable 'Waitrose' signage on storefront. [top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Prominent display of the real supermarket brand Waitrose. [top-left quarter] → fix: describe it as plain and invented; re-roll

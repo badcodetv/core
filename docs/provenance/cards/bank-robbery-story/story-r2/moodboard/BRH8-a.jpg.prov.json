@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH8-a.jpg",
+ "made": "2026-12-02T16:04:50.017Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "16:9 still, camera resting on the cold paving slabs of a small English high street, 24mm wide lens, a black cast-iron bollard dark and soft at the left edge. Four men in black suits stand in a row with their backs to us, facing an estate agent's window: a flat matt pink full-face motorcycle helmet and pink gloves on the man in a long black overcoat, red helmet and red gloves, blue helmet and blue gloves, a small black-and-white check helmet with matching gloves. A bunch of brass house keys hangs from every gloved hand. The window is rows of backlit panels holding blank white cards with photographs of terraced houses. Low golden winter sun from behind the camera is the brightest light, laying their long shadows up the glass; cool white light from the panels edges their heads. Racing-green shopfront, blank fascia, frost on the sill. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: helmets instead of ski masks, so the gang can never be mistaken for BadCode's balaclava",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "328e5486-e4fa-48dd-bbda-99e1c875f4aa"
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r3/stills/s09b-wake-pov-a.png",
+ "made": "2026-12-01T19:21:36.419Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A documentary press photograph on 35mm film: natural grain visible in the shadows, muted cool colour, deep black shadows, no colour grading push.\n\nScene: the same view from inside the tent as the reference image: the door flap open onto the ruined car park at night, the fire in the drum, the hooded figure standing by it, one hand gripping the edge of the quilt. The floor of the tent holds only crumpled blankets and bedding from edge to edge.\n\nCamera: the same low point of view as the reference.\n\nLighting: the fire outside the only warm light, deep black shadows inside the tent.\n\nDetails: fine natural grain, ordinary and unstyled.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r1: the waking shot without the beer; r2 still had bottles and cans on the floor",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/picked/s09-wake-pov.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/picked/s09-wake-pov.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "53d5324e-7201-439f-95f1-a93d9ef3850c"
+}

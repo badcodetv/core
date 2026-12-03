@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BR2-b-f-a.jpg",
+ "made": "2026-12-02T15:38:51.064Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the first image, change only the ski masks: both masks are the same design as the masks in the second image, one wide opening across the eyes and the knit closed over the nose and mouth, the red one red and the blue one blue. Keep everything else exactly as it is. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Claude's eye check: mouth openings in the masks",
+ "parent": "/home/kai/.cache/br2-refs/BR2-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BR2-b.jpg",
+   "/home/kai/.cache/br2-refs/mask-ref.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "d30a0891-37a7-440a-b0bd-a7e828149423"
+}

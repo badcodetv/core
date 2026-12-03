@@ -1,0 +1,2 @@
+FAIL  EN1-E7a-b.png  (gemini-3.5-flash)
+   ✗ anatomy: Fingers on the seated man's right hand near the fire appear distorted and fused. [top-left quarter] → fix: re-roll; if one small figure, crop or blur it

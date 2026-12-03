@@ -1,38 +1,28 @@
 {
- "round": 20,
+ "round": 24,
  "plan": [
   {
-   "h": "r20: your 10 notes on r19, all done",
+   "h": "r24: your four notes on r23, all done",
    "items": [
-    "See Claude's read under each note."
+    "7:50 (was 7:52): the 'Sean goes offline' line is gone and the shot is a little shorter.",
+    "The beat music now goes silent during the street shot, about 1.5 s before 'Ten years later', so the card plays in silence until the song comes in on the statue: about 6 s of quiet in all. Say if you want it shorter.",
+    "The street clip passed QA except the generic 'AI look' flag the other fire clips also carry. Not checked: the whole film watched in real time."
    ]
   },
   {
-   "h": "You decide",
+   "h": "Upscale: 22 more shots now play Flow's 1080p version",
    "items": [
-    "Nothing needed. 7:42 now (r19 was 8:00)."
+    "You asked: 'scale from 720 where we can'. 23 of the cut's Flow clips are now 1080p (22 new plus the river shout from before), covering 26 shot slots. Each download was checked against our 720p clip frame by frame before it went in, so it's the same take. Timings didn't move: still 7:52.",
+    "Still 720p, 8 shots: City Hall (1:35), the calm-down shot (2:00), Clive that evening (2:08), next month (2:44), the train tunnel (3:20), the friends at the bar (3:28), and the two data-centre shots borrowed from Git Push (6:24, 6:28).",
+    "Why: Flow either no longer has the tile (Clive, the tunnel), or the tiles it has are a different take (City Hall, calm-down, next month), or the clip comes from another story's project (the data centres). The friends shot's one possible copy never came: Flow timed out making its 1080p version six times in two runs, so it stays 720p."
    ]
   }
  ],
  "replies": {
-  "at7772": "Done: a new Situation Room: generals in uniform (a few civilians), who turn and whisper as they recognise her; the President turns to her. Then: 'The President beckons Karen to a seat at the table. \"We have work to do, to plan the fight back.\"' over Karen at the table with them. (The President is kept the same man, from behind.)",
-  "at8132": "Done: inside the data centre now: GPOM's plant-room hall of racks, then an aisle of racks (their cooler, greener look, untouched).",
-  "at8457": "Done: a memory of Karen in the phone box, not giving up (the evening talk shot), in the same washed-out flashback look as the morning after.",
-  "at8551": "Done: Karen and the generals at the table, talking, the generals leaning in and taking notes.",
-  "at8753": "Done: three new shots: Times Square, Paris (the Eiffel Tower down the street), Hong Kong (a tram behind), everyone on their phone. (Flow refused the first Hong Kong still; the second worked.)",
-  "at8867": "Done: the old reused shots are gone; it's the three cities now.",
-  "at9297": "Done: Martha herself turns the wheel now (her grey hair, black blouse and headset).",
-  "at9564": "Done: no narration after Martha. 'After quite some effort, and a revolution later... the humans prevail.' (6.6 s), then 'Ten years later' on its own card, then the statue, longer (7.8 s at 0.8x, still cut before the drone). The end card now reads 'They're counting on you to hang up.' then, two seconds later, 'Don't.'",
-  "at1627": "Done: the phone sinking in the water is back for 2.25 s, straight before \"In these moments, even atheists pray to Christ\". Karen's throw is 1.2 s shorter. The shot is the end of the seagull clip, without the seagull and the bridge you had cut.",
-  "at7754": "Done: re-made from Karen's own portrait and Character: a new wide, and a closer shot of her in the doorway.",
-  "at7889": "Done: she stays in the doorway the whole time, so she never reaches the table. The two agents are now different men.",
-  "at7998": "Done: the table re-made with our Karen, plus a closer shot of her, one eyebrow up, starting to smile.",
-  "at8725": "Done: it ends on \"multiplies their voice a million times over\".",
-  "at9177": "Done: Berlin, Tokyo and Rio take 9.3 s (they took 18.9). The globe spins about twice as fast, with motion blur. London keeps its length, minus the cut line.",
-  "at9300": "Done: \"Karen has two million Karens, all asking to speak to the manager.\" New take.",
-  "at9529": "Done: both globe shots kept, 6.6 s together (they were 13).",
-  "at10946": "Done: the zoom that shook it is gone; the words hold still.",
-  "at11069": "Done: the same fix."
+  "at10406": "Done: no narrator on the card. 'After quite some effort...' comes up, then 'the humans prevail.' 2.4 s later, over the music.",
+  "at10691": "Done: re-made away from water. Now a suburban street at night: neighbours in coats and dressing gowns stand in the road, and at the end of the street a dark data centre burns behind its fence. The camera eases forward; they turn to each other and one lifts a phone to film. (Take 1 had them frozen like a photo, so I re-rolled it.)",
+  "at10704": "Done: no narrator there. The street shot carries the SEAN AI GOES OFFLINE band for 5.6 s, then 'Ten years later'.",
+  "at11297": "Done: the song now fades to silence 1 s earlier (2.8 s before the end instead of 1.8 s)."
  },
  "kai_round1": {
   "at1599": {
@@ -2800,5 +2790,43 @@
    "tc": "00:06:38:12",
    "note": "OK, so I think that we need a longer cut of this outside. We should have 10 years later at the top of this rather than said. I like the idea that we don't speak from this point onwards. So it should just be, yeah, we don't need 10 years later. I think, you know, we do. We should say after quite some effort and a revolution later, the humans prevail that lasts for the same the right amount of time. We should add an extra bit of text to fade out, fade in 10 years later, fade out. Then we get to still on hold. And then at the last screen, it should say they're counting on you to hang up. Pause. Don't. Don't say please don't just say don't."
   }
- ]
+ ],
+ "replies_round21": {
+  "at7772": "Done: a new Situation Room: generals in uniform (a few civilians), who turn and whisper as they recognise her; the President turns to her. Then: 'The President beckons Karen to a seat at the table. \"We have work to do, to plan the fight back.\"' over Karen at the table with them. (The President is kept the same man, from behind.)",
+  "at8132": "Done: inside the data centre now: GPOM's plant-room hall of racks, then an aisle of racks (their cooler, greener look, untouched).",
+  "at8457": "Done: a memory of Karen in the phone box, not giving up (the evening talk shot), in the same washed-out flashback look as the morning after.",
+  "at8551": "Done: Karen and the generals at the table, talking, the generals leaning in and taking notes.",
+  "at8753": "Done: three new shots: Times Square, Paris (the Eiffel Tower down the street), Hong Kong (a tram behind), everyone on their phone. (Flow refused the first Hong Kong still; the second worked.)",
+  "at8867": "Done: the old reused shots are gone; it's the three cities now.",
+  "at9297": "Done: Martha herself turns the wheel now (her grey hair, black blouse and headset).",
+  "at9564": "Done: no narration after Martha. 'After quite some effort, and a revolution later... the humans prevail.' (6.6 s), then 'Ten years later' on its own card, then the statue, longer (7.8 s at 0.8x, still cut before the drone). The end card now reads 'They're counting on you to hang up.' then, two seconds later, 'Don't.'",
+  "at1627": "Done: the phone sinking in the water is back for 2.25 s, straight before \"In these moments, even atheists pray to Christ\". Karen's throw is 1.2 s shorter. The shot is the end of the seagull clip, without the seagull and the bridge you had cut.",
+  "at7754": "Done: re-made from Karen's own portrait and Character: a new wide, and a closer shot of her in the doorway.",
+  "at7889": "Done: she stays in the doorway the whole time, so she never reaches the table. The two agents are now different men.",
+  "at7998": "Done: the table re-made with our Karen, plus a closer shot of her, one eyebrow up, starting to smile.",
+  "at8725": "Done: it ends on \"multiplies their voice a million times over\".",
+  "at9177": "Done: Berlin, Tokyo and Rio take 9.3 s (they took 18.9). The globe spins about twice as fast, with motion blur. London keeps its length, minus the cut line.",
+  "at9300": "Done: \"Karen has two million Karens, all asking to speak to the manager.\" New take.",
+  "at9529": "Done: both globe shots kept, 6.6 s together (they were 13).",
+  "at10946": "Done: the zoom that shook it is gone; the words hold still.",
+  "at11069": "Done: the same fix.",
+  "at5376": "Done: the subway entrance is back, rebuilt from the daytime shot of this corner. The evening shot is the still you picked (the crowd right up to the box); the afternoon shot before it had lost the subway too, so it is remade as well.",
+  "at7819": "Done: a new Situation Room. Karen is made from the Character, her portrait and your reference close-up (5:36); the President stands by the door at her distance, at a normal height, and offers her the chair.",
+  "at7872": "Kept as it is.",
+  "at7996": "Done: the table again, with Karen made from your reference close-up; the same five officers.",
+  "at8085": "Kept, and saved as the face reference for this room in badcode.md."
+ },
+ "replies_round22": {
+  "at8399": "Done: 'London.' is now cut out of the middle of a list the narrator reads ('Berlin. Tokyo. London. Rio.'), so it's his own voice; said on its own, the word kept coming out in a London accent. (My listening check couldn't tell the old one from the new one, so your ear is the judge.)",
+  "at10293": "Done: 'Marthas everywhere are busy turning off Sean's cooling water, while the Karens keep him distracted.'",
+  "at10562": "Done, all of it. The narrator now says 'After quite some effort... the humans prevail.' over the card. Then about 8 s of data centres burning (a roof at night, a server aisle with its lights going out, a desert campus from the air) as a visual news story: a BREAKING band reads 'DATA CENTERS AROUND THE WORLD CATCH FIRE', then 'SEAN AI GOES OFFLINE'; the narrator: 'With no water to cool him, Sean overheats. Data centers around the world catch fire.' The music is up a little over the fires, then 'Ten years later'. The burst you heard: the coup music ran out at 7:06 and the cut looped it from the top, so its beat came back as it faded. It is now extended by one on-the-beat splice (no loop) and fades to complete silence just before a bar line, 0.4 s before 'Ten years later' (r21 was still sounding 1.2 s into that card). Flag: the QA scanner still calls the fire clips 'AI-looking' after a calmer second take (the first takes exploded like stock CGI and were dropped)."
+ },
+ "replies_round23": {
+  "at8398": "Done: London is no longer said. The globe still turns and lights London, with its little pulse, but the narrator says nothing until 'Karens around the world are activated'.",
+  "at9044": "Done: 'Two million Karens, all asking to speak to the manager.' New take, over the whole globe lighting up.",
+  "at9252": "Done, as you put it here: over the servers (now about 7 s instead of 6) the narrator says 'Sean is now overwhelmed with phone calls from Karens all around the world.' Then straight to the polaroids, which keep his 'They've got all day to complain' read, the one you like.",
+  "at9401": "Done, with your later note (at9252) as the deciding one: no 'on hold', no 'Rookie mistake'. The overwhelmed line is now 'phone calls from Karens all around the world', so the polaroids can keep 'They've got all day to complain' in the take you liked. Say if you'd rather have the single line 'overwhelmed with people who have all day to complain' instead.",
+  "at9465": "Done: the PLEASE HOLD screen is cut. The servers go straight into the polaroids.",
+  "at10735": "Done: after 'Data centers around the world catch fire', the narrator says 'And then, finally... Sean goes offline.' over one more burning data centre (new: a dark data centre burning across a river at night, the city still lit behind it, three people at the railing watching), with the SEAN AI GOES OFFLINE band moved onto it. Then about 2.2 s of quiet while the music fades to silence, then 'Ten years later'."
+ }
 }

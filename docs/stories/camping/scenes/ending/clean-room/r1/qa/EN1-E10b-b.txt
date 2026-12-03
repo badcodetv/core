@@ -1,0 +1,5 @@
+FAIL  EN1-E10b-b.png  (gemini-3.5-flash)
+   ✗ text: Readable lettering 'UNDERG' on the station sign and text on newspaper stand. [background center and middle left] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ diversity: All visible facial features belong to a single ethnicity. [whole frame] → fix: describe the nearest faces one by one with heritage; give the crowd a stated mix
+   ✗ real-brand: London Underground roundel logo is clearly recognizable. [background center] → fix: describe it as plain and invented; re-roll
+   ✗ crowd-diversity: Visible faces lack ethnic representation mix. [whole frame] → fix: name a mixed London crowd (Black, South Asian, East Asian and white faces, all ages); re-roll

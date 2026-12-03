@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-fireaisle2-r22fireaisle.mp4",
+ "made": "2026-12-02T14:47:49+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. The red emergency light turns slowly. The small fires in the two racks keep burning and flicker; grey smoke thickens slowly under the ceiling and the far end of the aisle fades into haze. The rows of status lights go out, a few at a time, from the far end towards us. Nothing explodes. Sound: an alarm, fans winding down. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r22fireaisle.jpg",
+ "why": "Kai r21 at10562: the fires; QA on take 1: CGI-looking explosions, re-rolled calmer",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r22fireaisle.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "fireaisle2",
+  "frame": 31,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-02T14:45:06.869Z"
+ }
+}

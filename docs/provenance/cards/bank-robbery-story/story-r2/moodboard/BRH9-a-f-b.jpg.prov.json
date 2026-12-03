@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH9-a-f-b.jpg",
+ "made": "2026-12-02T19:42:57.637Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the two black holdalls and the hand on the left: both holdalls are empty, hanging completely flat and limp from their straps like folded cloth, and the hand on the left wears a flat matt pink leather glove. Keep the policeman, his downward look and everything else exactly as it is.",
+ "model": "Nano Banana 2.1",
+ "why": "My check: the bags still look part full; the shot is about them being empty. Left glove read as skin",
+ "parent": "/home/kai/.cache/br2-refs/BRH9-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BRH9-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "ed3dd397-607b-4c1e-a4e8-ba97887e3cc4"
+}

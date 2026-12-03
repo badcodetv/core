@@ -1,0 +1,70 @@
+{
+  "story": "bank-robbery",
+  "scene": "story-r2",
+  "prefix": "br2",
+  "title": "Bank Robbery Story, restructure",
+  "heading": "The Bank Robbery: look test for the restructure",
+  "media": "/mnt/d/badcode-videos/bank-robbery-story/story-r2",
+  "flow_project": "63d22c4b-4bb8-46c6-81a1-ac598fc01030",
+  "script": "docs/stories/bank-robbery/scenes/story/restructure-r1/ (draft-4.md, then the writers' room drafts)",
+  "moodboard_intro": "Round 1: the look test for the new structure, before anything is animated. Each frame has four takes: two with plain ski masks, and two with motorcycle helmets (Kai, 2026-12-02: helmets, \"so different to the balaclava\"). One flat colour per robber: the Guv'nor pink, Mr Red, Mr Blue, Mr Black-and-White in check. Pick a This on each frame, and say ski mask or helmet in a note. Faults left in after the checks: BR1-a a small chalk '1' on the board; BR2-b the eye opening is two holes, not one slot; BR4-b a little lettering on the police jackets; BRH3-b the papers man's gloves came out as bare hands; BRH7-b a stray fingertip by the light at the top.",
+  "beats": [
+    {
+      "key": "table",
+      "name": "1. The four at the table",
+      "at": "basement",
+      "blurb": "Meet the four masked crooks: the Guv'nor in pink with a crowbar, Mr Red, Mr Blue, Mr Black-and-White."
+    },
+    {
+      "key": "redblue",
+      "name": "2. Red and Blue",
+      "at": "basement",
+      "blurb": "Close enough to judge the heads: megaphones, a custard cream passed across. Does a robber with no face still read as a person?"
+    },
+    {
+      "key": "papers",
+      "name": "3. Mr Black-and-White",
+      "at": "basement",
+      "blurb": "The check robber holds up two front pages (blank: the lettering goes on in the edit)."
+    },
+    {
+      "key": "street",
+      "name": "4. The street",
+      "at": "dusk",
+      "blurb": "Two crowds, red smoke and blue, every back to us, the bank's front steps at the end."
+    },
+    {
+      "key": "door",
+      "name": "5. The side door",
+      "at": "dusk",
+      "blurb": "The alley: pink at the steel door with the crowbar, the check robber with holdalls, a policeman's back at the alley mouth."
+    },
+    {
+      "key": "vault",
+      "name": "6. The empty vault",
+      "at": "night",
+      "blurb": "From inside: the round door open, two robbers with torches, bare steel shelves."
+    },
+    {
+      "key": "bundle",
+      "name": "7. The bundle",
+      "at": "night",
+      "blurb": "The twist frame: one bundle of notes on a bare shelf, a pink glove just leaving it."
+    },
+    {
+      "key": "agents",
+      "name": "8. The estate agent's",
+      "at": "morning",
+      "blurb": "Four backs at the window in the four colours, keys hanging from every glove."
+    }
+  ],
+  "boards": {
+    "moodboard": "https://claude.ai/artifact/7Cwe1ijZ3gvbvEgyEvGgMM",
+    "timeline": "http://localhost:8765/t/bank-robbery/story-r2/"
+  },
+  "cut": {
+    "edl": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/r1/edl.json",
+    "preview": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/r1/preview.mp4",
+    "script": "python3 scripts/bank-robbery/animatic-r2.py --round 1"
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/r1/g7/window-pan.jpg",
+ "made": "2026-12-02T20:31:05+00:00",
+ "by": "claude",
+ "kind": "image",
+ "engine": "ffmpeg",
+ "tool": "scripts/bank-robbery/animatic-r2.py",
+ "parent": "/mnt/d/badcode-videos/bank-robbery-story/clips/short7t/s-043-cd3-window-pan.mov",
+ "why": "animatic stand-in: a frame from the old cut 7g"
+}

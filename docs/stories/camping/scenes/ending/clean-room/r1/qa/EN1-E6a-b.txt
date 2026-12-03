@@ -1,0 +1,2 @@
+FAIL  EN1-E6a-b.png  (gemini-3.5-flash)
+   ✗ text: Legible text visible on burning paper in barrel. [bottom center barrel] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

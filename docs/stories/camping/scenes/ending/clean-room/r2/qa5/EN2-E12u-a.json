@@ -1,0 +1,29 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12u-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Clear readable text 'Waitrose' on store exterior and license plate characters visible.",
+    "where": "top-left building sign and vehicle plates",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   },
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "Recognisable real-world brand 'Waitrose' displayed prominently.",
+    "where": "top-left store façade",
+    "fix": "describe it as plain and invented; re-roll"
+   },
+   {
+    "id": "staging",
+    "fail": true,
+    "evidence": "SUV is angled across white parking bay lines instead of parked parallel inside the bay.",
+    "where": "center-bottom near tent",
+    "fix": "stage the space in words: where everything is and which way it faces; regenerate, never edit a layout"
+   }
+  ]
+ }
+}

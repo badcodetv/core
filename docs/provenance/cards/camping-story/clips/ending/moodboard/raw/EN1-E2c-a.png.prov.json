@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E2c-a.png",
+ "made": "2026-12-02T15:44:02.822Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the tent, the door opening and the view out onto the wet car park at night. Move the camera to the back corner of the low tent, looking past the man from the second reference image toward the open door. He sits up in the blankets and sleeping bag, wearing a dark jacket over a grey hoodie, seen from behind at three-quarter, turning his head to look around the cramped tent: a few belongings, a bottle, a folded jumper, a plastic bag. Through the door the steel fire barrel burns on the right, rain falling on shining tarmac and other dark tents beyond. Firelight spills in across the blankets; everything else is cold and dim. He holds a corner of the blanket, puzzled, still. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, calm observational eye. Real skin texture, pores and stubble, small underplayed expressions; gritty and real. Composed for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E2 lost: from the back of the tent toward the door",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-wake.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-wake.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "cbd10732-f355-41f3-bbc1-a58efda686b6"
+}

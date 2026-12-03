@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r3/stills/d2-doorway-two-a.png",
+ "made": "2026-12-01T19:20:57.008Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "A documentary press photograph on 35mm film: natural grain visible in the shadows, muted cool colour, deep black shadows, no colour grading push.\n\nScene: the same city at night as the reference image, a different street. Under the stone porch of a closed bank a woman in her thirties and a teenage boy sit close together against the locked door, one grey blanket round both of them, hoods up. She rubs the boy's hands between hers. A carrier bag and a rucksack sit beside them. Wet steps run down to the pavement.\n\nCamera: from the bottom of the steps looking slightly up, wide, the tall dark door above them taking up most of the frame.\n\nLighting: cold light from a street lamp on one side, deep shadow behind them.\n\nDetails: real skin texture, fine natural grain, ordinary and unstyled. No readable lettering anywhere.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r2 at3054: doorways with people in them that look cold",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/9-1.png",
+ "inputs": {
+  "references": [
+   "/mnt/d/badcode-videos/camping-story/timeline/r1/stills/ref/9-1.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "0c134c24-18d9-49bf-9769-22ac5c44260c"
+}

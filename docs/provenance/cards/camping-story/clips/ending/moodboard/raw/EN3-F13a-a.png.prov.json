@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-F13a-a.png",
+ "made": "2026-12-02T20:23:05.797Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Seen through Tarquin's own eyes as he wakes, lying in this bed: a first-person view from the pillow, the grey duvet soft and close at the bottom of the frame, the tall window filling the view with the river and the bridge towers beyond in flat morning light. Everything is slightly soft and hazy, as if just opening his eyes, the edges of the frame darker. No people in view.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, storyboard frame 13: we open our eyes as Tarquin, looking out of the window of the penthouse, then cut to third person.",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN1-E9b-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E9b-b.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "abd693cb-5dcb-4469-a471-6807a289e442"
+}

@@ -1,0 +1,2 @@
+FAIL  EN1-E12d-fix-b.png  (gemini-3.5-flash)
+   ✗ real-brand: Recognizable BMW roundel logo on SUV trunk. [Vehicle tailgate in background] → fix: describe it as plain and invented; re-roll

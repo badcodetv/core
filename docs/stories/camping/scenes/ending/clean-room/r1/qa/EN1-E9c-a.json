@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E9c-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "Tower Bridge is clearly recognizable in the background reflection.",
+    "where": "bottom-right quarter",
+    "fix": "describe it as plain and invented; re-roll"
+   }
+  ]
+ }
+}

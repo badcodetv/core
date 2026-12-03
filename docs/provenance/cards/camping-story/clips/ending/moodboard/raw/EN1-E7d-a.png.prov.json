@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E7d-a.png",
+ "made": "2026-12-02T15:42:49.661Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the place: the blue and grey dome tent with its open door facing the lane, and the steel fire barrel standing just left of that door, burning pallet wood. Night, steady rain. Camera locked behind the two seated men at standing chest height, looking past their backs toward the barrel and the tent, 16:9. The man from the second reference image sits at frame left on a crate near the barrel, seen from behind and in three-quarter profile, beanie and hood dark against the flames. The man from the third reference image, in the dark jacket over the grey hoodie from the first reference image, sits at frame right on an upturned bucket, three metres away, shoulders hunched, his face turned a little to look sideways at the other man. The gap between them is the centre of the frame, and through it you see the fire and the glowing tent door; wet tarmac shines in it with orange reflections and falling rain. Faint barrels glow deep in the camp behind the tent. Fire is the only warm light; the rest is cold blue dark. Hyper-realistic documentary press photograph on 35mm film, fine grain, muted cool-neutral colour, no lens flares, calm observational eye. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E7 friendship bridge, night 1: behind their backs",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/r3-tent-sit.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/r3-tent-sit.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "3025362b-0a77-4659-8399-0bd80c4e2fdb"
+}

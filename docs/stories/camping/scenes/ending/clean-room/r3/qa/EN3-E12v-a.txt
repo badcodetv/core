@@ -1,0 +1,5 @@
+FAIL  EN3-E12v-a.png  (gemini-3.5-flash)
+   ✗ text: Readable 'Waitrose' store signage visible on building. [top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Recognizable Waitrose supermarket branding present. [top-left quarter] → fix: describe it as plain and invented; re-roll
+   ✗ staging: Black SUV touches tent directly rather than being spaced bays away. [bottom-right quarter] → fix: stage the space in words: where everything is and which way it faces; regenerate, never edit a layout
+   ✗ missing: Required empty space buffer between SUV and tent is absent. [bottom-right quarter] → fix: name the missing person or prop early in the prompt; regenerate

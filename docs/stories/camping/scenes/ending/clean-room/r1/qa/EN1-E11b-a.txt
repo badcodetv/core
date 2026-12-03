@@ -1,0 +1,4 @@
+FAIL  EN1-E11b-a.png  (gemini-3.5-flash)
+   ✗ diversity: All visible distinct faces are of the same ethnicity. [whole frame] → fix: describe the nearest faces one by one with heritage; give the crowd a stated mix
+   ✗ missing: The requested glass-walled corner office at the end of the aisle is absent. [top-right quarter] → fix: name the missing person or prop early in the prompt; regenerate
+   ✗ crowd-diversity: Background seated staff lack ethnic variation. [whole frame] → fix: name a mixed London crowd (Black, South Asian, East Asian and white faces, all ages); re-roll

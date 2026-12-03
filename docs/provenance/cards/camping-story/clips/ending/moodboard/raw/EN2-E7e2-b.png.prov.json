@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E7e2-b.png",
+ "made": "2026-12-02T16:26:11.620Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the first reference image as it is: the same camera behind the two seated men, the burning steel barrel in the middle, the lit dome tent behind, the wet car park, rain, firelight. The next night. The right-hand man has dragged his white bucket right in beside the barrel, so now both men sit close in on either side of the fire, near enough to share its heat, their knees almost touching the drum. His dark jacket is smeared with mud at the shoulders and hem, his hair flattened by rain. The left-hand man holds his palms to the flames as before. Same lens, same light, same film grain and muted cool colour, fire the only warm light. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Bridge night 2, second try: the first edit barely moved the men together",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN1-E7d-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E7d-b.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "f1f8f45d-fb2f-4131-aaa4-a83cb84d13e0"
+}

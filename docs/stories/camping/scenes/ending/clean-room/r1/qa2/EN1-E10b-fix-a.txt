@@ -1,0 +1,3 @@
+FAIL  EN1-E10b-fix-a.png  (gemini-3.5-flash)
+   ✗ text: Legible 'UNDERGROUND' text on station sign. [top center] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Recognizable London Underground roundel logo. [top center] → fix: describe it as plain and invented; re-roll

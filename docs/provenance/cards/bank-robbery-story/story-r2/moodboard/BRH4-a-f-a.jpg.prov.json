@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH4-a-f-a.jpg",
+ "made": "2026-12-02T16:17:43.290Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Edit this picture in one place only: every police officer's high-visibility jacket is bare fluorescent yellow fabric with silver reflective bands and nothing printed on it. All the rest stays as it is. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA pass 2: lettering on the police jackets",
+ "parent": "/home/kai/.cache/br2-refs/BRH4-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br2-refs/BRH4-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "e43f1790-3d18-4d6c-8a12-5b7a95ea3833"
+}

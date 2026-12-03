@@ -151,8 +151,13 @@ async function start() {
   $$('.vote button').forEach(b => b.addEventListener('click', async () => {
     const iid = b.closest('.card').dataset.id, cur = votes.get(iid)?.get(me);
     const v = cur === b.dataset.v ? null : b.dataset.v;
+    // Show the tap at once; the saved copy catches up when the write lands (it used to wait up to 4 s)
+    if (!votes.has(iid)) votes.set(iid, new Map());
+    if (v) votes.get(iid).set(me, v); else votes.get(iid).delete(me);
+    renderVotes();
     try { await db.collection('votes').doc(`${iid}__${me}`).set({ iid, by: me, v, at: Date.now() }); }
-    catch (e) { status.textContent = 'That vote did not save: ' + (e.message || e.code || 'unknown error'); }
+    catch (e) { if (cur) votes.get(iid).set(me, cur); else votes.get(iid).delete(me); renderVotes();
+      status.textContent = 'That vote did not save: ' + (e.message || e.code || 'unknown error'); }
   }));
   $$('textarea').forEach(ta => { let t; ta.addEventListener('input', () => { clearTimeout(t); t = setTimeout(async () => {
     try { await db.collection('notes').doc(`${ta.dataset.scene}__${me}`).set({ scene: ta.dataset.scene, by: me, text: ta.value.slice(0, 2000), at: Date.now() }); }

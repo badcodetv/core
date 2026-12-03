@@ -1,0 +1,3 @@
+FAIL  EN3-E12v-b.png  (gemini-3.5-flash)
+   ✗ text: Store sign displays clear readable text reading 'Waitrose'. [top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Features the recognizable real-world brand name 'Waitrose'. [top-left quarter] → fix: describe it as plain and invented; re-roll

@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH7-b.jpg",
+ "made": "2026-12-02T16:04:17.050Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "From inside the empty shelf: the camera is pressed against the back wall of a deep steel shelf in a dark strongroom, a 28mm lens looking out at shelf height. A single crisp bundle of banknotes sits square in front of the lens, seen edge-on as a dense stack of thin paper layers, held by a plain, blank pale-blue paper band. A hand in a pink leather motorcycle glove is just lifting away from it, fingers open. The hard amber beam of a small head torch, worn by someone out of frame, strikes the bundle from above and is the brightest thing here, throwing the bundle's sharp shadow back toward the camera across the grey steel. A small red standby light on an alarm keypad on the far wall adds a faint red rim to the metal edges. At the right edge, the black sleeve of a long overcoat looms, dark and out of focus. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: helmets instead of ski masks, so the gang can never be mistaken for BadCode's balaclava",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "91a404dc-2aa7-4c44-9c1f-a97b3826582b"
+}

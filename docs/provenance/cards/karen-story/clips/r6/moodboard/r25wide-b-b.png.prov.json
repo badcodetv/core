@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r25wide-b-b.png",
+ "made": "2026-12-03T10:44:00.087Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Present day, night side of the Earth seen from low orbit, through no window: the curve of the planet across the lower two thirds of the frame, a continent picked out in amber city lights under thin cloud, and scattered across it dozens of small hot orange points with faint smoke threads, each one a burning data center. A pale dawn edge along the horizon. Photoreal, clean, no grain, no spacecraft in frame. No text, no labels.",
+ "model": "Nano Banana Pro",
+ "why": "Kai r24 at10748: a zoomed-out last fire shot, two or three data centres burning, 'this is happening everywhere'",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "e5705dcf-b194-4104-8342-e5419f8bbe7d"
+}

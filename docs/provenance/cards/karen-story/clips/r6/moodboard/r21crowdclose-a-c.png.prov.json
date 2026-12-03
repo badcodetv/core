@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21crowdclose-a-c.png",
+ "made": "2026-12-01T18:54:32.422Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the first image's evening corner, camera, phone box, lamp posts, railings, blank board and @Karen, the woman of the second image, with the receiver at her ear. Bring the crowd right up to the box: about twenty-five adults of mixed ages and heritage pack the pavement between the subway railings and the box, shoulder to shoulder, the nearest an arm's length from its glass side, phones raised, laughing and craning to see her. More press close behind the box's back glass. Their feet are on the pavement around the stair opening. The two glowing green-globed lamp posts, the board and the top rail of the subway entrance show clearly above and between their heads. Karen stays unobstructed in the box, nobody in front of her.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "Kai 2026-12-01: 'there's currently a big space between the phone box and the subway. It would be more like they were very much closer to the phone box'",
+ "parent": "/home/kai/.cache/karen-r21/r21crowd25.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/karen-r21/r21crowd25.jpg",
+   "/home/kai/.cache/karen-r21/karen-portrait.png"
+  ],
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 4
+ },
+ "source_id": "50bd04e6-53e3-46ec-9491-7d99d484b1f7"
+}

@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-F18-a.png",
+ "made": "2026-12-02T20:23:33.988Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "The same misty car park, wet tarmac and painted lines, the black car with its door open on the left and the blue and grey tent on the right. Between them, standing, the man in the dark coat hugs the long-haired bearded man from the second image, who wears his dirty grey hoodie. A real, tight hug, arms round each other's backs, heads beside each other. Grey daylight, drizzle.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, storyboard frame 18: Tarquin should just give Bob a hug. That's all.",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN1-E12b-fix-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E12b-fix-b.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/bob-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "4cff44c9-e669-47f1-89ae-fc7e85468e22"
+}

@@ -1,0 +1,29 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN2-E12s-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Readable 'Waitrose' store signage and vehicle license plates visible.",
+    "where": "top-left and center-bottom",
+    "fix": "describe the surface as plain and smooth; blur small marks; re-roll if large"
+   },
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "Prominent real-world Waitrose store branding.",
+    "where": "top-left quarter",
+    "fix": "describe it as plain and invented; re-roll"
+   },
+   {
+    "id": "staging",
+    "fail": true,
+    "evidence": "SUV positioned diagonally across painted bay markings rather than aligned properly.",
+    "where": "center and bottom-right quarter",
+    "fix": "stage the space in words: where everything is and which way it faces; regenerate, never edit a layout"
+   }
+  ]
+ }
+}

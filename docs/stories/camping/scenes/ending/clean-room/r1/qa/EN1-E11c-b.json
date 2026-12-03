@@ -1,0 +1,22 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E11c-b.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "diversity",
+    "fail": true,
+    "evidence": "All visible faces belong to a single ethnic demographic.",
+    "where": "top-left quarter",
+    "fix": "describe the nearest faces one by one with heritage; give the crowd a stated mix"
+   },
+   {
+    "id": "crowd-diversity",
+    "fail": true,
+    "evidence": "Visible crowd members lack ethnic diversity.",
+    "where": "whole frame",
+    "fix": "name a mixed London crowd (Black, South Asian, East Asian and white faces, all ages); re-roll"
+   }
+  ]
+ }
+}

@@ -1,0 +1,3 @@
+FAIL  EN3-F1-a.png  (gemini-3.5-flash)
+   ✗ count: Two standing figures appear on the left instead of only one. [zoomed bottom-left quarter] → fix: state the count and name each one; regenerate
+   ✗ stray-object: An additional dark figure stands on the far left edge. [zoomed top-left quarter] → fix: leave it out of the prompt or name the clear space; re-roll

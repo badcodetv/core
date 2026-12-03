@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN1-E9c-a.png",
+ "made": "2026-12-02T15:50:11.944Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Use the first reference image for the look and the layout: the view seen through a tall glass pane and reflected in it at once, thin dark vertical frames, the pale overhang at the top of frame. The camera stands close to the window wall, angled along the glass, so one pane fills most of the frame. Through it, the grey river and the bridge with two stone towers sit in the lower middle. Laid over that view as a soft ghostly reflection is the bedroom behind: the man from the second reference image sitting bolt upright in a low bed, duvet bunched at his waist, one hand dragging down his face, staring out at the city. Reflection and city overlap like a double exposure. Even overcast light, cool tones, faint smudges on the glass. Hyper-realistic documentary press photograph on 35mm film, fine natural grain, muted cool-neutral colour, flat grey daylight. A still, observational moment. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Camping ending mood board r1, beat E9 eyes open: reflection in the glass",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/penthouse-photo.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/penthouse-photo.jpg",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "48d7f3a1-f471-491e-9e34-1e30b3182c3a"
+}

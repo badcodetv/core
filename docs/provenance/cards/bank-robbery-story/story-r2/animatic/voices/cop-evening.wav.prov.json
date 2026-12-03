@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/cop-evening.wav",
+ "made": "2026-12-02T20:22:12+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "Evening.",
+ "inputs": {
+  "profile": "Accent: British, a plain English accent from a small town.\nStyle: a police constable in his fifties on a quiet shift, mild and unbothered, a polite greeting in passing. Not performing.\nPace: unhurried.\n",
+  "profile_file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/cop-evening.note"
+ },
+ "settings": {
+  "voice": "Schedar",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "director's note"
+ }
+}

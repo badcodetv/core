@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-F15-b.png",
+ "made": "2026-12-02T20:22:46.803Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, the newspaper's front page becomes a clean plate for the edit: the top band of the page is smooth plain off-white paper, and below it the columns are soft grey blocks of small out-of-focus type. Same hand, same grip, same coat sleeve, same rainy street and walkers behind.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai, storyboard frame 15: the date looks too blatant; the masthead and date get cut in properly in the edit.",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN1-E10c-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN1-E10c-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "41cd1f6f-a64c-4117-8227-0bfe2c4780cc"
+}

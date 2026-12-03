@@ -1,0 +1,3 @@
+FAIL  EN1-E10a-fix-a.png  (gemini-3.5-flash)
+   ✗ text: Legible text visible on magazine titles like 'The Sun' on the rack. [right side] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: 'The Sun' newspaper logo appears on the display rack. [far right] → fix: describe it as plain and invented; re-roll

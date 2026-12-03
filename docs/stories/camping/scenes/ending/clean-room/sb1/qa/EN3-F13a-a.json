@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN3-F13a-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "real-brand",
+    "fail": true,
+    "evidence": "Tower Bridge is a recognizable real-world landmark.",
+    "where": "background window view",
+    "fix": "describe it as plain and invented; re-roll"
+   }
+  ]
+ }
+}

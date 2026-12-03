@@ -125,6 +125,114 @@
    "character": null,
    "why": "take 2: exhaust puffed out of the front of the car and the headlights flickered",
    "motion": "The camera does not move. One continuous shot. Rain falls through the orange streetlight. The parked car and its lights stay exactly as they are, lit the same warm gold throughout. Raindrops ring in the puddles on the pavement and the orange reflections ripple.\n\nSound: steady rain. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "m1",
+   "n": 20,
+   "still": "m1-desk-chant",
+   "duration": 5,
+   "character": null,
+   "why": "Kai r2 at482/at647",
+   "motion": "The camera does not move. One continuous shot. The man with the tie round his head roars and thumps the desk with his fist again and again; the colleagues round him shout and beat the desk in the same rhythm. The paper cups shake.\n\nSound: fists on a desk, a busy trading floor. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "m2",
+   "n": 21,
+   "still": "m2-champagne",
+   "duration": 5,
+   "character": null,
+   "why": "Kai r2 at647",
+   "motion": "The camera does not move. One continuous shot. The man sprays champagne in a long arc, swinging the bottle from side to side, laughing. The two people on the left hunch under their binders, laughing. Foam drips from the monitors.\n\nSound: fizzing spray, a busy trading floor. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "m3",
+   "n": 22,
+   "still": "m3-chair",
+   "duration": 5,
+   "character": null,
+   "why": "Kai r2 at647",
+   "motion": "The camera does not move. One continuous shot. The colleague pushes the office chair straight towards the camera down the aisle; the seated man flings his arms and howls with laughter. The woman on the left laughs, the man on the right claps.\n\nSound: chair wheels on carpet, clapping. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "m4r2",
+   "n": 23,
+   "still": "m4-mug",
+   "duration": 5,
+   "character": null,
+   "why": "Kai r2 at647: without the guy with his head in his hands (first still refused by Flow 6 times; new still m4-mug-r2-b)",
+   "motion": "The camera does not move. One continuous shot. The man keeps pouring and the foam slides down the side of the mug. The woman shakes with laughter and nudges her own mug towards him.\n\nSound: pouring, fizz. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "d1",
+   "n": 24,
+   "still": "d1-doorway",
+   "duration": 5,
+   "character": null,
+   "why": "Kai r2 at3054",
+   "motion": "The camera does not move. One continuous shot. The man shivers and tucks his hands tighter under his arms; his breath clouds in the cold air. Rain falls in the street and drips from the shutter above.\n\nSound: steady rain, a distant siren. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "d2",
+   "n": 25,
+   "still": "d2-doorway-two",
+   "duration": 5,
+   "character": null,
+   "why": "Kai r2 at3054",
+   "motion": "The camera does not move. One continuous shot. The two people on the step lean closer together; one slowly rubs the other's hands. Their breath shows in the cold. A little rain falls.\n\nSound: light rain, distant traffic. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "d3r2",
+   "n": 26,
+   "still": "d3-hands",
+   "duration": 5,
+   "character": null,
+   "why": "Kai r2 at3054 (first still refused by Flow 6 times; new still d3-hands-r2-a)",
+   "motion": "The camera does not move. One continuous shot. The cold hands shiver and rub slowly against each other. In the background the passer-by walks on out of the frame. Light rain falls.\n\nSound: light rain, footsteps going away. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "t1",
+   "n": 27,
+   "still": "t1-tent-close",
+   "duration": 5,
+   "character": null,
+   "why": "Kai r2 at3235",
+   "motion": "The camera does not move. One continuous shot. Rain runs down the tent and its fabric shivers in the wind. Drops ring in the puddles. The two shoppers walk away to the left with their trolley.\n\nSound: rain on tent fabric, wind. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s09b",
+   "n": 28,
+   "still": "s09b-wake-pov",
+   "duration": 5,
+   "character": null,
+   "why": "Kai r1: no beer, no bottles",
+   "motion": "The camera does not move. One continuous shot. The hand closes on the quilt and lets go again. The legs stay flat and covered under the bedding. Outside, the flames in the barrel leap and rain falls. The hooded figure stays standing.\n\nSound: rain on the tent, fire crackling. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "s10b",
+   "n": 29,
+   "still": "s10b-tent-sit",
+   "duration": 5,
+   "character": null,
+   "why": "Kai r2 at7439: less wide-eyed",
+   "motion": "The camera does not move. One continuous shot. The man slowly rubs the back of his neck, blinks heavily, then lowers his hand and looks out at the ground, his mouth closed, his face tired. Firelight flickers on the tent wall. Rain falls. The shadow stays still.\n\nSound: fire crackling, rain. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "d1r2",
+   "n": 34,
+   "still": "d1-doorway",
+   "duration": 5,
+   "character": null,
+   "why": "take 1: breath came out like cigarette smoke",
+   "motion": "The camera does not move. One continuous shot. The man shivers, hunches his shoulders up and tucks his hands deeper under his arms, then looks slowly down the street. Rain falls hard in the street and splashes on the paving in front of him.\n\nSound: steady rain, a distant siren. No speech, no music.\n\nThanks."
+  },
+  {
+   "key": "d2r2",
+   "n": 35,
+   "still": "d2-doorway-two",
+   "duration": 5,
+   "character": null,
+   "why": "take 1: breath like smoke, faces morphed in it",
+   "motion": "The camera does not move. One continuous shot. The two people huddle on the step with their heads together, almost still; one pulls the blanket higher over the other's knees. Thin rain falls through the lamplight and glistens on the steps.\n\nSound: light rain, distant traffic. No speech, no music.\n\nThanks."
   }
  ]
 }

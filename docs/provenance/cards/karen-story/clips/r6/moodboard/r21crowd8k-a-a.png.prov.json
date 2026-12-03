@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r21crowd8k-a-a.png",
+ "made": "2026-12-01T19:02:28.400Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the first image's corner, sun, onlookers, box and camera. Change only the woman in the box: she is @Karen, the woman of the second and third images, her exact face, age and dark auburn shoulder-length hair. She listens to the receiver with her lips closed and one eyebrow raised, patient and unimpressed.\n\nThanks.",
+ "model": "Nano Banana Pro",
+ "why": "QA: Karen's face drifts in the afternoon crowd",
+ "parent": "/home/kai/.cache/karen-r21/r21crowd8.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/karen-r21/r21crowd8.jpg",
+   "/home/kai/.cache/karen-r21/karen-portrait.png",
+   "/home/kai/.cache/karen-r21/karen-table.png"
+  ],
+  "character": "Karen"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 4
+ },
+ "source_id": "95c712cd-75c1-46f9-b426-89c10f3b3d5d"
+}

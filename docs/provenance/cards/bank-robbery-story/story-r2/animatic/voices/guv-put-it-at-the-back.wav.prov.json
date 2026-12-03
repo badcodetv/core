@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/guv-put-it-at-the-back.wav",
+ "made": "2026-12-02T20:22:14+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "Put it at the back.",
+ "inputs": {
+  "profile": "Accent: British, a plain London accent, older.\nStyle: a man in his sixties who runs the job. Quiet and unhurried, never raises his voice, says only what is needed. Talking to his crew, not performing.\nPace: unhurried.\n",
+  "profile_file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/animatic/voices/guv-put-it-at-the-back.note"
+ },
+ "settings": {
+  "voice": "Charon",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "director's note"
+ }
+}

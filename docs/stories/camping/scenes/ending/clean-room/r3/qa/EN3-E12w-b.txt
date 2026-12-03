@@ -1,0 +1,4 @@
+FAIL  EN3-E12w-b.png  (gemini-3.5-flash)
+   ✗ text: Readable text 'Waitrose' on storefront header. [top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Waitrose supermarket branding present. [top-left quarter] → fix: describe it as plain and invented; re-roll
+   ✗ missing: SUV is angled across line and adjacent to tent, not parked straight multiple bays away. [bottom-right quarter] → fix: name the missing person or prop early in the prompt; regenerate

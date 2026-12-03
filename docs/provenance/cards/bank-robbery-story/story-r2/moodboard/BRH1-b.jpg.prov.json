@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-r2/moodboard/BRH1-b.jpg",
+ "made": "2026-12-02T16:01:42.374Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Seen from high in a cobwebbed ceiling corner of a damp brick cellar under a shop, 35mm lens looking down, a soft black out-of-focus floor joist across the top right of the frame. Below, a bare bulb on a cord hangs over a wooden trestle table, glowing hot orange, the brightest thing, pooling shadows straight down under the men. Four ordinary men in black suits, white shirts, thin black ties, scuffed, ordinary full-face motorcycle helmets in flat matt colours, dark mirrored visors down, matching leather gloves: pink, red, blue, black-and-white check. Pink, in a long black overcoat, stands bent over the table gripping a short crowbar; three sit, eyes on him. Sickly green light from a bare fluorescent tube in the shop above spills down the stone stairs, where three zipped holdalls wait in shadow. A chalk blackboard of plain lines and arrows. Rust red, mildew green. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-02: helmets instead of ski masks, so the gang can never be mistaken for BadCode's balaclava",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 1
+ },
+ "source_id": "8549a686-cdec-417b-86d0-46d88cd6123b"
+}
