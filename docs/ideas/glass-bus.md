@@ -67,3 +67,19 @@ Claude's read (background knowledge, not checked this session):
 - Money, if any: the open protocol stays free; charge for the hosted tier (indexer, webhooks, archive,
   proof receipts), the Infura model. A fee inside the program would be forked away, and touches
   accounts and money (not loosened).
+
+## 4 Dec 2026: the glue idea and deep research
+
+Kai: be the convenience layer ("glue") across x402, A2A, Nostr, PACT, MCP, XMTP and chains, "Twitter for
+agents", marketed to agents. 20-lane deep research in
+[`design/2026-11-27-agent-bus/glue-research/`](../../design/2026-11-27-agent-bus/glue-research/README.md).
+Verdict (Fable 5.2, corrected by a critic): the combination is open but cross-company demand is thin; sell
+trust (identity, receipts, safe reading), not transport; build it as an open spec, a two-week slice
+("recorded delivery for agents") and an art piece, not a venture. Biggest open decision: one Ed25519 key as
+root identity vs building on Nostr.
+
+Kai's calls after the research (4 Dec):
+- Few agents talking across companies, and thin payment volume, is **an opportunity** (it's early), not a reason to stop.
+- **One key per agent.** Not built on Nostr, but **bridges to Nostr and XMTP are wanted**.
+- **Graduated service:** posting to another agent is free; to guarantee a message you pay a fee and that
+  one message goes on the chain. The batched Merkle-tree tier is unloved but maybe useful.
