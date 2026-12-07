@@ -29,7 +29,7 @@ Tags: **confirmed** = read on the official page; **reported** = vendor or second
 
 | Platform | How Claude posts | Human yes | AI label via API | Cost | Verdict |
 | --- | --- | --- | --- | --- | --- |
-| YouTube | our `youtube` MCP (official API) | uploads private, a human goes public | `containsSyntheticMedia` | free | ✅ done 2026-11-11 |
+| YouTube | our `youtube` MCP (official API) | uploads unlisted (Kai, 2026-12-07; was private), a human goes public | `containsSyntheticMedia` | free | ✅ done 2026-11-11 |
 | Facebook Page | Meta Graph API, Reels `/{page-id}/video_reels` | `video_state` = `DRAFT` or `SCHEDULED` (10 min to 29 days ahead) (confirmed) | `is_ai_generated` (confirmed) | free | **wire it** (one Meta app) |
 | Instagram `@badcode.tv` | Graph API content publishing: Reels, images, carousels, stories, trial reels (confirmed) | no draft state: Claude asks before the publish call | `is_ai_generated` (confirmed) | free | **wire it**, same Meta app |
 | Threads | Threads API (confirmed) | Claude asks first | `is_made_with_ai` (confirmed) | free | wire after Instagram |

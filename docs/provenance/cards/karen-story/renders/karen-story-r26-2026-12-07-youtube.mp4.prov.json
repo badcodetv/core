@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/renders/karen-story-r26-2026-12-07-youtube.mp4",
+ "made": "2026-12-07T12:32:30+00:00",
+ "by": "claude",
+ "kind": "cut",
+ "engine": "local",
+ "tool": "ffmpeg (picture copied, BT.709 tags; sound +4.1 dB with a limiter, -14.3 LUFS)",
+ "parent": "/mnt/d/badcode-videos/karen-story/timeline/cut-r26/preview.mp4",
+ "why": "Kai 2026-12-07: this is a wrap; sync to Drive, upload to YouTube"
+}

@@ -1,8 +1,16 @@
-# Karen story on Drive: r21 (Kai, 2026-12-01)
+# Karen story on Drive: r26 (Kai, 2026-12-07)
+
+Kai: "I think this is a wrap … get this synchronized onto Google Drive, everything we need".
+
+- `karen-story.list` is now cut r26 (8:02): every file inside the story folder that its `edl.json` plays (272: clips, voices, music, the 122 finished shots in `timeline/cut-r26/seg`, the sound stems), the `edl.json`, and the finished film `renders/karen-story-r26-2026-12-07-youtube.mp4` with its recipe card. Pushed with `scripts/drive/push-agreed.sh karen-story --go`.
+- Not in it: 53 working files outside the story folder (45 in `~/.cache/karen-seg-r26`, 8 globe renders). The finished shots in `seg/` already contain them.
+- The r21 list is kept as `karen-story-r21.list`.
+
+# Karen story on Drive: r21 (list now `karen-story-r21.list`) (Kai, 2026-12-01)
 
 Kai: "send this … upload to Google Drive so that our version is uploaded".
 
-- `karen-story.list` is now cut r21: every file inside the story folder that its `edl.json` plays (clips, voices, music, the 119 finished shots in `timeline/cut-r21/seg`, the sound stems), the `edl.json`, and the finished film `renders/karen-story-r21-2026-12-01-youtube.mp4`. Pushed with `scripts/drive/push-agreed.sh karen-story --go`.
+- `karen-story-r21.list` (was `karen-story.list`) is cut r21: every file inside the story folder that its `edl.json` plays (clips, voices, music, the 119 finished shots in `timeline/cut-r21/seg`, the sound stems), the `edl.json`, and the finished film `renders/karen-story-r21-2026-12-01-youtube.mp4`. Pushed with `scripts/drive/push-agreed.sh karen-story --go`.
 - **No Premiere project in it:** r21 is not in Premiere. Nothing of Jack's was touched.
 - Not in it: 49 working files outside the story folder (the globe renders, polaroids and cards, two GPOM clips). The finished shots in `seg/` already contain them.
 - The list below (Jack's) is kept as `karen-story-karen-v4.list`.

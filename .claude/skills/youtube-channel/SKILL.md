@@ -12,16 +12,17 @@ are in [`docs/youtube/README.md`](../../../docs/youtube/README.md). This file is
 ## Standing rulings
 
 - **Going public is a human click in Studio.** Kai, 2026-11-11: managing the videos is the job, not
-  publishing them. Uploads go up **private**. Only set unlisted, public or a schedule when Kai or Jack has
+  publishing them. Uploads go up **unlisted** (Kai, 2026-12-07: "we're now going to just do unlisted rather than
+  private"; watchable by link, not listed or searchable). Only set private, public or a schedule when Kai or Jack has
   asked for that video, in words.
 - **Public is final (Kai, 2026-11-12).** YouTube cannot replace a video's file, not through the API and not in
-  Studio: a new cut is always a new video ID that starts at zero views. So recut freely while private (re-uploading
+  Studio: a new cut is always a new video ID that starts at zero views. So recut freely while unlisted (re-uploading
   costs nothing), and go public only on a locked cut. After public: small fixes in the Studio editor (it can only
   remove: trim, cut a section, blur, swap music; views kept); a real recut is a new upload, with the old video
-  pointing at it (card or end screen, pinned comment, description line). **Replacing a private video** = upload the
-  new cut private, copy title, description, tags, category and thumbnail across, retitle the old one
-  "… (replaced <date>)", then `youtube_delete_video` (title check; private only) deletes it (added 2026-11-19).
-- **Delete as we go; the latest wins (Kai, 2026-11-19).** Private uploads are review copies between Kai and Jack, not published candidates. Each film or video keeps ONE private copy: the newest upload. When a new cut goes up, the older one is retitled "(replaced <date>)" the same day and deleted with `youtube_delete_video`; when the cut locks, that same video is the one made public.
+  pointing at it (card or end screen, pinned comment, description line). **Replacing a review copy** = upload the
+  new cut unlisted, copy title, description, tags, category and thumbnail across, retitle the old one
+  "… (replaced <date>)", then `youtube_delete_video` (title check; refuses public) deletes it (added 2026-11-19).
+- **Delete as we go; the latest wins (Kai, 2026-11-19).** Unlisted (or older private) uploads are review copies between Kai and Jack, not published candidates. Each film or video keeps ONE review copy: the newest upload. When a new cut goes up, the older one is retitled "(replaced <date>)" the same day and deleted with `youtube_delete_video`; when the cut locks, that same video is the one made public.
 - **Every video carries the AI label** (YouTube's "altered or synthetic content"). Kai, 2026-11-12.
   `youtube_upload` sets it by default; `youtube_label_ai` labels anything else (Jack's hand uploads).
   🔴 YouTube **accepts** this label but **never reads it back**, so `docs/youtube/log.jsonl` is the only
@@ -62,7 +63,7 @@ are in [`docs/youtube/README.md`](../../../docs/youtube/README.md). This file is
 
 **Uploading a new cut:** run the delivery QC first (`scripts/delivery-qc.sh`, the `video-fx` skill). Then
 `youtube_upload` with the file (a `D:\…` path works) and the title Kai or Jack gave. Leave the label on and
-privacy at private, then go to step 4.
+privacy at unlisted (the default), then go to step 4.
 
 ## Where growth guidance lives
 

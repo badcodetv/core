@@ -6,9 +6,9 @@ Kai, 2026-11-11: stop clicking through YouTube Studio by hand. The `youtube` MCP
 (`packages/youtube-mcp/`) manages the BadCode channel through Google's official **YouTube Data API
 v3**: upload, edit titles / descriptions / tags, thumbnails, playlists, and a list of every video.
 
-**Going public stays a human click in Studio.** Uploads land **private** by default; Kai or Jack
-flips them public. (The tools can set unlisted / public / a scheduled release, but only when one of
-you has asked for that video in words.)
+**Going public stays a human click in Studio.** Uploads land **unlisted** by default (Kai, 2026-12-07; private
+before that): watchable by link, not listed or searchable. Kai or Jack flips them public. (The tools can set
+private / public / a scheduled release, but only when one of you has asked for that video in words.)
 
 ## What's in this folder
 
@@ -24,12 +24,12 @@ you has asked for that video in words.)
 | `youtube_status` | Set up? Signed in? **Which channel** (check it says BadCode). Gives the next setup step if not. |
 | `youtube_list_videos` | Every video, private and scheduled too, newest first, with counts, `isShort` (vertical/square and ≤3 min, from the file; the API has no Shorts flag) and `aiLabel`. Refreshes `channel.json`. |
 | `youtube_get_video` | One video in full. Takes an id or any YouTube / Studio link. |
-| `youtube_upload` | Upload a file (WSL or `D:\…` path; big files fine, resumable). Private by default, no subscriber ping. The **AI label** ("altered or synthetic content") is **on by default** (Kai, 2026-11-12: every video carries it). Optional thumbnail and playlists. |
+| `youtube_upload` | Upload a file (WSL or `D:\…` path; big files fine, resumable). Unlisted by default (Kai, 2026-12-07), no subscriber ping. The **AI label** ("altered or synthetic content") is **on by default** (Kai, 2026-11-12: every video carries it). Optional thumbnail and playlists. |
 | `youtube_label_ai` | Puts the AI label on every video the log has no record of labelling (e.g. Jack's hand uploads). 🔴 YouTube accepts the label but never reads it back, so `log.jsonl` is the only record of which videos have it. |
 | `youtube_update_video` | Change only the fields you pass; the rest is kept. Tags are replaced as a whole list. |
 | `youtube_update_channel` | The channel itself: description (About text, 1,000 characters, first ~130 on the header), keywords, country, language, trailer for visitors who haven't subscribed. Only what you pass changes. Pass nothing to read it. **Studio only:** name, handle, profile picture, links row. |
 | `youtube_set_thumbnail` | PNG/JPEG under 2 MB, 1280×720 ideal. Needs the channel phone-verified: `youtube_status` must show `longUploadsStatus: "allowed"`; `"eligible"` means not yet. The files live in `D:\badcode-videos\youtube\thumbnails\` (`<videoId>-<story>-<seconds>s.jpg`). |
-| `youtube_delete_video` | Deletes a video for good (no undo). Guards: `confirmTitle` must match the current title exactly; public or unlisted videos are refused unless `allowNonPrivate` (only when Kai or Jack named the video). Writes the title, description and tags to `log.jsonl` first. For replaced review copies: retitle "(replaced <date>)", then delete (Kai, 2026-11-19). |
+| `youtube_delete_video` | Deletes a video for good (no undo). Guards: `confirmTitle` must match the current title exactly; public videos are refused unless `allowNonPrivate` (only when Kai or Jack named the video). Writes the title, description and tags to `log.jsonl` first. For replaced review copies: retitle "(replaced <date>)", then delete (Kai, 2026-11-19). |
 | `youtube_playlists` | List, create, add a video. |
 | `youtube_categories` | Category ids. Default on upload is `1` (Film & Animation); `10` Music, `25` News & Politics. |
 

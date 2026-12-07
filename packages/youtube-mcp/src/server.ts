@@ -3,9 +3,10 @@
  * The `youtube` MCP server — manages the BadCode YouTube channel through the YouTube Data API v3.
  * Setup and the house rules: docs/youtube/README.md.
  *
- * 🔑 Uploads default to PRIVATE. Going public is a human click in Studio (Kai, 2026-11-11: "we
- * don't really need to automate going from private to public"). The tools CAN set unlisted /
- * public / a scheduled release, but only when Kai or Jack has asked for that video, in words.
+ * 🔑 Uploads default to UNLISTED (Kai, 2026-12-07: "we're now going to just do unlisted rather than
+ * private"): a review copy anyone with the link can watch, not listed or searchable. Going public is
+ * still a human click in Studio (Kai, 2026-11-11). The tools CAN set private / public / a scheduled
+ * release, but only when Kai or Jack has asked for that video, in words.
  *
  * Every change is written to docs/youtube/log.jsonl and the snapshot docs/youtube/channel.json is
  * refreshed, so git shows what changed on the channel and when.
@@ -172,8 +173,9 @@ server.registerTool(
   'youtube_upload',
   {
     description:
-      'Upload a video file to the BadCode channel (resumable; big files are fine, this can take minutes). PRIVATE by ' +
-      'default: making it public is a human click in Studio unless Kai or Jack asked for unlisted/public/a schedule. ' +
+      'Upload a video file to the BadCode channel (resumable; big files are fine, this can take minutes). UNLISTED by ' +
+      'default (Kai, 2026-12-07): a review copy, watchable by link only. Making it public is a human click in Studio ' +
+      'unless Kai or Jack asked for public/private/a schedule. ' +
       'Optionally sets a thumbnail and adds it to playlists. Logged to docs/youtube/log.jsonl. Before writing the title ' +
       'and description: docs/marketing/the-reader.md, docs/voice.md, docs/using-ai.md, and no spoilers in the description.',
     inputSchema: {
@@ -189,11 +191,11 @@ server.registerTool(
             'it; docs/using-ai.md discloses at the point of consumption). Only pass false if Kai or Jack said so.',
         ),
       categoryId: z.string().default('1').describe('"1" Film & Animation (default), "10" Music, "24" Entertainment, "25" News & Politics. youtube_categories lists all.'),
-      privacyStatus: privacy.default('private'),
+      privacyStatus: privacy.default('unlisted'),
       publishAt: z.string().optional().describe('ISO 8601 time for a scheduled release. Needs privacyStatus "private".'),
       madeForKids: z.boolean().default(false),
       defaultLanguage: z.string().optional().describe('e.g. "en-GB".'),
-      notifySubscribers: z.boolean().default(false).describe('Off by default: a private upload should not ping anyone.'),
+      notifySubscribers: z.boolean().default(false).describe('Off by default: a review copy should not ping anyone.'),
       thumbnail: z.string().optional().describe('PNG or JPEG, under 2 MB, 1280×720 ideal.'),
       playlistIds: z.array(z.string()).optional(),
     },
@@ -305,8 +307,9 @@ server.registerTool(
     description:
       'Delete a video from the channel FOR GOOD (no undo, no bin; its link and views are gone). For replaced review ' +
       'copies (Kai, 2026-11-19: "delete as we go, the latest wins"): retitle the old copy "(replaced <date>)" first, then ' +
-      'delete it. Guards: `confirmTitle` must equal the video\'s current title exactly, and a public or unlisted video ' +
-      'is refused unless `allowNonPrivate` is true (only when Kai or Jack named that video). The full title, ' +
+      'delete it. Guards: `confirmTitle` must equal the video\'s current title exactly, and a public video ' +
+      'is refused unless `allowNonPrivate` is true (only when Kai or Jack named that video). Private and unlisted ' +
+      'review copies may go (uploads are unlisted since Kai, 2026-12-07). The full title, ' +
       'description and tags are written to docs/youtube/log.jsonl before the delete, so the words are never lost.',
     inputSchema: {
       videoId: z.string().describe('The id or a link.'),
@@ -320,8 +323,8 @@ server.registerTool(
       const v = summarise(await yt.getVideo(id))
       if (v.title !== confirmTitle)
         throw new Error(`Title check failed: the video is "${v.title}", not "${confirmTitle}". Nothing deleted.`)
-      if (v.privacyStatus !== 'private' && !allowNonPrivate)
-        throw new Error(`"${v.title}" is ${v.privacyStatus}, not private. Nothing deleted; pass allowNonPrivate only if Kai or Jack named it.`)
+      if (v.privacyStatus === 'public' && !allowNonPrivate)
+        throw new Error(`"${v.title}" is public. Nothing deleted; pass allowNonPrivate only if Kai or Jack named it.`)
       appendLog(RECORD_DIR, {
         action: 'delete',
         videoId: id,
