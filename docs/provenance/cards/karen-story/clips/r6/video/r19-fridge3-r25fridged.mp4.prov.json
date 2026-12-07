@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-fridge3-r25fridged.mp4",
+ "made": "2026-12-04T17:03:39+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Static locked-off shot, filmed on 35mm film with natural grain and soft daylight. An ordinary weekday morning in a lived-in family kitchen. In the background the woman and the man stand at the counter: she slowly turns a page of a newspaper, he holds his coffee mug and glances at his phone. Very little movement, relaxed and real, like a documentary. Neither of them looks at the fridge. In the foreground the fridge's screen holds a steady warm gold glow. Sound: a quiet kitchen, a clock ticking, birds outside. No music, no speech.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r25fridged.jpg",
+ "why": "QA pass 3: takes 1-2 flagged ai-look/plastic skin; filmic handheld-free realism, minimal motion",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r25fridged.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "fridge3",
+  "frame": 38,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T17:01:47.292Z"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dc-cables-c-a.png",
+ "made": "2026-12-04T19:24:23.944Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only this: every cable tag, sticker and label is a plain blank white or coloured band with nothing written on it, and every panel surface is smooth and unmarked. Keep everything else exactly as it is: the framing, the tangle of cables, the blazing lights, the film grain and colour.",
+ "model": "Nano Banana Pro",
+ "why": "QA pass 2: legible cable labels; labels made blank",
+ "parent": "/home/kai/.cache/karen-dc26/r26dc-cables-b.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/karen-dc26/r26dc-cables-b.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "7ce2a9a1-401f-48e0-8f57-fa7ab2a638ce"
+}

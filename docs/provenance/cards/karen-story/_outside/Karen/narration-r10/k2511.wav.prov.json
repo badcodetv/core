@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/_outside/Karen/narration-r10/k2511.wav",
+ "made": "2026-12-04T16:19:35+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.8-flash-tts",
+ "prompt": "I'll be leaving a review.",
+ "inputs": {
+  "profile": "",
+  "profile_file": null
+ },
+ "settings": {
+  "voice": "Sulafat",
+  "style": "An indignant, entitled customer on the phone to a call centre, furious, clipped and cutting, utterly sure she is right.",
+  "channels": 2,
+  "wrapper": "none (plain) + speech_metadata.style"
+ }
+}

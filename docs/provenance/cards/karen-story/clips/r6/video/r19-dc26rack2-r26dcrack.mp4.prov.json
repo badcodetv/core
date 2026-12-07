@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-dc26rack2-r26dcrack.mp4",
+ "made": "2026-12-04T19:42:41+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Static locked-off shot. The gold and amber lights flicker frantically and the small red warning lights flash. A thin wisp of smoke curls up slowly through the light from the hot rack. Nothing else moves. The camera does not move at all. Sound: a dense electrical hum, frantic clicking relays, a rising whine. No music, no speech.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dcrack.jpg",
+ "why": "Kai r25 note at10218 (busy, overheating racks); QA pass 2: take 1's camera push warped the cables / showed small labels, so the camera is locked",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dcrack.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "dc26rack2",
+  "frame": 47,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T19:39:02.408Z"
+ }
+}

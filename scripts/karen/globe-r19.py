@@ -2,6 +2,7 @@
 """Karen r19: the control-room globe, drawn in code (Natural Earth, public domain), so every red dot sits on its real city.
 
     python3 scripts/karen/globe-r19.py city <from> <to> <out.mp4> [seconds]     # a close crop: the world turns, the city lights
+    python3 scripts/karen/globe-r19.py blaze|calm <out.mp4> <seconds>   # r25: the world alight / every light out
     python3 scripts/karen/globe-r19.py wide <clip.mp4> <out.mp4> dark|lit [ss] [seconds]   # the globe put into a Flow control-room clip
 
 The room is Flow's (r19globe-dark.jpg or a clip from it); only the sphere is replaced. Earlier cities stay lit.
@@ -176,6 +177,20 @@ def blaze(out, secs):
     p.stdin.close(); p.wait()
 
 
+def calm(out, secs):
+    """r25: the close crop, the world turning with every red light out (Sean has hung up)."""
+    tex = texture(); rng = np.random.default_rng(13); n = int(secs * FPS); k = 2.0; ox, oy = 477, 4
+    room = Image.open(MB / 'r19globe-dark.jpg').convert('RGB').resize((W, H)).crop((ox, oy, ox + 960, oy + 540)).resize((W, H), Image.LANCZOS)
+    room = np.asarray(room.filter(ImageFilter.GaussianBlur(5)), np.float32)
+    g = ((CX - ox) * k, (CY - oy) * k, RX * k, RY * k)
+    p = writer(out)
+    for f in range(n):
+        t = f / FPS; lat0, lon0 = 14, -75 - 6 * t
+        s, cov = sphere(tex, lat0, lon0, W, H, g)
+        p.stdin.write(finish(room * (1 - cov[..., None]) + s * cov[..., None], rng).tobytes())
+    p.stdin.close(); p.wait()
+
+
 def wide(clip, out, mode, ss, secs):
     tex = texture(); rng = np.random.default_rng(5); n = int(secs * FPS)
     rd = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(ss), '-i', str(clip), '-t', str(secs), '-vf', f'scale={W}:{H}:flags=lanczos,fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
@@ -209,4 +224,5 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if a[0] == 'city': city(a[1], a[2], a[3], float(a[4]) if len(a) > 4 else 3.4)
     elif a[0] == 'blaze': blaze(a[1], float(a[2]))
+    elif a[0] == 'calm': calm(a[1], float(a[2]))
     else: wide(a[1], a[2], a[3], float(a[4]) if len(a) > 4 else 0, float(a[5]) if len(a) > 5 else 8)

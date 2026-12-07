@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-dc26cables-r26dccables.mp4",
+ "made": "2026-12-04T19:31:13+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Camera locked off, a very slow push in. Every port light on the crammed rack flickers and blinks frantically and out of step, amber, green and red, faster and faster, as if the rack is taking millions of calls at once. The red warning light pulses. The cables tremble slightly with the fans' airflow. Sound: a dense electrical hum, frantic clicking relays, a rising whine. No music, no speech.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dccables.jpg",
+ "why": "Kai r25 note at10218: busy, overloaded, overheating data-centre cuts (from Unsplash photos, restyled)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dccables.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "dc26cables",
+  "frame": 40,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T19:29:20.860Z"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/_outside/Karen/narration-r10/lvl_k2518.wav",
+ "made": "2026-12-04T16:20:38+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "ffmpeg",
+ "tool": "scripts/karen/finish-voice-r4.py",
+ "parent": "/mnt/d/badcode-videos/karen-story/_outside/Karen/narration-r10/k2518.wav",
+ "why": "trimmed -55 dB/0.12 s, levelled -11.9 -> -18 LUFS"
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dc-fibre-c-a.png",
+ "made": "2026-12-04T19:21:00.707Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only this: every module panel, rack rail and cable tag is plain and smooth with nothing printed or handwritten on it, just blank metal and blank tags. Keep everything else exactly as it is: the framing, the yellow fibre cables, the amber lights, the red glow, the film grain and colour.",
+ "model": "Nano Banana Pro",
+ "why": "QA pass 2: readable panel labels and cable tags; made blank",
+ "parent": "/home/kai/.cache/karen-dc26/r26dc-fibre-b.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/karen-dc26/r26dc-fibre-b.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "5a4a04ce-40f4-46a7-8208-e06a1eaed1ef"
+}

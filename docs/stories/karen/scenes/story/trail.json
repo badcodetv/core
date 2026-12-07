@@ -308,5 +308,21 @@
    "last fire re-made away from water, no narrator, the band does it (at10691, at10704)",
    "song fades out 1 s earlier at the end (at11297)"
   ]
+ },
+ {
+  "at": "2026-12-04T16:47:28+00:00",
+  "stage": "timeline",
+  "round": 25,
+  "url": "http://localhost:8765/t/karen/story/",
+  "what": "Cut r25: the new ending (Kai and Tom, ending-r25.md): Sean quits and moves into a fridge; no water, no fires; 8:22",
+  "rebuild": "KAREN_SEG=~/.cache/karen-seg-r25 python3 scripts/karen/story-cut-r25.py"
+ },
+ {
+  "at": "2026-12-04T19:57:20+00:00",
+  "stage": "timeline",
+  "round": 26,
+  "url": "http://localhost:8765/t/karen/story/",
+  "what": "Cut r26: Kai's four notes on r25 (quieter song under Viral, no phone hand-over, roar fades, data centre as frantic racks with no Sean screens, lights out on the hang-up, Sean's face on the fridge, no epilogue card); 8:02",
+  "rebuild": "KAREN_SEG=~/.cache/karen-seg-r26 python3 scripts/karen/story-cut-r26.py"
  }
 ]

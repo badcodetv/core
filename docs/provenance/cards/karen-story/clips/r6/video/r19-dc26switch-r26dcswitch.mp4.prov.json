@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-dc26switch-r26dcswitch.mp4",
+ "made": "2026-12-04T19:35:14+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Camera locked off, a very slow push in. All the amber port lights on the three switches blink frantically, flickering faster and faster, out of step. The red status screens flash on and off like alarms. The cables shiver slightly. Sound: a dense electrical hum, frantic clicking relays, a rising whine. No music, no speech.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dcswitch.jpg",
+ "why": "Kai r25 note at10218: busy, overloaded, overheating data-centre cuts (from Unsplash photos, restyled)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dcswitch.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "dc26switch",
+  "frame": 42,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T19:29:59.910Z"
+ }
+}

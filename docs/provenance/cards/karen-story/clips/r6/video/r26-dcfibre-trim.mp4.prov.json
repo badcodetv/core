@@ -1,0 +1,12 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r26-dcfibre-trim.mp4",
+ "made": "2026-12-04T19:38:44+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "ffmpeg",
+ "tool": "ffmpeg",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-dc26fibre-r26dcfibre.mp4",
+ "why": "QA pass 2: the clip cross-faded into itself mid-way; trimmed",
+ "prompt": "-ss 0 -t 3.6 (before the clip dissolves into itself at ~4 s)"
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-fridge2-r25fridged.mp4",
+ "made": "2026-12-04T16:28:48+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Camera locked off, no camera movement. A quiet sunny weekday morning in the family kitchen. In the background the woman leans on the counter and slowly sips tea from a white mug, then lowers it; the man beside her reads his phone and scrolls once with his thumb, then takes a sip of coffee. Small, slow, natural movements; their hands stay on their mugs and phone. Neither of them looks towards the fridge. In the foreground the fridge's screen keeps its steady warm gold glow. Sunlight through the window. Sound: a quiet kitchen, birds outside. No music, no speech.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r25fridged.jpg",
+ "why": "Kai and Tom 2026-12-04 (ending-r25.md 5a): Sean wanted an easy life, so he moved into a family fridge in New Jersey; the first still (with a boy) was refused by Flow on upload, so the morning kitchen was re-made with two adults; QA pass 2: take 1 warped her hands and the lunchbox lid, so fewer hand movements",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r25fridged.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "fridge2",
+  "frame": 37,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T16:27:08.270Z"
+ }
+}

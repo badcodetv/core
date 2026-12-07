@@ -1,0 +1,314 @@
+{
+ "title": "Karen Ending Inspiration",
+ "eyebrow": "Karen Ending · Unsplash inspiration",
+ "round": 1,
+ "heading": "Karen Ending: inspiration from real photos",
+ "intro": "Real photos from Unsplash, one row per search, as a starting point for the generated stills (never a frame of the film). In each row: pick a photo and say whether it is for the look (colour, light, grain), the layout (where things are, where the camera stands) or both. Or pick none and say: use the story's own, or search again (the note says for what).",
+ "sections": [
+  {
+   "h": "Searches",
+   "lede": "Photos by their Unsplash photographers, named under each one.",
+   "groups": [
+    {
+     "slot": "ref-1",
+     "title": "network switch blinking lights cables",
+     "round": 1,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "PSpf_XgOM5w",
+       "src": "unsplash/PSpf_XgOM5w.jpg",
+       "label": "a bunch of blue wires connected to each other · Scott Rodgerson"
+      },
+      {
+       "id": "40XgDxBfYXM",
+       "src": "unsplash/40XgDxBfYXM.jpg",
+       "label": "blue UTP cord · Jordan Harrison"
+      },
+      {
+       "id": "c-lSQecD9oI",
+       "src": "unsplash/c-lSQecD9oI.jpg",
+       "label": "a rack of servers with wires and wires attached to them · Yuriy Vertikov"
+      },
+      {
+       "id": "dyUp7WPu5q4",
+       "src": "unsplash/dyUp7WPu5q4.jpg",
+       "label": "a close up of a network with wires connected to it · Albert Stoynov"
+      },
+      {
+       "id": "eVWWr6nmDf8",
+       "src": "unsplash/eVWWr6nmDf8.jpg",
+       "label": "Fiber optic cables connected to a network switch in a server · Kirill Sh"
+      },
+      {
+       "id": "kEOLkJksbc8",
+       "src": "unsplash/kEOLkJksbc8.jpg",
+       "label": "black and red audio mixer · Nathan Dumlao"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    },
+    {
+     "slot": "ref-2",
+     "title": "server room racks",
+     "round": 1,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "ufT32_VFS-I",
+       "src": "unsplash/ufT32_VFS-I.jpg",
+       "label": "Technician working on server equipment with tools · Valentin Lacoste"
+      },
+      {
+       "id": "Au6-AcBY-rg",
+       "src": "unsplash/Au6-AcBY-rg.jpg",
+       "label": "A technician works on a server rack with electronic equipmen · Valentin Lacoste"
+      },
+      {
+       "id": "iZe21DzHnUg",
+       "src": "unsplash/iZe21DzHnUg.jpg",
+       "label": "Close-up of server cooling fans in a vibrant data center · Winston Chen"
+      },
+      {
+       "id": "XkdQTjikmjI",
+       "src": "unsplash/XkdQTjikmjI.jpg",
+       "label": "White rectangular towers with copper wiring connected to a c · Brecht Corbeel"
+      },
+      {
+       "id": "UpkcO_xS5k0",
+       "src": "unsplash/UpkcO_xS5k0.jpg",
+       "label": "Server rack filled with network and electronic equipment · Valentin Lacoste"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    },
+    {
+     "slot": "ref-3",
+     "title": "data center aisle",
+     "round": 1,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    },
+    {
+     "slot": "ref-4",
+     "title": "server rack cables mess",
+     "round": 1,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "PSpf_XgOM5w",
+       "src": "unsplash/PSpf_XgOM5w.jpg",
+       "label": "a bunch of blue wires connected to each other · Scott Rodgerson"
+      },
+      {
+       "id": "c-lSQecD9oI",
+       "src": "unsplash/c-lSQecD9oI.jpg",
+       "label": "a rack of servers with wires and wires attached to them · Yuriy Vertikov"
+      },
+      {
+       "id": "zFYUsLk_50Y",
+       "src": "unsplash/zFYUsLk_50Y.jpg",
+       "label": "electronic wire lot · Massimo Botturi"
+      },
+      {
+       "id": "3Nwt6w-KU3E",
+       "src": "unsplash/3Nwt6w-KU3E.jpg",
+       "label": "Black cables and wires connected to the back of modular LED  · Kier in Sight Archives"
+      },
+      {
+       "id": "ca9Ex6yVRgw",
+       "src": "unsplash/ca9Ex6yVRgw.jpg",
+       "label": "a rack with many wires and wires attached to it · Yuriy Vertikov"
+      },
+      {
+       "id": "40XgDxBfYXM",
+       "src": "unsplash/40XgDxBfYXM.jpg",
+       "label": "blue UTP cord · Jordan Harrison"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    },
+    {
+     "slot": "ref-5",
+     "title": "server room red light",
+     "round": 1,
+     "line": "Pick a photo and say what it is for, or choose what to do instead.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "OnI_TNcIv9U",
+       "src": "unsplash/OnI_TNcIv9U.jpg",
+       "label": "a rack of electronic equipment in a dark room · Tyler"
+      },
+      {
+       "id": "vSprjjDbu60",
+       "src": "unsplash/vSprjjDbu60.jpg",
+       "label": "a close up of a server in a server room · Tyler"
+      },
+      {
+       "id": "Kqg_6JPhxRk",
+       "src": "unsplash/Kqg_6JPhxRk.jpg",
+       "label": "a close up of a computer in a dark room · Tyler"
+      },
+      {
+       "id": "zMrGQu21qcU",
+       "src": "unsplash/zMrGQu21qcU.jpg",
+       "label": "a close up of a green light in a server · Tyler"
+      },
+      {
+       "id": "UpkcO_xS5k0",
+       "src": "unsplash/UpkcO_xS5k0.jpg",
+       "label": "Server rack filled with network and electronic equipment · Valentin Lacoste"
+      },
+      {
+       "id": "eqd0f78u9nI",
+       "src": "unsplash/eqd0f78u9nI.jpg",
+       "label": "a close up of a rack of computer equipment · Tyler"
+      }
+     ],
+     "uses": [
+      {
+       "id": "look",
+       "label": "The look",
+       "hint": "colour, light, grain"
+      },
+      {
+       "id": "layout",
+       "label": "The layout",
+       "hint": "where things are, where the camera stands"
+      },
+      {
+       "id": "both",
+       "label": "Both"
+      }
+     ],
+     "instead": [
+      {
+       "id": "story",
+       "label": "Use the story's own",
+       "hint": "the story's look and its own frames already set this"
+      },
+      {
+       "id": "more",
+       "label": "Search again",
+       "hint": "say in the note what to search for"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

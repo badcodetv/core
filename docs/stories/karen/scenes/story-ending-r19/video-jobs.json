@@ -303,6 +303,110 @@
    "character": null,
    "why": "Kai r23 at10691; QA on take 1: the neighbours frozen like a still photo, re-rolled with small actions",
    "motion": "Handheld from the middle of the street, a slow small step forward. Night. At the end of the street the dark data centre's roof burns and black smoke rolls up into the sky, lit orange from beneath. The neighbours are alive: the man in the white dressing gown turns his head to say something to the woman beside him, she folds her arms against the cold, a man on the right lifts his phone to film the fire, another shifts his weight and puts his hands in his pockets. Breath steams in the cold air. Nothing explodes. Sound: a distant roar of fire, low voices, a dog barking, a siren far off. No music.\n\nThanks."
+  },
+  {
+   "key": "fridge",
+   "n": 36,
+   "still": "r25fridged",
+   "character": null,
+   "why": "Kai and Tom 2026-12-04 (ending-r25.md 5a): Sean wanted an easy life, so he moved into a family fridge in New Jersey; the first still (with a boy) was refused by Flow on upload, so the morning kitchen was re-made with two adults",
+   "motion": "Camera locked off, no camera movement. A sunny weekday morning in the family kitchen. In the background the woman keeps packing a lunchbox, folding a sandwich into it and closing the lid; the man sips his coffee and scrolls his phone with his thumb. Neither of them looks towards the fridge. In the foreground the fridge's screen keeps its steady warm gold glow. Soft morning light, dust in the sunbeam. Sound: quiet kitchen sounds, a spoon on a bowl, a lunchbox lid clicking shut, birds outside. No music, no speech.\n\nThanks."
+  },
+  {
+   "key": "fridge2",
+   "n": 37,
+   "still": "r25fridged",
+   "character": null,
+   "why": "Kai and Tom 2026-12-04 (ending-r25.md 5a): Sean wanted an easy life, so he moved into a family fridge in New Jersey; the first still (with a boy) was refused by Flow on upload, so the morning kitchen was re-made with two adults; QA pass 2: take 1 warped her hands and the lunchbox lid, so fewer hand movements",
+   "motion": "Camera locked off, no camera movement. A quiet sunny weekday morning in the family kitchen. In the background the woman leans on the counter and slowly sips tea from a white mug, then lowers it; the man beside her reads his phone and scrolls once with his thumb, then takes a sip of coffee. Small, slow, natural movements; their hands stay on their mugs and phone. Neither of them looks towards the fridge. In the foreground the fridge's screen keeps its steady warm gold glow. Sunlight through the window. Sound: a quiet kitchen, birds outside. No music, no speech.\n\nThanks."
+  },
+  {
+   "key": "fridge3",
+   "n": 38,
+   "still": "r25fridged",
+   "character": null,
+   "why": "QA pass 3: takes 1-2 flagged ai-look/plastic skin; filmic handheld-free realism, minimal motion",
+   "motion": "Static locked-off shot, filmed on 35mm film with natural grain and soft daylight. An ordinary weekday morning in a lived-in family kitchen. In the background the woman and the man stand at the counter: she slowly turns a page of a newspaper, he holds his coffee mug and glances at his phone. Very little movement, relaxed and real, like a documentary. Neither of them looks at the fridge. In the foreground the fridge's screen holds a steady warm gold glow. Sound: a quiet kitchen, a clock ticking, birds outside. No music, no speech.\n\nThanks."
+  },
+  {
+   "key": "dc26fans",
+   "n": 39,
+   "still": "r26dcfans",
+   "character": null,
+   "why": "Kai r25 note at10218: busy, overloaded, overheating data-centre cuts (from Unsplash photos, restyled)",
+   "motion": "Camera locked off, a very slow push in. The big server cooling fans spin flat out, blurring with speed. Heat haze shimmers and wobbles in the air in front of the hot copper pipes. The red overheat warning lamp flashes on and off. The amber light flickers as if the power is straining. Sound: a howling roar of fans, a high electrical whine, a warning beep. No music, no speech.\n\nThanks."
+  },
+  {
+   "key": "dc26cables",
+   "n": 40,
+   "still": "r26dccables",
+   "character": null,
+   "why": "Kai r25 note at10218: busy, overloaded, overheating data-centre cuts (from Unsplash photos, restyled)",
+   "motion": "Camera locked off, a very slow push in. Every port light on the crammed rack flickers and blinks frantically and out of step, amber, green and red, faster and faster, as if the rack is taking millions of calls at once. The red warning light pulses. The cables tremble slightly with the fans' airflow. Sound: a dense electrical hum, frantic clicking relays, a rising whine. No music, no speech.\n\nThanks."
+  },
+  {
+   "key": "dc26fibre",
+   "n": 41,
+   "still": "r26dcfibre",
+   "character": null,
+   "why": "Kai r25 note at10218: busy, overloaded, overheating data-centre cuts (from Unsplash photos, restyled)",
+   "motion": "Camera locked off, a slow drift sideways. Every amber status light on the patch panels blinks frantically and out of step, faster and faster. The red glow from below pulses like an alarm. The loose yellow fibre cables sway gently in the hot air. Sound: a dense electrical hum, frantic clicking relays, a rising whine. No music, no speech.\n\nThanks."
+  },
+  {
+   "key": "dc26switch",
+   "n": 42,
+   "still": "r26dcswitch",
+   "character": null,
+   "why": "Kai r25 note at10218: busy, overloaded, overheating data-centre cuts (from Unsplash photos, restyled)",
+   "motion": "Camera locked off, a very slow push in. All the amber port lights on the three switches blink frantically, flickering faster and faster, out of step. The red status screens flash on and off like alarms. The cables shiver slightly. Sound: a dense electrical hum, frantic clicking relays, a rising whine. No music, no speech.\n\nThanks."
+  },
+  {
+   "key": "dc26rack",
+   "n": 43,
+   "still": "r26dcrack",
+   "character": null,
+   "why": "Kai r25 note at10218: busy, overloaded, overheating data-centre cuts (from Unsplash photos, restyled)",
+   "motion": "Camera locked off, a slow push along the rack. The gold and amber lights flicker frantically, the small red warning lights flash, and a thin haze of heat and smoke drifts up through the light. Sound: a dense electrical hum, frantic clicking relays, a rising whine. No music, no speech.\n\nThanks."
+  },
+  {
+   "key": "dc26off",
+   "n": 44,
+   "still": "r26dcswitch",
+   "character": null,
+   "why": "Kai r25 note at10218: 'then we go to SEAN AI GOES OFFLINE': the manager hangs up, the lights go out",
+   "motion": "Camera locked off. For the first two seconds every amber port light blinks frantically and the red status screens flash. Then, suddenly, the lights stop: row by row, from top to bottom, every light on the three switches goes out, the red screens go dark, until the whole rack is still and dark and quiet. Sound: a frantic electrical hum, then a heavy click, then the hum winds down to silence. No music, no speech.\n\nThanks."
+  },
+  {
+   "key": "dc26fans2",
+   "n": 45,
+   "still": "r26dcfans",
+   "character": null,
+   "why": "Kai r25 note at10218: busy, overloaded, overheating data-centre cuts (from Unsplash photos, restyled); QA pass 2: take 1 left the fan blades still",
+   "motion": "Camera locked off. The big cooling fans whirl at full speed, their blades a spinning blur, spinning fast the whole time. Hot air ripples in front of the copper pipes. The red warning lamp blinks on and off. The amber light flickers. Sound: a howling roar of fans at full speed, a high electrical whine, a warning beep. No music, no speech.\n\nThanks."
+  },
+  {
+   "key": "dc26cables2",
+   "n": 46,
+   "still": "r26dccables",
+   "character": null,
+   "why": "Kai r25 note at10218 (busy, overheating racks); QA pass 2: take 1's camera push warped the cables / showed small labels, so the camera is locked",
+   "motion": "Static locked-off shot. Only the lights move: every tiny port light on the crammed rack blinks frantically and out of step, amber, green and red, faster and faster. The red warning light pulses. The cables themselves stay completely still. The camera does not move at all. Sound: a dense electrical hum, frantic clicking relays, a rising whine. No music, no speech.\n\nThanks."
+  },
+  {
+   "key": "dc26rack2",
+   "n": 47,
+   "still": "r26dcrack",
+   "character": null,
+   "why": "Kai r25 note at10218 (busy, overheating racks); QA pass 2: take 1's camera push warped the cables / showed small labels, so the camera is locked",
+   "motion": "Static locked-off shot. The gold and amber lights flicker frantically and the small red warning lights flash. A thin wisp of smoke curls up slowly through the light from the hot rack. Nothing else moves. The camera does not move at all. Sound: a dense electrical hum, frantic clicking relays, a rising whine. No music, no speech.\n\nThanks."
+  },
+  {
+   "key": "dc26switch2",
+   "n": 48,
+   "still": "r26dcswitch",
+   "character": null,
+   "why": "Kai r25 note at10218 (busy, overheating racks); QA pass 2: take 1's camera push warped the cables / showed small labels, so the camera is locked",
+   "motion": "Static locked-off shot. Only the lights move: all the amber port lights on the three switches blink frantically and out of step, faster and faster, and the red status screens flash on and off like alarms. The cables stay still. The camera does not move at all. Sound: a dense electrical hum, frantic clicking relays, a rising whine. No music, no speech.\n\nThanks."
   }
  ]
 }

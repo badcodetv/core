@@ -1,0 +1,12 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dc-fibre-d.png",
+ "made": "2026-12-04T19:29:49+00:00",
+ "by": "claude",
+ "kind": "image",
+ "engine": "ffmpeg",
+ "tool": "ffmpeg",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dc-fibre-c-a.png",
+ "why": "QA pass 3: legible rack-rail numbers",
+ "prompt": "crop=60:768:132:0,boxblur=6:2 overlaid at 132,0 (the rack rail's unit numbers blurred)"
+}

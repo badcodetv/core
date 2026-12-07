@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-dc26fans-r26dcfans.mp4",
+ "made": "2026-12-04T19:23:13+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Camera locked off, a very slow push in. The big server cooling fans spin flat out, blurring with speed. Heat haze shimmers and wobbles in the air in front of the hot copper pipes. The red overheat warning lamp flashes on and off. The amber light flickers as if the power is straining. Sound: a howling roar of fans, a high electrical whine, a warning beep. No music, no speech.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dcfans.jpg",
+ "why": "Kai r25 note at10218: busy, overloaded, overheating data-centre cuts (from Unsplash photos, restyled)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dcfans.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-ending-r19",
+  "key": "dc26fans",
+  "frame": 39,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T19:20:44.177Z"
+ }
+}

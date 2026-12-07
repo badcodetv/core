@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r26dc-rack-c-a.png",
+ "made": "2026-12-04T19:21:39.049Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only this: every panel is smooth and unmarked with no printing, and the small displays show only glowing amber light with no digits. Keep everything else exactly as it is: the steep angle, the gold and amber lights, the red warning lights, the haze, the film grain and colour.",
+ "model": "Nano Banana Pro",
+ "why": "QA pass 2: readable markings and a number display; made blank",
+ "parent": "/home/kai/.cache/karen-dc26/r26dc-rack-b.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/karen-dc26/r26dc-rack-b.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "de0167d1-b4f4-430c-952d-0eac6c86bbe1"
+}

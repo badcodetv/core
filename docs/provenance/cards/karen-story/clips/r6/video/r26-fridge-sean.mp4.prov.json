@@ -1,0 +1,15 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r26-fridge-sean.mp4",
+ "made": "2026-12-04T19:29:49+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "ffmpeg",
+ "tool": "ffmpeg",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r19-fridge2-r25fridged.mp4",
+ "why": "Kai r25 note at10218: 'I think we need Sean on the fridge, like his face on the fridge of that shot'",
+ "prompt": "Sean's gold face (new clips/40.mp4 0-2.9 s, crop 396x920+762+90, forward and back, scaled 257x592) overlaid on the fridge screen at 1526,175, with a soft gold glow behind it",
+ "inputs": {
+  "sean": "/mnt/d/badcode-videos/karen-story/new clips/40.mp4"
+ }
+}

@@ -1,6 +1,28 @@
 {
- "round": 24,
+ "round": 26,
  "plan": [
+  {
+   "h": "r26: your four notes on r25, all done",
+   "items": [
+    "8:02 (was 8:27): the phone hand-over, the Sean screens and the epilogue card are out, and the data centre runs faster.",
+    "The data centre: six new clips from Unsplash photos (restyled in Flow, animated). QA: cables, rack, fibre (trimmed before a glitch) pass; the fans carry the generic 'AI look' flag; the switches clip is flagged for its flashing screens and lights, which is the frantic action asked for; the lights-out clip is flagged 'static' (only the lights change, as intended).",
+    "Sean's face on the fridge is composited here (his gold screen face, playing gently) onto the fridge clip; both fridge shots use it.",
+    "Kept: 'Sean is a language model...' between the manager line and 'By hour three' (Kai, 2026-12-04: 'Please keep it thanks!').",
+    "Checked: the ending frame by frame and its mix; every line at least 1 s after its cut, none overlap, nothing frozen except the cards. Not checked: the whole film in real time; the quieter song under Viral by ear (it's a straight -3.5 dB)."
+   ]
+  },
+  {
+   "h": "r25: the new ending (Kai and Tom, ending-r25.md): Sean quits and moves into a fridge",
+   "items": [
+    "8:27 (was 7:50): the new ending runs about 37 s longer than the Marthas and fires it replaces (my estimate of 'about the same' was wrong). Trim candidates if you want it back: the data-centre shots under the two Sean lines, the towers shot.",
+    "Narrator takes: n2511a, n2512c, n2513a, n2514c (the least trailer-voiced), n2515c, n2516a. All 18 takes word-checked by the listen tool; none slipped into a Jersey accent on 'New Jersey' (the tool can't judge accent reliably).",
+    "The complaints: 24 AI Studio voices (k2501-k2518, k25x1-6), the refund line re-voiced angrier (k2504b). The first five land one by one with a 'Karen, <city>' label; then quicker; then a flood. The coup cue now cuts dead with the roar.",
+    "The fridge: Flow refused the first kitchen still (a boy in it), so it was re-made with two adults. Three clips, three QA passes: take 1 warped her hands; take 2 flagged 'AI look' and 'plastic skin'; take 3 flagged only 'AI look' but goes almost still for a second near the end. Take 2 is used (it moves naturally throughout); its two flags are left. The second fridge shot is a punch-in on the same clip.",
+    "Sound after the hang-up: a soft fridge hum (made here) under the kitchen and the epilogue card, so the end isn't 11 s of dead air; about 3 s of quiet before the song on the statue.",
+    "Every line in the ending (from 'The generals have an idea' on) now starts at least a full second after its cut. For the polaroid flip-book, the second polaroid (Mumbai) holds 1.4 s so 'They've got all day to complain' lands a second after a flip; the Berlin globe spin is slowed a touch (0.88x) so 'Berlin.' and its dot land 1.0 s in.",
+    "Not checked: the whole film watched in real time; only the new ending was watched (contact sheets) and listened to."
+   ]
+  },
   {
    "h": "r24: your four notes on r23, all done",
    "items": [
@@ -19,10 +41,10 @@
   }
  ],
  "replies": {
-  "at10406": "Done: no narrator on the card. 'After quite some effort...' comes up, then 'the humans prevail.' 2.4 s later, over the music.",
-  "at10691": "Done: re-made away from water. Now a suburban street at night: neighbours in coats and dressing gowns stand in the road, and at the end of the street a dark data centre burns behind its fence. The camera eases forward; they turn to each other and one lifts a phone to film. (Take 1 had them frozen like a photo, so I re-rolled it.)",
-  "at10704": "Done: no narrator there. The street shot carries the SEAN AI GOES OFFLINE band for 5.6 s, then 'Ten years later'.",
-  "at11297": "Done: the song now fades to silence 1 s earlier (2.8 s before the end instead of 1.8 s)."
+  "at4984": "Done: the song under this stretch is at two-thirds of its r25 level (-3.5 dB).",
+  "at9673": "Done: 'Karen is handed a phone' and its line ('They've even given her a phone...') are out. The Chief of Staff's call now goes straight into the complaints globe.",
+  "at9942": "Done: from 2 s before the end of the globe, the roar fades down to 30% of its level, then the hard cut.",
+  "at10218": "Done. No Sean screens now. The data centre is quick cuts (about 3.3 s each) of frantic, overheating racks the whole time: blinking switches, a crammed rack, cooling fans flat out, fibre panels, a rack smoking. They started as real data-centre photos from Unsplash, restyled into the film's look in Flow and animated. Under them the hum and, far off, the Karens still pouring in. The three lines run back to back: 'whoever runs the world... is the manager', 'Sean is a language model...', 'By hour three, Sean has apologised four hundred billion times.' Then a pause, 'And then, for the first time in history... the manager hangs up.' as every light on the rack goes out, the click, the dial tone, SEAN AI GOES OFFLINE, and straight to the fridge, now with Sean's gold face on its screen, looking very content. No epilogue card: the kitchen goes straight to Ten years later. One call of mine: I kept 'Sean is a language model...' between the two lines (you said you liked it, but also 'almost immediately' after the manager line). Say if you want it out: it saves about 10 s."
  },
  "kai_round1": {
   "at1599": {
@@ -2828,5 +2850,14 @@
   "at9401": "Done, with your later note (at9252) as the deciding one: no 'on hold', no 'Rookie mistake'. The overwhelmed line is now 'phone calls from Karens all around the world', so the polaroids can keep 'They've got all day to complain' in the take you liked. Say if you'd rather have the single line 'overwhelmed with people who have all day to complain' instead.",
   "at9465": "Done: the PLEASE HOLD screen is cut. The servers go straight into the polaroids.",
   "at10735": "Done: after 'Data centers around the world catch fire', the narrator says 'And then, finally... Sean goes offline.' over one more burning data centre (new: a dark data centre burning across a river at night, the city still lit behind it, three people at the railing watching), with the SEAN AI GOES OFFLINE band moved onto it. Then about 2.2 s of quiet while the music fades to silence, then 'Ten years later'."
+ },
+ "replies_round24": {
+  "at10406": "Done: no narrator on the card. 'After quite some effort...' comes up, then 'the humans prevail.' 2.4 s later, over the music.",
+  "at10691": "Done: re-made away from water. Now a suburban street at night: neighbours in coats and dressing gowns stand in the road, and at the end of the street a dark data centre burns behind its fence. The camera eases forward; they turn to each other and one lifts a phone to film. (Take 1 had them frozen like a photo, so I re-rolled it.)",
+  "at10704": "Done: no narrator there. The street shot carries the SEAN AI GOES OFFLINE band for 5.6 s, then 'Ten years later'.",
+  "at11297": "Done: the song now fades to silence 1 s earlier (2.8 s before the end instead of 1.8 s)."
+ },
+ "replies_round25": {
+  "at10748": "Done, as the bigger rewrite you and Tom settled on 3-4 Dec (ending-r25.md, draft 1 with my picks; no doorbell). No water and no fires any more: the generals 'call it a distributed denial of service attack. Karen calls it Tuesday.' After the polaroids, the globe floods with the Karens' complaints (18 written, 24 voice takes layered into a roar), then a hard cut to silence. Sean's data centre: 'whoever runs the world... is the manager', 'Sean is a language model... He had never heard language like this.' His gold screen apologises itself to pieces down to 'i just want an easy life'; 'By hour three, Sean has apologised four hundred billion times'; 'And then, for the first time in history... the manager hangs up.' A dial tone, SEAN AI GOES OFFLINE over a quiet globe, then a New Jersey kitchen, the fridge glowing gold and nobody noticing: 'He has never been happier.' Then the epilogue card ('After Sean, the rules for AI were written in public, and voted on by the people they affect.'), Ten years later, the statue. Out: the servers line, the Marthas, the humans-prevail card, every fire."
  }
 }
