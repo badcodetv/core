@@ -1,0 +1,11 @@
+{
+ "story": "camping",
+ "scene": "mv-gesture",
+ "prefix": "cg",
+ "title": "Camping MV round 4 test: drill-style gestures on the words",
+ "heading": "Camping music video: the masked rappers jab at the lens on the words (test of two)",
+ "media": "/mnt/d/badcode-videos/camping-music/gesture",
+ "video": {"model": "Omni 1.2 Flash", "aspect": "16:9", "mode": "Frames", "duration": 8},
+ "flow_project": "76a7474d-c201-4f7c-8492-3b2c684de501",
+ "why": "Kai 2026-12-07: the masked rappers don't look on time with the words; drill and trap rappers gesticulate at the camera in time with what is said. Test two lines first: 1:34 'What the fuck you think this is, bitch?' (masked Tarquin, beach, was cb-t06gf) and 0:52 'Please sir, can I fucking have some more?' (masked Bob, rain under the flyover, was cb-s02g). Start stills are frame 0 of those picked clips (already mask-checked). Arm r = he raps the line (his voice is a timing guide only, muted in the cut; the masks have no mouth); arm t = silent, moves timed in seconds to the song's words."
+}

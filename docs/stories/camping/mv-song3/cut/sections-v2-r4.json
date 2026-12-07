@@ -1,0 +1,508 @@
+{
+ "beats": [
+  {
+   "id": "0",
+   "title": "Opening",
+   "start": 0,
+   "dur": 10.84,
+   "see": "",
+   "lines": []
+  },
+  {
+   "id": "1",
+   "title": "Verse 1 (masked Bob)",
+   "start": 10.84,
+   "dur": 43.92,
+   "see": "",
+   "lines": [
+    {
+     "i": 0,
+     "who": "bob",
+     "name": "Bob",
+     "t": 11.3,
+     "dur": 2.16,
+     "text": "Once again and you're catching my eye",
+     "by": "kai"
+    },
+    {
+     "i": 1,
+     "who": "bob",
+     "name": "Bob",
+     "t": 13.501,
+     "dur": 2.64,
+     "text": "and you're looking to the side in shame but why",
+     "by": "kai"
+    },
+    {
+     "i": 2,
+     "who": "bob",
+     "name": "Bob",
+     "t": 16.243,
+     "dur": 2.48,
+     "text": "now let me explain how I'm just poor",
+     "by": "kai"
+    },
+    {
+     "i": 3,
+     "who": "bob",
+     "name": "Bob",
+     "t": 19.344,
+     "dur": 2.26,
+     "text": "you keep on walking through that Waitrose door",
+     "by": "kai"
+    },
+    {
+     "i": 4,
+     "who": "bob",
+     "name": "Bob",
+     "t": 21.985,
+     "dur": 2.32,
+     "text": "presenting yourself with your shiny teeth",
+     "by": "kai"
+    },
+    {
+     "i": 5,
+     "who": "bob",
+     "name": "Bob",
+     "t": 24.386,
+     "dur": 2.66,
+     "text": "fucking sense of entitlement and self belief",
+     "by": "kai"
+    },
+    {
+     "i": 6,
+     "who": "bob",
+     "name": "Bob",
+     "t": 27.588,
+     "dur": 2.1,
+     "text": "I get that you think your deals are slick",
+     "by": "kai"
+    },
+    {
+     "i": 7,
+     "who": "bob",
+     "name": "Bob",
+     "t": 30.089,
+     "dur": 2.52,
+     "text": "but I bet that you paid for your wheels on tick",
+     "by": "kai"
+    },
+    {
+     "i": 8,
+     "who": "bob",
+     "name": "Bob",
+     "t": 32.87,
+     "dur": 2.42,
+     "text": "cash from the bank for your wank tank",
+     "by": "kai"
+    },
+    {
+     "i": 9,
+     "who": "bob",
+     "name": "Bob",
+     "t": 35.571,
+     "dur": 2.4,
+     "text": "four tonnes of steel just to get a meal deal",
+     "by": "kai"
+    },
+    {
+     "i": 10,
+     "who": "bob",
+     "name": "Bob",
+     "t": 38.733,
+     "dur": 2.36,
+     "text": "you got cheese but I want cheddar",
+     "by": "kai"
+    },
+    {
+     "i": 11,
+     "who": "bob",
+     "name": "Bob",
+     "t": 41.594,
+     "dur": 2.12,
+     "text": "I can't live like this forever",
+     "by": "kai"
+    },
+    {
+     "i": 12,
+     "who": "bob",
+     "name": "Bob",
+     "t": 44.195,
+     "dur": 2.56,
+     "text": "I might be insane but I do want change",
+     "by": "kai"
+    },
+    {
+     "i": 13,
+     "who": "bob",
+     "name": "Bob",
+     "t": 47.337,
+     "dur": 2.32,
+     "text": "let's see what we can arrange now",
+     "by": "kai"
+    },
+    {
+     "i": 14,
+     "who": "bob",
+     "name": "Bob",
+     "t": 50.098,
+     "dur": 1.96,
+     "text": "I insist that I hold that door",
+     "by": "kai"
+    },
+    {
+     "i": 15,
+     "who": "bob",
+     "name": "Bob",
+     "t": 52.159,
+     "dur": 2.58,
+     "text": "please sir can I fucking have some more",
+     "by": "kai"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Chorus 1",
+   "start": 54.76,
+   "dur": 22.16,
+   "see": "",
+   "lines": []
+  },
+  {
+   "id": "3",
+   "title": "Verse 2 (masked Tarquin)",
+   "start": 76.92,
+   "dur": 41.6,
+   "see": "",
+   "lines": [
+    {
+     "i": 0,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 76.941,
+     "dur": 2.18,
+     "text": "you are intent on living in a tent",
+     "by": "kai"
+    },
+    {
+     "i": 1,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 79.902,
+     "dur": 2.0,
+     "text": "it's a lack of work ethic it's pathetic",
+     "by": "kai"
+    },
+    {
+     "i": 2,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 82.283,
+     "dur": 2.64,
+     "text": "getting paralytic it seems that you are just a bum",
+     "by": "kai"
+    },
+    {
+     "i": 3,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 85.044,
+     "dur": 3.02,
+     "text": "drowning your sorrow until tomorrow comes",
+     "by": "kai"
+    },
+    {
+     "i": 4,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 88.146,
+     "dur": 2.54,
+     "text": "prospects exist and now I insist",
+     "by": "kai"
+    },
+    {
+     "i": 5,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 90.767,
+     "dur": 1.38,
+     "text": "that you just stop the grift",
+     "by": "kai"
+    },
+    {
+     "i": 6,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 92.188,
+     "dur": 1.6,
+     "text": "what about if we tax the rich",
+     "by": "kai"
+    },
+    {
+     "i": 7,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 94.409,
+     "dur": 2.14,
+     "text": "what the fuck you think this is bitch",
+     "by": "kai"
+    },
+    {
+     "i": 8,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 97.13,
+     "dur": 2.18,
+     "text": "I work hard to pay for my yard",
+     "by": "kai"
+    },
+    {
+     "i": 9,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 99.811,
+     "dur": 2.3,
+     "text": "paying my tax with a platinum card",
+     "by": "kai"
+    },
+    {
+     "i": 10,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 102.452,
+     "dur": 2.3,
+     "text": "you want change but my pockets are empty",
+     "by": "kai"
+    },
+    {
+     "i": 11,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 104.854,
+     "dur": 3.04,
+     "text": "the only thing I'm changing is the lane in my M three",
+     "by": "kai"
+    },
+    {
+     "i": 12,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 108.015,
+     "dur": 2.98,
+     "text": "if you worked hard then you could have plenty fenty",
+     "by": "kai"
+    },
+    {
+     "i": 13,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 111.156,
+     "dur": 2.08,
+     "text": "all you now seem to do is resent me",
+     "by": "kai"
+    },
+    {
+     "i": 14,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 113.498,
+     "dur": 2.18,
+     "text": "wealth gap fucking what a load of crap",
+     "by": "kai"
+    },
+    {
+     "i": 15,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 115.759,
+     "dur": 2.78,
+     "text": "now please let me drink my chateauneuf du pape",
+     "by": "kai"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "title": "Chorus 2",
+   "start": 118.52,
+   "dur": 21.76,
+   "see": "",
+   "lines": []
+  },
+  {
+   "id": "5",
+   "title": "Verse 3: the mirror",
+   "start": 140.28,
+   "dur": 45.24,
+   "see": "",
+   "lines": [
+    {
+     "i": 0,
+     "who": "bob",
+     "name": "Bob",
+     "t": 140.3,
+     "dur": 3.26,
+     "text": "oh shit here we both are living in a car park",
+     "by": "kai"
+    },
+    {
+     "i": 1,
+     "who": "bob",
+     "name": "Bob",
+     "t": 143.702,
+     "dur": 2.06,
+     "text": "rained on in the fucking dark",
+     "by": "kai"
+    },
+    {
+     "i": 2,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 145.803,
+     "dur": 2.36,
+     "text": "went down the wrong track then I got the sack",
+     "by": "kai"
+    },
+    {
+     "i": 3,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 148.244,
+     "dur": 3.92,
+     "text": "then I drank broke my back now I'm in the last part",
+     "by": "kai"
+    },
+    {
+     "i": 4,
+     "who": "both",
+     "name": "Both",
+     "t": 152.266,
+     "dur": 2.92,
+     "text": "the AI does the fast part now the real question is",
+     "by": "kai"
+    },
+    {
+     "i": 5,
+     "who": "both",
+     "name": "Both",
+     "t": 155.267,
+     "dur": 2.3,
+     "text": "will it allow because it's in charge now",
+     "by": "kai"
+    },
+    {
+     "i": 6,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 157.848,
+     "dur": 2.6,
+     "text": "you see as it turns out there is very little clout",
+     "by": "kai"
+    },
+    {
+     "i": 7,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 160.529,
+     "dur": 2.6,
+     "text": "in having the manager or any of the C suite about",
+     "by": "kai"
+    },
+    {
+     "i": 8,
+     "who": "bob",
+     "name": "Bob",
+     "t": 163.91,
+     "dur": 2.76,
+     "text": "the speed the robots replaced us was quicker",
+     "by": "kai"
+    },
+    {
+     "i": 9,
+     "who": "bob",
+     "name": "Bob",
+     "t": 166.772,
+     "dur": 2.32,
+     "text": "and sicker than when the government debased us",
+     "by": "kai"
+    },
+    {
+     "i": 10,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 169.513,
+     "dur": 2.68,
+     "text": "back to that time when we very first met",
+     "by": "kai"
+    },
+    {
+     "i": 11,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 172.974,
+     "dur": 2.78,
+     "text": "I do regret that I judged you I was wrong",
+     "by": "kai"
+    },
+    {
+     "i": 12,
+     "who": "bob",
+     "name": "Bob",
+     "t": 176.016,
+     "dur": 1.38,
+     "text": "yeah I don't begrudge you",
+     "by": "kai"
+    },
+    {
+     "i": 13,
+     "who": "bob",
+     "name": "Bob",
+     "t": 177.616,
+     "dur": 2.32,
+     "text": "we were on the same side all along",
+     "by": "kai"
+    },
+    {
+     "i": 14,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 180.117,
+     "dur": 1.64,
+     "text": "well we don't have long",
+     "by": "kai"
+    },
+    {
+     "i": 15,
+     "who": "tarquin",
+     "name": "Tarquin",
+     "t": 183.639,
+     "dur": 2.18,
+     "text": "and by the time it hits we'll be gone",
+     "by": "kai"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "title": "Last chorus",
+   "start": 185.52,
+   "dur": 12.52,
+   "see": "",
+   "lines": []
+  },
+  {
+   "id": "7",
+   "title": "End card",
+   "start": 198.04,
+   "dur": 3.52,
+   "see": "",
+   "lines": []
+  }
+ ],
+ "flags": [
+  "Words are timed by machine off the separated voice; eight lines were unsure. Third-verse singers come from the lyric sheet.",
+  "Jack's one-beat blacks are gone, so nothing hides the chorus drops.",
+  "du05x (bare fingers) and du01 (triangle on the wrong eye) are out."
+ ]
+}

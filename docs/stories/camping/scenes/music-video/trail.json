@@ -33,5 +33,13 @@
   "decided": [
    "Kai: literally perfect, no changes"
   ]
+ },
+ {
+  "at": "2026-12-07T13:02:49+00:00",
+  "stage": "timeline",
+  "round": 4,
+  "url": "http://localhost:8765/t/camping/music-video/",
+  "what": "r4 TEST: two rap shots swapped for drill-style gesture clips (0:52 masked Bob, 1:34 masked Tarquin), slid onto the stressed words",
+  "rebuild": "python3 docs/stories/camping/mv-song3/cut/edit4.py && python3 scripts/camping/mv-rebuild.py r4"
  }
 ]

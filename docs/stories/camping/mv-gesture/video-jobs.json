@@ -1,0 +1,39 @@
+{
+ "video": {
+  "duration": 8
+ },
+ "extra": [
+  {
+   "key": "s02-r",
+   "n": 0,
+   "still": "s02start",
+   "motion": "Low wide-angle camera, locked off, close on him in the rain, one continuous shot. For the first second he stands dead still, staring down the lens. Then he raps hard and aggressive, a UK drill delivery, every word punched at the camera with his gloved hands: forearms snap forward and stop dead, head jutting on each word, feet planted in the puddle. He raps: Please sir, can I fucking have some more? On please sir both cupped palms thrust out at the lens like a mocking beggar. On fucking his right finger stabs straight at the lens. On have some more, two hard jabs, then he leans in and holds the point. Then he raps the same line again, harder, with the same moves. Sound: heavy rain, tyres hissing on the road above, his voice dry and close, no music.",
+   "character": null,
+   "why": "0:52 Please sir: raps the line (timing guide, muted)"
+  },
+  {
+   "key": "s02-t",
+   "n": 0,
+   "still": "s02start",
+   "motion": "Low wide-angle camera, locked off, close on him in the rain, one continuous shot. He attacks the lens with his gloved hands like a UK drill rapper, every move snapping out and stopping dead, head jutting forward with each one, feet planted in the puddle. 0-1 seconds: dead still, staring down the lens. 1-2 seconds: both cupped palms thrust out at the lens twice, like a mocking beggar. 2.3 seconds: his right finger stabs straight at the lens. 2.7-3.5 seconds: three short hard jabs at the lens, then he leans in and holds the point. 4-8 seconds: he steps back and does it all again, harder. Sound: heavy rain, tyres hissing on the road above, no dialogue, no music.\nThanks.",
+   "character": null,
+   "why": "0:52 Please sir: silent, timed to the song's words"
+  },
+  {
+   "key": "t06-r",
+   "n": 0,
+   "still": "t06start",
+   "motion": "Low wide-angle camera, locked off, close on him on the bright beach, one continuous shot. For the first second he stands dead still, chin up, staring down the lens. Then he raps hard and aggressive, a UK drill delivery, every word punched at the camera with his leather-gloved hands: forearms snap forward and stop dead, head jutting on each word, feet planted in the sand. He raps: What the fuck you think this is, bitch? On what the fuck both hands fling out wide, palms up, then snap together pointing at the lens. On think he taps the side of his masked head twice with one finger. On bitch he flicks the back of his hand at the lens and leans in, chin up. Then he raps the same line again, harder, with the same moves. Sound: waves breaking, palm leaves rustling in the wind, his voice dry and close, no music.",
+   "character": null,
+   "why": "1:34 What the fuck: raps the line (timing guide, muted)"
+  },
+  {
+   "key": "t06-t",
+   "n": 0,
+   "still": "t06start",
+   "motion": "Low wide-angle camera, locked off, close on him on the bright beach, one continuous shot. He attacks the lens with his leather-gloved hands like a UK drill rapper, every move snapping out and stopping dead, head jutting forward with each one, feet planted in the sand. 0-1 seconds: dead still, chin up, staring down the lens. 1.0-1.3 seconds: both hands fling out wide, palms up. 1.3 seconds: they snap together, both fingers pointing at the lens. 1.9-2.4 seconds: he taps the side of his masked head twice with one finger. 3.1 seconds: he flicks the back of his hand at the lens and leans in, chin up, and holds. 4-8 seconds: he steps back and does it all again, harder. Sound: waves breaking, palm leaves rustling in the wind, no dialogue, no music.\nThanks.",
+   "character": null,
+   "why": "1:34 What the fuck: silent, timed to the song's words"
+  }
+ ]
+}

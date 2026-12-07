@@ -61,3 +61,21 @@ verse 3 leans hard on real man / masked man, merging, and the first time both ma
 merge.py's wine-still.mp4 is wine-a.png with an ffmpeg zoompan push (1.02 + 0.004 a frame, 42 frames); clip files live in timeline/merge-r3.
 
 **Cut done (Kai, 2026-12-01): "Literally perfect, no changes."** Frozen. Wine bottle stays a still with a push. Premiere sequence never built. Previews: `scripts/camping/mv-rebuild.py`; upload master: `scripts/camping/mv-master.py`.
+
+## Round 4 TEST: rappers jab on the words (Kai, 2026-12-07)
+
+Kai: "the parts where we've got the balaclava folks rapping to the camera, it doesn't quite look like they're on time with
+what's being said ... in drill and trap music ... the person rapping is kind of gesticulating at the camera to time of
+what's being said." Cause: every masked rap clip was made in Flow with no song, so hands and head move to their own rhythm
+(the masks have no mouth, so "on time" means the gestures). 13 places proposed (strongest: 1:34, 0:52, 0:30, 0:32, 1:53,
+1:23, 0:24, 1:42, 1:31, 1:19, 0:19, 2:32, 3:03); Kai: test two first.
+- Scene `../mv-gesture/` (prefix cg, Flow project mv-balaclava), start stills = frame 0 of the picked r9 clips. Two arms per
+  line: `-r` he raps the exact line (voice muted, a timing guide; breaks the no-dialogue rule on purpose), `-t` silent,
+  moves timed in seconds to the song's words. One take each came back.
+- Picked `-r` for both: Tarquin's is the strongest (both fingers at the lens, head tap on "think"); Bob's is better than
+  before but milder. `-t` Bob lurches back to a wide at 3.4 s (unusable past it); `-t` Tarquin's gloves read as skin to
+  the scanner. QA: both picks clean at full size; the scanner flags "repeats midway" because the line was asked twice.
+- `analysis/gesture-fit.py` slides a clip so its motion peaks sit -0.12..+0.04 s of the vocal onsets (vocal stem).
+  Note: the OLD s02 clip at in 2.96 instead of 4.6 scores better too; a free re-slip of the other old clips is possible.
+- `cut/edit4.py` → `edl-v2-r4.json` (r3 with 2 shots swapped), preview `timeline/cut-v2-r4`; side-by-sides with the song in
+  `gesture/compare/`. r3 stays the finished cut.
