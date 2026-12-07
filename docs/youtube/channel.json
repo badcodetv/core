@@ -7,8 +7,8 @@
     "keywords": "BadCode \"badcode tv\" \"sci-fi short film\" \"AI short film\" \"short film\" \"music video\" \"political music video\" \"political satire\" satire \"dark comedy\" \"cost of living\" inequality \"wealth inequality\" automation \"job losses\" \"money printing\" landlords rent \"tax havens\" homelessness \"UK politics\" \"British satire\" \"British sci-fi\" dystopia \"AI from the future\" \"Git Push Origin Master\" \"Karen will lead the revolution\" \"The bank robbery\" \"drum and bass\" \"The Rules Are Not Working Anymore\"",
     "defaultLanguage": "en"
   },
-  "syncedAt": "2026-12-07T12:44:43.176Z",
-  "count": 8,
+  "syncedAt": "2026-12-07T12:48:20.197Z",
+  "count": 7,
   "videos": [
     {
       "id": "HHYl_gmHIHs",
@@ -20,31 +20,15 @@
       "defaultAudioLanguage": "en-GB",
       "privacyStatus": "unlisted",
       "publishedAt": "2026-12-07T12:34:16Z",
-      "uploadStatus": "uploaded",
-      "madeForKids": false,
-      "duration": "P0D",
-      "url": "https://youtu.be/HHYl_gmHIHs",
-      "aiLabel": "yes (set by us)"
-    },
-    {
-      "id": "uTs46G940Ng",
-      "title": "Karen will lead the revolution (replaced 7 Dec)",
-      "description": "",
-      "tags": [],
-      "categoryId": "1",
-      "defaultLanguage": "en-GB",
-      "defaultAudioLanguage": "en-GB",
-      "privacyStatus": "unlisted",
-      "publishedAt": "2026-12-01T19:33:41Z",
       "uploadStatus": "processed",
       "madeForKids": false,
-      "duration": "PT7M43S",
+      "duration": "PT8M3S",
       "frame": {
         "width": 1920,
         "height": 1080
       },
       "isShort": false,
-      "url": "https://youtu.be/uTs46G940Ng",
+      "url": "https://youtu.be/HHYl_gmHIHs",
       "aiLabel": "yes (set by us)"
     },
     {
