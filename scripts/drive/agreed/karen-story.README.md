@@ -1,4 +1,11 @@
-# Karen story on Drive: r26 (Kai, 2026-12-07)
+# Karen story on Drive: r27 (Kai, 2026-12-10)
+
+Jack's five artifact notes on r26 fixed (Kai relayed them: "Are we able to fix this?").
+
+- `karen-story.list` is now cut r27 (8:02): r26's list with the two replaced clips swapped for `clips/r6/video/r6-r27cityhalla-cityhall-a.mp4` and `clips/r6/video/r6-r27evacb-r7-studio-pres.mp4`, the car's take B `clips/r4/video/r4-car2-car-phone2-b.mp4` added, the 123 finished shots and 10 stems of `timeline/cut-r27`, its `edl.json`, and `renders/karen-story-r27-2026-12-10-youtube.mp4` with its recipe card.
+- The r26 list is kept as `karen-story-r26.list`.
+
+# Karen story on Drive: r26 (list now `karen-story-r26.list`) (Kai, 2026-12-07)
 
 Kai: "I think this is a wrap … get this synchronized onto Google Drive, everything we need".
 

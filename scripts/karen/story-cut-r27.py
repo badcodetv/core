@@ -912,10 +912,10 @@ TIMES = clip6('times', 'timessq-a', 8)
 EVAC7 = clip7('r7evac', 'r7-studio-pres', None)
 EVAC_PICK = 'A'   # r12 (Kai at6762): four takes on https://claude.ai/artifact/SKyiDbBxWyvyZZ17nAWxyd; Kai, 2026-11-26: "it's A. A is definitely the right one"
 EVAC11 = R6 / f'video/r6-r12evac{EVAC_PICK}-r7-studio-pres.mp4'
-EVAC27_PICK = 'a'   # r27 (Jack, 4:49 'duplicate people'): take A's brief re-rolled with two agents who look nothing alike; of two takes, after QA
+EVAC27_PICK = 'b'   # r27 (Jack, 4:49 'duplicate people'): take A's brief re-rolled with two agents who look nothing alike; of two takes, after QA
 EVAC11 = R6 / f'video/r6-r27evac{EVAC27_PICK}-r7-studio-pres.mp4'
 if not EVAC11.exists(): sys.exit(f'r27: missing {EVAC11}')
-EVAC_IN = 1.0   # r27: set after QA of the re-roll
+EVAC_IN = 1.0   # r27: take B, the agents stride in from ~0.8 s and have him out of the chair by 4.6 s; QA clean but for ai-look
 TIMES7 = (R6 / 'post/times-r7.mp4') if (R6 / 'post/times-r7.mp4').exists() else None   # scripts/karen/times-band-r7.py
 WRITERS = clip7('r7writers', 'r7-writers-end', None)
 # lip-synced talking shots (scripts/karen/lipsync-r6.py writes the shot and its fitted dub)

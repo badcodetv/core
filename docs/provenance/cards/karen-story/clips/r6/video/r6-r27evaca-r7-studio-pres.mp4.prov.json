@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r6-r27evaca-r7-studio-pres.mp4",
+ "made": "2026-12-10T08:51:46+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Locked-off studio camera. Two Secret Service agents in dark suits with earpieces stride in fast from the right. They look nothing alike: the first is a broad, bald man in his fifties with a grey beard; the second is a tall younger woman with her dark hair tied back. The bald agent bends to the seated man's ear and says one word; he puts the phone down at once and stands. Each agent takes one of his elbows and, heads down, all three walk at a fast clip straight out of the left of the frame, the agents' free hands up near his back. It is quick, controlled and practised, like real close protection: no struggling, no milling about. The host stays frozen behind the desk. Every step has weight. Sound: fast footsteps on a hard floor, a murmur, deep drums. No clear dialogue.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r7-studio-pres.jpg",
+ "why": "Jack via Kai, 2026-12-07, on the r26 upload: '4:49 - duplicate people' (the two agents had the same face); Kai's take A brief kept",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/r7-studio-pres.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-r6-shots",
+  "key": "r27evaca",
+  "frame": 25,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-10T08:49:19.609Z"
+ }
+}

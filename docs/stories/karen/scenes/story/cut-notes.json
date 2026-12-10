@@ -1,5 +1,5 @@
 {
- "round": 26,
+ "round": 27,
  "plan": [
   {
    "h": "r26: your four notes on r25, all done",
@@ -2859,5 +2859,15 @@
  },
  "replies_round25": {
   "at10748": "Done, as the bigger rewrite you and Tom settled on 3-4 Dec (ending-r25.md, draft 1 with my picks; no doorbell). No water and no fires any more: the generals 'call it a distributed denial of service attack. Karen calls it Tuesday.' After the polaroids, the globe floods with the Karens' complaints (18 written, 24 voice takes layered into a roar), then a hard cut to silence. Sean's data centre: 'whoever runs the world... is the manager', 'Sean is a language model... He had never heard language like this.' His gold screen apologises itself to pieces down to 'i just want an easy life'; 'By hour three, Sean has apologised four hundred billion times'; 'And then, for the first time in history... the manager hangs up.' A dial tone, SEAN AI GOES OFFLINE over a quiet globe, then a New Jersey kitchen, the fridge glowing gold and nobody noticing: 'He has never been happier.' Then the epilogue card ('After Sean, the rules for AI were written in public, and voted on by the people they affect.'), Ten years later, the statue. Out: the servers line, the Marthas, the humans-prevail card, every fire."
+ },
+ "jack_round26": {
+  "note": "Jack on r26 (relayed by Kai, 2026-12-07): he loves it; artifacts at 1:38 duplicate people, 3:53 phone appears, 4:49 duplicate people, 5:04 car disappears, 5:24 duplicate people."
+ },
+ "replies_round27": {
+  "1:38": "Fixed: City Hall re-rolled (r27cityhall take A of two), each walker their own face and clothes; QA no clones (take B still had clones).",
+  "3:53": "Fixed: the bar shot now ends before the phone appears (source 0-4.73 s, slowed to 0.88).",
+  "4:49": "Fixed: the evacuation re-rolled (r27evac take B of two): a bald grey-bearded agent and a tall younger woman, no twins (take A still had twin women and one popping in).",
+  "5:04": "Fixed: the car cuts from take A at 5.4 s, before the car outside vanishes, to take B (another angle).",
+  "5:24": "Fixed: the Situation Room is cropped past the twin white-haired generals; Karen, the President and the other generals stay in."
  }
 }

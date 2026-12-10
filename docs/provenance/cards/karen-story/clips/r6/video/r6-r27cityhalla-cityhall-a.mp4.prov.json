@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/clips/r6/video/r6-r27cityhalla-cityhall-a.mp4",
+ "made": "2026-12-10T08:50:55+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera pushes in very slowly towards the colonnade. The office workers already in the plaza cross it at an easy pace, each one keeping their own face, build and clothes from the first frame to the last, the plaza as sparse at the end as at the start; and the guard by the steps shifts his weight. Every person is visible from the first frame; nobody appears from nowhere and nobody vanishes, people only enter or leave by walking past a frame edge. Leaves stir in a light breeze, the sky stays empty. Everything keeps moving gently right to the last frame: no settling, no freeze. Sound: a calm city morning, footsteps on stone, distant traffic. No dialogue, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/cityhall-a.jpg",
+ "why": "Jack via Kai, 2026-12-07, on the r26 upload: '1:38 - duplicate people' (the walkers were clones of one man)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/karen-story/clips/r6/moodboard/cityhall-a.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/karen/scenes/story-r6-shots",
+  "key": "r27cityhalla",
+  "frame": 24,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-10T08:49:01.674Z"
+ }
+}

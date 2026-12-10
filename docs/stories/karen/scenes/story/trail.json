@@ -324,5 +324,12 @@
   "url": "http://localhost:8765/t/karen/story/",
   "what": "Cut r26: Kai's four notes on r25 (quieter song under Viral, no phone hand-over, roar fades, data centre as frantic racks with no Sean screens, lights out on the hang-up, Sean's face on the fridge, no epilogue card); 8:02",
   "rebuild": "KAREN_SEG=~/.cache/karen-seg-r26 python3 scripts/karen/story-cut-r26.py"
+ },
+ {
+  "at": "2026-12-10T09:03:03+00:00",
+  "stage": "timeline",
+  "round": 27,
+  "what": "r27: Jack's five artifacts on r26 fixed (1:38 and 4:49 re-rolled, 3:53 trimmed, 5:04 cut to car take B, 5:24 cropped)",
+  "rebuild": "KAREN_SEG=~/.cache/karen-seg-r27 python3 scripts/karen/story-cut-r27.py"
  }
 ]

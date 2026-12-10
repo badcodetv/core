@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-story/renders/karen-story-r27-2026-12-10-youtube.mp4",
+ "made": "2026-12-10T09:08:10+00:00",
+ "by": "claude",
+ "kind": "cut",
+ "engine": "local",
+ "tool": "ffmpeg (video copy, bt709 tags, +4.1 dB, alimiter 0.89, AAC 320k)",
+ "parent": "/mnt/d/badcode-videos/karen-story/timeline/cut-r27/preview.mp4",
+ "why": "Karen story r27 for YouTube (unlisted): Jack's five artifact fixes on r26"
+}
