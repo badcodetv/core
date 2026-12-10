@@ -18,7 +18,7 @@ channel: no real broadcaster's look. Only words: RENT, PRICES, WAGES on the clou
 BANK RATE, LANDLORDS' LOBBY, ENERGY FIRMS.
 - Cast (portraits first): the presenter (BadCode in the navy balaclava, navy suit, pale blue shirt buttoned to the mask,
   plain tie, gloves, a clicker); the man with the fan (invented, ~55, slicked grey hair, navy pinstripe, red-and-gold tie).
-Flow project: `44f7c34b-9f55-48c4-a688-3f1207971ee9` (shown in Flow as "Nov 21 - 16:51"). Stills Nano Banana 2.1, 9:16.
+Flow project: `44f7c34b-9f55-48c4-a688-3f1207971ee9` (shown in Flow as "Nov 21 - 16:51"). Stills Nano Banana 3 (2.1 before 2026-12-10), 9:16.
 
 ## Sound
 Voice: the presenter is `presenter-b` (Jack's pick, 2026-11-21): a dry Yorkshire weatherman from Leeds in his fifties, AI Studio

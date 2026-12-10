@@ -47,6 +47,13 @@ reconnect **flow**. Two sessions on one browser still follow "one job per tab" b
 
 ## Jack's standing rule for Flow stills — the free Nano Banana, never Nano Banana Pro
 
+> **Updated 2026-12-10 (Kai): stills default to `"Nano Banana 3"`.** It reached Flow on 2026-12-08 and is free: Google's
+> Flow help page (support.google.com/flow/answer/16729550) says every image generation and upscale costs 0 credits; each
+> plan has a daily cap per model instead (Ultra: 600 a day at 1K, 300 at 2K, 50 upscales to 8K; failed or blocked tries
+> don't count). Use it wherever this section says Nano Banana 2 or 2.1. A story already part-way through on 2.1 switches
+> for new stills; if a new still no longer matches its picked anchors, say so and offer 2.1 for that shot. Nano Banana Pro
+> leaves Flow on 2026-12-22. Unchecked: the menu's exact label (a guess: "Nano Banana 3").
+
 > **Updated 2026-11-18:** "Nano Banana 2" has left Flow's menu (Kai, 2026-11-17; the menu now reads Nano Banana Pro ·
 > Nano Banana 2 Lite · Nano Banana 2.1). Use **`"Nano Banana 2.1"`** wherever this section says Nano Banana 2.
 > 🔴 **Unchecked:** whether 2.1 costs credits like Pro or is free like 2 was. Read the credit count before and after
@@ -535,7 +542,7 @@ Not built yet: a distinct `POLICY_BLOCKED` code in `@badcode/flow-mcp`.
 ## Credits and the still gate (Kai) [flow-stills-are-free, flow-video-credits-plentiful, still-approval-gate, flow-video-count-one]
 
 - **Stills cost nothing on Kai's account** (2026-10-20: "Generating will use 0 credits"); make several options per
-  shot without asking. ⚠️ That was Nano Banana 2; whether 2.1 is free is unchecked (see the top of this file).
+  shot without asking. Nano Banana 3 is free too (Google's Flow help, 2026-12-10), within a daily cap.
 - **Video credits are plentiful for now** (Kai, 2026-10-23): no per-round caps for agents, no asking before a
   re-roll; still log spend in the ledgers. Drop this if Kai says credits are tight.
 - **The gate that stays: Kai sees every still candidate and picks before any video credit is spent.** Contact sheet per

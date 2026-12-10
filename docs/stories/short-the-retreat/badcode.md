@@ -19,7 +19,7 @@ glossy and golden like its own advert; the groundskeeper in plain soft natural l
 - Cast (portraits first): the guru (English, ~40, white linen, crystals, bare feet), her brother the bro (~38, navy
   gilet, smartwatch), the groundskeeper (~70, faded green work jacket, flask) and his scruffy terrier; BadCode in a staff
   linen shirt on the card machine (no portrait).
-Flow projects: `18488ea0-30a2-4f48-9ebe-303245074be1` ("Nov 21 - 18:45"); the groundskeeper shots in `6081d7c5-19b5-4985-b1d1-f7fd404aa4dd` ("Nov 21 - 19:10") after uploads stalled in the first. Stills Nano Banana 2.1, 9:16.
+Flow projects: `18488ea0-30a2-4f48-9ebe-303245074be1` ("Nov 21 - 18:45"); the groundskeeper shots in `6081d7c5-19b5-4985-b1d1-f7fd404aa4dd` ("Nov 21 - 19:10") after uploads stalled in the first. Stills Nano Banana 3 (2.1 before 2026-12-10), 9:16.
 
 ## Sound
 Voices (Jack's picks, 2026-11-21; designs in `voices/casting/designed-voices.json`): the guru `guru-c` (a Brighton

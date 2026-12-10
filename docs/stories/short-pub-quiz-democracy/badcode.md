@@ -31,7 +31,7 @@ Status: EXPLORING (stills round 1). Jack, 2026-11-21: "it should be a english co
   the one-party voter (Black British man ~70, grey hair and moustache, brown tweed jacket, checked shirt, knitted tie),
   and Bob (his portrait `bob-face.jpg`, from the series).
 - Portraits first, big face, one per person, attached to every shot of them; name every extra (age, hair, clothes).
-Flow project: `8fa2bbdc-7db6-49b9-893b-cc7b0bd06102` (the series' project). Stills Nano Banana 2.1, 9:16; clips Omni 1.2 Flash, Frames, 8 s.
+Flow project: `8fa2bbdc-7db6-49b9-893b-cc7b0bd06102` (the series' project). Stills Nano Banana 3 (2.1 before 2026-12-10), 9:16; clips Omni 1.2 Flash, Frames, 8 s.
 
 ## Sound
 Voices LOCKED (the same cast). Plain reads: no accent, age or acting in the prompt. Style "fast, brisk" on every line.

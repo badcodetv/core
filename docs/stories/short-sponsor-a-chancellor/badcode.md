@@ -20,7 +20,7 @@ sadder: "Poor bastard..." The point: who is really "struggling". State: round 5 
 - Cast: Flow Characters `SAC Chancellor` (from AP1-b) and `SAC Nan` (from NA1-a), both invented. Never describe a cast character in a prompt.
 - Frames: AP1-b (Crispin, rainy conservatory glass) → RM2-b-a (nan in her front room, TV) → PO2-b-b (doormat, his flyer) → NA1-a (nan close-up, glasses, bobble hat). Animation 1b, 2a, 3b, 4a.
 - A newspaper headline insert opens the cut (0.5-5.2 s).
-- Stills Nano Banana 2; clips Omni 1.2 Flash, Frames, 9:16, 8 s. Flow project `2ab052be-f268-47d0-8b8d-cdf772b864af`.
+- Stills Nano Banana 3 (Nano Banana 2 before 2026-12-10); clips Omni 1.2 Flash, Frames, 9:16, 8 s. Flow project `2ab052be-f268-47d0-8b8d-cdf772b864af`.
 
 ## Sound
 - Status: EXPLORING. Voices picked; music and room sound not found yet (the script asks for a sad charity piano under the advert).

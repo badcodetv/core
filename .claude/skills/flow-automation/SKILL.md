@@ -238,11 +238,12 @@ your upload by diffing the tile grid, and that diff degrades in a cluttered proj
   `docs/google-flow/2026-11-09-omni-1-2-sweep.md`). It costs ~2× Omni 1.1 at 720p; 360p is the cheap draft.
 - ~~A cast character cannot run on Veo 3.1 Quality, and forces 8s. Character shots top out at Fast.~~ Moot once Fast and
   Quality leave; whether 1.2 holds a cast character is untested.
-- 🔴 **Stills: the newest Nano Banana in Flow's menu (Kai, 2026-11-17).** Today that is **`"Nano Banana 2.1"`**; the menu
-  reads **Nano Banana Pro · Nano Banana 2 Lite · Nano Banana 2.1**. **`"Nano Banana 2"` is gone** (first seen 2026-10-19,
+- 🔴 **Stills: the newest Nano Banana in Flow's menu (Kai, 2026-11-17; 2026-12-10).** Today that is **`"Nano Banana 3"`**
+  (added to Flow 2026-12-08; images cost 0 credits, Ultra cap 600 a day at 1K, 300 at 2K). The label `"Nano Banana 3"` is a
+  guess from Google's naming until a call confirms it; `MODEL_NOT_IN_MENU` lists the real labels. Pro leaves Flow 2026-12-22. **`"Nano Banana 2"` is gone** (first seen 2026-10-19,
   `docs/flow/automation-2026-09-rebuild.md` item 78; it broke a story's run on 2026-11-17): a call naming it
   waits 10 s for a menu item that is not there, and the tool now fails with `MODEL_NOT_IN_MENU` and lists what the menu has.
-  A story's look.md that still names "Nano Banana 2" means its successor: use 2.1 and say so. When Flow adds a newer
+  A story's look.md that still names "Nano Banana 2" means its successor: use Nano Banana 3 and say so. When Flow adds a newer
   Nano Banana, switch to it, and update this line and `IMAGE_MODELS_HINT` in `packages/flow-mcp/src/flow-client.ts`.
 - **Veo audio is always on and cannot be disabled.** Strip it: `ffmpeg -i in.mp4 -c:v copy -an out.mp4`.
 

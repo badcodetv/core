@@ -17,7 +17,7 @@ havens) and deference to the people who write them. **CUT** (Kai): Premiere `the
 verticals, steel shelving like canyon walls, bare fluorescent tubes (one stuttering), cold greenish white, documentary
 realism, fine grain. Modern: the gang in muted modern workwear. Every beat keeps this light and grain except the island,
 a deliberate break into sunlight. Anchors: `ST1-a` (the picked look; its masks are wrong) and `ST3-a-a` (the opening's
-fixed still). Stills from round 5 on are Nano Banana 2.1.
+fixed still). Stills from round 5 on are Nano Banana 2.1; new stills from 2026-12-10 are Nano Banana 3.
 
 Mask preamble (LOCKED, the fixed opening line of every prompt with the gang in it):
 ```

@@ -19,7 +19,7 @@ tent. The painted stills are used for composition, beats and cast only, never th
 Unsplash layouts (Claude's picks): `LgdHj4S1Ym0` (car boot), `UeXCsqqJtSM` (stall), `NLVj-FTLwu4` (car boot by a car),
 `YI-9-n4232c` (car on grass), `AoWV295_E7w` (front room), `B9MKtnDLZrw` (marquee). The car is a long black badgeless
 saloon: no Rolls-Royce badge or mascot (a real brand).
-Flow project: `3e35b83e-2dc8-440b-acc2-45d246df363f` ("Nov 21 - 20:57"). Stills Nano Banana 2.1, 9:16.
+Flow project: `3e35b83e-2dc8-440b-acc2-45d246df363f` ("Nov 21 - 20:57"). Stills Nano Banana 3 (2.1 before 2026-12-10), 9:16.
 
 ## Sound
 Not decided. Any Suno track is music and sound only; every spoken line is an AI Studio voice. Voices must sound English:

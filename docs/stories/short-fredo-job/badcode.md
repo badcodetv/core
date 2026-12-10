@@ -12,7 +12,7 @@ money that keeps up: the crew's pay or savings ticks up with the price, so the n
 
 ## Look
 Heist and caper (library, below), on real-photo layouts. Not found yet: stills to come.
-Flow project: `8f55f330-03fa-409a-a911-9dd5b9c6693b` ("Nov 23 - 16:57"). Stills Nano Banana 2.1, 9:16.
+Flow project: `8f55f330-03fa-409a-a911-9dd5b9c6693b` ("Nov 23 - 16:57"). Stills Nano Banana 3 (2.1 before 2026-12-10), 9:16.
 
 ## Sound
 **Music (LOCKED, Jack 2026-11-23):** hard funk. One locked minor-ninth vamp on the one, dry tight drums, slapped bass,

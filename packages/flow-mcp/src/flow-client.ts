@@ -79,7 +79,7 @@ const UPLOAD_READY_MS = 30_000
  * Settings panel RESETS to Omni Flash on a fresh project (automation-video.md:20).
  */
 export type VideoAspect = '16:9' | '9:16'
-const IMAGE_MODELS_HINT = '"Nano Banana 2.1" (the newest, our default since 2026-11-17), "Nano Banana Pro" or "Nano Banana 2 Lite"; "Nano Banana 2" is no longer in Flow\'s menu'
+const IMAGE_MODELS_HINT = '"Nano Banana 3" (the newest, our default since 2026-12-10; 0 credits on Ultra), "Nano Banana 2.1", "Nano Banana 2 Lite" or "Nano Banana Pro" (retired 2026-12-22)'
 const VIDEO_MODELS_HINT = 'e.g. "Omni Flash", "Veo 3.1 Lite", "Veo 3.1 Fast", "Veo 3.1 Quality"'
 export function requireImageModel(model: string | undefined, where: string): string {
   if (!model)

@@ -13,7 +13,7 @@ who own the machine. The way out: ⬜ not decided.
 ## Look
 Real-looking photographs of a British arcade at night (Unsplash layouts, then edits of the picked stills). Start frames
 LOCKED (Jack, 2026-11-23) in the media folder's `moodboard/`: PLAY, GRAB, LIMP, FACES, BADCODE, UNLOCK, DIAL, WIN. 9:16.
-Flow project: `ccce50b5-9b07-48f1-a62e-b710b6bc96e1` ("Nov 23 - 13:45"). Stills Nano Banana 2.1, 9:16.
+Flow project: `ccce50b5-9b07-48f1-a62e-b710b6bc96e1` ("Nov 23 - 13:45"). Stills Nano Banana 3 (2.1 before 2026-12-10), 9:16.
 
 ## Sound
 Music: LOCKED (Jack, 2026-11-23, clips page): `btb-music-r1-fm-cabinet-attract-loop-v6-w30` take ae605d80 (0:29), his ask

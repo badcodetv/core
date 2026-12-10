@@ -29,7 +29,7 @@ Drive (agreed list). Open: lyric captions; bodega neon reads LOTTO / ATM; export
 - Picks: RU4-1-b (doorstep, chalkboard), RU4-2-a (red studio), RU4-3-a (fence bench), RU4-5-b (dusk crowd, mic),
   SU4-1-a (subway, banknotes), SU4-3-b (bridge street, falling notes), FX4-1-b (streetlight, empty gloved hands).
   FX5-a / FX5-b (fire-escape wide redone) are on the board, unpicked.
-- Stills Nano Banana 2.1; clips Omni 1.2 Flash, Frames, 9:16, 8 s. Flow project `17b708f8-d9d6-41ae-b562-8d161797b542`.
+- Stills Nano Banana 3 (2.1 before 2026-12-10); clips Omni 1.2 Flash, Frames, 9:16, 8 s. Flow project `17b708f8-d9d6-41ae-b562-8d161797b542`.
 
 ## Sound
 - **PICKED 2026-11-19 (Jack, all ten):** `tec-all10-A-number-gets-its-bar` take 2, https://suno.com/song/e689e000-f4db-43c0-85cb-2388d4f866ef

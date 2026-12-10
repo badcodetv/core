@@ -17,7 +17,7 @@ Left: Jack's notes or "it's done", export, delivery QC, gatekeeper.
   every front garden. Phone-photo realism, ordinary and specific.
 - The bin is green, as in the street still.
 - Motion: storyboard picks 1a, 2b, 3a. Pushes are eased Scale/Position keyframes in the edit (street 100→108, lid 100→190).
-- Stills Nano Banana 2; clips Omni 1.2 Flash, 9:16, Frames, 8 s. Flow project `9fea9e3f-7a2a-478e-90a1-cd72e647a814`.
+- Stills Nano Banana 3 (Nano Banana 2 before 2026-12-10); clips Omni 1.2 Flash, 9:16, Frames, 8 s. Flow project `9fea9e3f-7a2a-478e-90a1-cd72e647a814`.
 
 ## Sound
 - Status: Not decided — run story-style (sound.md is EMPTY).

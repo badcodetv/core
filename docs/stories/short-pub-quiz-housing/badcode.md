@@ -27,7 +27,7 @@ name on the sheet, a quizmaster line before the question: Jack's to write), musi
   from slightly above, the green-stool bar; a mixed table). Files in `<media>/stills/r1/` and `r2/`.
 - **The quizmaster is BadCode in the balaclava**, dressed in a Guy Ritchie-film-style outfit (Jack, 2026-11-20). In prompts,
   describe the clothes only; never name a film, director, actor or character.
-Flow project: `8fa2bbdc-7db6-49b9-893b-cc7b0bd06102` (shown in Flow as "Nov 20 - 11:57"). Stills: Nano Banana 2.1, 9:16.
+Flow project: `8fa2bbdc-7db6-49b9-893b-cc7b0bd06102` (shown in Flow as "Nov 20 - 11:57"). Stills: Nano Banana 3 (2.1 before 2026-12-10), 9:16.
 
 ## Sound
 Voices LOCKED (Jack, 2026-11-20, voice page https://claude.ai/artifact/QJzVgufqaftKGgZQMZnpwo). Plain reads: no accent,

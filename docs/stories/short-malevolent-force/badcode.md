@@ -30,7 +30,7 @@ them cut in, with the subtle VHS finish; its timeline page is the one linked bel
 - Shots: 1 FO2-c street (`mf-01-w2`) · 2 PR2-e door opens (`mf-02`) · 3 PR2-c aisle (`mf-03-w2`) · 4 PR2-b 50p loaf,
   brownout flips the label to £1 then £5 (`mf-04-b`) · 5 FO2-d convex mirror, blank notes (`mf-05-b`) · 6 FL4-b freezer lid by
   the door glass, lightning flash, prices swap (`mf-06-f4b-swap`) · end card · lightning then logo.
-- Stills Nano Banana 2; clips Omni 1.2 Flash, Frames, 9:16, 8 s, locked camera. Flow project `0153219b-e10c-46ac-b2a7-5b50200e19fe`.
+- Stills Nano Banana 3 (Nano Banana 2 before 2026-12-10); clips Omni 1.2 Flash, Frames, 9:16, 8 s, locked camera. Flow project `0153219b-e10c-46ac-b2a7-5b50200e19fe`.
 
 ## Sound
 - Status: LOCKED. Music = **vibes1**, https://suno.com/song/f7b238d2-fbb9-4ee1-9b9d-5d9600291c27 (prompt

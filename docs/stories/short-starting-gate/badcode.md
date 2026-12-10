@@ -14,7 +14,7 @@ everybody goes at once. State: rough cut 5 (35.3 s) on https://claude.ai/artifac
 Jack, 2026-11-22: "use unsplash". Real-looking photographs of an English racecourse on a grey, wet day: starting stalls,
 the turf, the rail, the stands, a commentary box. Each still's layout comes from an Unsplash photo given to Flow as the
 reference; the prompt only says what changes. Status: EXPLORING (no references picked yet).
-Flow project: `c1e0c728-9d37-442a-a858-915e0be94176` ("Nov 22 - 11:36"). Stills Nano Banana 2.1, 9:16. BadCode stills attach `docs/brand/balaclava/mask-reference.jpg` with the brand's one line.
+Flow project: `c1e0c728-9d37-442a-a858-915e0be94176` ("Nov 22 - 11:36"). Stills Nano Banana 3 (2.1 before 2026-12-10), 9:16. BadCode stills attach `docs/brand/balaclava/mask-reference.jpg` with the brand's one line.
 
 ## Sound
 Music: not decided — run story-style. Voice: LOCKED, comm-b (Jack, 2026-11-22): "A man in his early sixties from Malton in North Yorkshire…", `voice_ih3z7r9gfkkb`, per-line styles (page https://claude.ai/artifact/CfsbNwaWAwxA5We9Ukxikz; designs in `voices-designed.json`, lines and per-line styles in `scenes/starting-gate/cleanroom/voice-r1.json`). Every spoken line is an AI Studio voice (cast fresh with voice-casting; English, with a

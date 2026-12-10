@@ -23,7 +23,7 @@ quality, and the taxi ride home is too boring. Comes back later as a series, not
 - The BadCode figure: the balaclava (`docs/brand/README.md`, reference `docs/brand/balaclava/mask-reference.jpg`) with a
   white lab coat, a proper scientist (pens, black roll-neck, safety goggles pushed up off the mask, gloves), never skin.
 - The split, the squeeze (built from the split frame's white lines: WL1r-b / WL2-b / WL3-a) and the logo are built in the edit.
-- Stills: Nano Banana 2. Clips: Omni 1.2 Flash, 9:16, Frames, 8 s. Flow project `28e36ecd-0a59-45db-aa58-a4a0e2c31b29`.
+- Stills Nano Banana 3 (Nano Banana 2 before 2026-12-10). Clips: Omni 1.2 Flash, 9:16, Frames, 8 s. Flow project `28e36ecd-0a59-45db-aa58-a4a0e2c31b29`.
 - Clips picked: 1 = talking close-up `iy-01t-a` then `iy-01-LI1-b`; 4 (the kick) = `iy-04-ka-ramp-r1.mov` (dancer staging, ramped); 5 = `iy-05-LO1-b` (use the clear wall after ~5 s).
 
 ## Sound

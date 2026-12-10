@@ -19,7 +19,7 @@ State: rough cut 1 on the timeline page and in Premiere (`short-no-master-record
 - The two mates: grey hoodie (stocky) and red football shirt (lanky), as in AR1-a; attach AR1-a for them.
 - The engineer wears the BadCode balaclava (`docs/brand/README.md`, reference `docs/brand/balaclava/mask-reference.jpg`); check the triangle zoomed in every still and clip.
 - Record labels are drawn by Flow (readable so far); if they garble, the edit lays them in.
-- Stills Nano Banana 2; clips Omni 1.2 Flash, 9:16, Frames. Flow project `450ef78e-ccab-4d2c-9072-5b1b8ecfd1fe`.
+- Stills Nano Banana 3 (Nano Banana 2 before 2026-12-10); clips Omni 1.2 Flash, 9:16, Frames. Flow project `450ef78e-ccab-4d2c-9072-5b1b8ecfd1fe`.
 
 ## Sound
 - Status: EXPLORING (voices chosen by Claude, not yet heard by Jack). No music yet.

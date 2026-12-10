@@ -21,7 +21,7 @@ given; ask him before reviving).
 - Motion: the card comes to life with the camera locked, one or two small moves per card, the title band holds still;
   Premiere pushes. Clips picked: 01-a, 02-b, 03-b, 04-b (04-b gives the two men invented faces).
 - Banknotes are invented: cream and brown, a crowned-key crest, no portrait, no green; never dollars or real sterling.
-- Stills Nano Banana 2; clips Omni 1.2 Flash, Frames, 9:16, 8 s. Flow project `9cc5b19c-6911-4463-83ac-69edc9e2878c`.
+- Stills Nano Banana 3 (Nano Banana 2 before 2026-12-10); clips Omni 1.2 Flash, Frames, 9:16, 8 s. Flow project `9cc5b19c-6911-4463-83ac-69edc9e2878c`.
 
 ## Sound
 - Status: PICKED.

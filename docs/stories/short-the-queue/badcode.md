@@ -25,7 +25,7 @@ glossy. Layouts (Unsplash): `V50uAd5i-Ag` (queue hall with barrier lanes), `GbY1
 - **Logo ending (Jack, 2026-11-21: "The phone charging"):** close on the lad's phone; the charging ring fills and becomes
   the BadCode ring with the red triangle, the name beneath. The real logo file is laid on in the edit; Flow only makes a
   plain phone screen with a thin white ring.
-Flow project: `c0e7c075-1dc4-4d65-bd20-84860de322f8` (shown in Flow as "Nov 21 - 14:37"). Stills Nano Banana 2.1, 9:16.
+Flow project: `c0e7c075-1dc4-4d65-bd20-84860de322f8` (shown in Flow as "Nov 21 - 14:37"). Stills Nano Banana 3 (2.1 before 2026-12-10), 9:16.
 
 ## Sound
 Voices (designed, gemini-3.8-flash-tts, plain; Claude's picks, Jack to veto on https://claude.ai/artifact/23LrpLyR1MAaAW1gGu4GXD):
