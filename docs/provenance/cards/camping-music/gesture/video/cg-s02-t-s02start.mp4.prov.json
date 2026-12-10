@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/gesture/video/cg-s02-t-s02start.mp4",
+ "made": "2026-12-07T12:53:16+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Low wide-angle camera, locked off, close on him in the rain, one continuous shot. He attacks the lens with his gloved hands like a UK drill rapper, every move snapping out and stopping dead, head jutting forward with each one, feet planted in the puddle. 0-1 seconds: dead still, staring down the lens. 1-2 seconds: both cupped palms thrust out at the lens twice, like a mocking beggar. 2.3 seconds: his right finger stabs straight at the lens. 2.7-3.5 seconds: three short hard jabs at the lens, then he leans in and holds the point. 4-8 seconds: he steps back and does it all again, harder. Sound: heavy rain, tyres hissing on the road above, no dialogue, no music.\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/s02start.jpg",
+ "why": "0:52 Please sir: silent, timed to the song's words",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/s02start.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/mv-gesture",
+  "key": "s02-t",
+  "frame": 0,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-07T12:48:36.171Z"
+ }
+}

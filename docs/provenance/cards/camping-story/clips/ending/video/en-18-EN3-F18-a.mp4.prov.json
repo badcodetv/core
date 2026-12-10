@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-18-EN3-F18-a.mp4",
+ "made": "2026-12-04T19:59:32+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The two men hold the hug, then one pats the other's back twice and they stay holding on. Fine rain falls in the mist; the car door stays open.\n\nSound: light rain, a distant road. No speech, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN3-F18-a.jpg",
+ "why": "Locked, small natural motion",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN3-F18-a.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/ending",
+  "key": "18",
+  "frame": 18,
+  "option": "a"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T19:51:37.892Z"
+ }
+}

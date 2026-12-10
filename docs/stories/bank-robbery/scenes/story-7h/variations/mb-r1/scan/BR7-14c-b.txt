@@ -1,0 +1,2 @@
+FAIL  BR7-14c-b.jpg  (gemini-3.5-flash)
+   ✗ text: Readable text lines and printed form boxes visible on the notepad slip. [bottom-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

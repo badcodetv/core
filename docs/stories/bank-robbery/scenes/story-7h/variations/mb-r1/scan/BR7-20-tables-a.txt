@@ -1,0 +1,1 @@
+PASS  BR7-20-tables-a.jpg  (gemini-3.5-flash)

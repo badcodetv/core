@@ -101,5 +101,68 @@
   "url": "http://localhost:8765/p/camping/story/refs-picks/",
   "what": "narrower Unsplash search for the 2008 City opening (Tower 42, Bishopsgate, Gherkin street views); 18 off-topic photos dropped",
   "rebuild": "python3 scripts/scene/build-picks.py docs/stories/camping/scenes/story/refs-picks.json <out.html>"
+ },
+ {
+  "at": "2026-12-04T16:08:57+00:00",
+  "stage": "picks",
+  "round": 3,
+  "url": "http://localhost:8765/p/camping/story/refs-picks/",
+  "what": "Tower 42 from above: 10 dated Wikimedia Commons photos (2004-2023), credits in refs-commons.json, after Kai found the Unsplash ones off target",
+  "rebuild": "python3 scripts/scene/build-picks.py docs/stories/camping/scenes/story/refs-picks.json <out.html>"
+ },
+ {
+  "at": "2026-12-04T16:33:40+00:00",
+  "stage": "picks",
+  "round": 4,
+  "url": "http://localhost:8765/p/camping/story/refs-picks/",
+  "what": "10 more Commons photos of the whole City from above (2007-2019), Kai: not just the NatWest Tower",
+  "rebuild": "python3 scripts/scene/build-picks.py docs/stories/camping/scenes/story/refs-picks.json <out.html>"
+ },
+ {
+  "at": "2026-12-04T18:38:02+00:00",
+  "stage": "picks",
+  "round": 4,
+  "what": "Kai's pick for the 2008 City opening",
+  "decided": [
+   "Kai 2026-12-04 picked commons-d03 (City of London Skyline from Canary Wharf, Sept 2008, Diliff, CC BY-SA 3.0): 'I like this one, but let's imagine we were zoomed in more on the Gherkin building and the rest of the city, so it's less of a wide-angle shot.'",
+   "CC BY-SA, so research only (look.md Never): its layout is described in words for Flow, the photo is not attached"
+  ],
+  "feedback": "feedback/picks-r4",
+  "feedback_docs": 1
+ },
+ {
+  "at": "2026-12-04T18:40:20+00:00",
+  "stage": "picks",
+  "round": 5,
+  "url": "http://localhost:8765/p/camping/story/refs-picks/",
+  "what": "4 Flow stills of the 2008 City opening from Kai's pick, zoomed in; all pass the QA scan",
+  "rebuild": "python3 scripts/scene/build-picks.py docs/stories/camping/scenes/story/refs-picks.json <out.html>"
+ },
+ {
+  "at": "2026-12-04T18:40:50+00:00",
+  "stage": "picks",
+  "round": 5,
+  "what": "Kai's pick for the 2008 City opening still",
+  "decided": [
+   "Kai 2026-12-04 picked city08-tight-a (closest in, the two towers fill half the height) for the opening at 0:04; no note"
+  ],
+  "feedback": "feedback/picks-r5",
+  "feedback_docs": 1
+ },
+ {
+  "at": "2026-12-04T22:23:45+00:00",
+  "stage": "timeline",
+  "round": 4,
+  "url": "http://localhost:8765/t/camping/story/",
+  "what": "cut r4: Kai's 7 notes on r3 and the new ending (2031 to the plate); 5:55",
+  "rebuild": "python3 scripts/camping/story-cut-r4.py"
+ },
+ {
+  "at": "2026-12-04T23:07:12+00:00",
+  "stage": "timeline",
+  "round": 4,
+  "url": "http://localhost:8765/t/camping/story/",
+  "what": "cut r4 rebuilt: Suno cues 2b (crash strings) and 8b (under 2031), Claude's two lines; 5:59",
+  "rebuild": "python3 scripts/camping/story-cut-r4.py"
  }
 ]

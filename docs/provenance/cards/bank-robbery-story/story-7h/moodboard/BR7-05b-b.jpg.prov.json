@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-05b-b.jpg",
+ "made": "2026-12-04T16:20:05.683Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Dusk outside a run-down English café, the camera low at the kerb edge across the pavement, 85mm lens, a black steel bollard out of focus filling the left edge. Ahead, the café's steamed-up front window; inside, small in frame, a bald builder of about fifty in a hi-vis jacket on a stool at the counter, and behind it a woman in her late fifties, ash-blonde hair in a claw clip, faded navy tabard apron. Both look down at their own blank newspapers, mouths closed, ignoring each other; his hand rests mid-reach toward a mug of strong tea. Orange heat lamps glow above the kitchen hatch behind her, edging their heads in amber and throwing their shadows forward onto the counter. Blue flare smoke light from the street behind the camera tints the glass, which faintly reflects stone bank steps and tall columns. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 05 café through the window (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "faa3052f-fc31-4da4-b34e-cd777fef10c6"
+}

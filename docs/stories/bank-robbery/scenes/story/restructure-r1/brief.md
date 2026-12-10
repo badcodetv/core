@@ -128,3 +128,11 @@ high quality as the other stories and music videos are"
 - **Go:** draft 7 (7g's script, every change marked) and the quality audit, together.
 - **The crowd:** Barry is on the political right ("stop the boats"); Denise is on the political left ("you Nazi scum").
 - **Quality, Kai's reading of Luke:** "there's just generally like a lack of effort put into this story compared to the others."
+
+## Kai on draft 7 and the audit (2026-12-04): "go with your recommendations"
+
+- **Draft 7 is the script.** Opening "This lot wear helmets. Nobody's ever looked at them."; the paying-in slip gag in;
+  the policeman call-back on "call the police" in.
+- **The café:** 7g's words and voices, new pictures that avoid talking faces (hands, papers, the jar, backs of heads).
+- **Music:** one Suno track made for this film, played straight under the narrator.
+- **The bar** (quality-audit.md) is taken, with 3 takes per shot for the heist and the reveal, 2 elsewhere.

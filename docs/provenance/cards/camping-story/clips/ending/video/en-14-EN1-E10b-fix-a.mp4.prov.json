@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-14-EN1-E10b-fix-a.mp4",
+ "made": "2026-12-04T19:55:11+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The man in pyjamas and coat snatches a newspaper from the stand and keeps moving along the pavement. Commuters behind him walk out of the station; the red bus on the left eases forward. Rain falls, shot at 24fps with a 180-degree shutter, so fast movement smears with natural motion blur.\n\nSound: a busy wet street, footsteps, a bus engine. No speech, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN1-E10b-fix-a.jpg",
+ "why": "Locked, small natural motion",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN1-E10b-fix-a.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/ending",
+  "key": "14",
+  "frame": 14,
+  "option": "a"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T19:50:44.090Z"
+ }
+}

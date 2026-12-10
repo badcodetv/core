@@ -1,0 +1,11 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/t06start.jpg",
+ "made": "2026-12-07T13:02:48+00:00",
+ "by": "claude",
+ "kind": "image",
+ "engine": "ffmpeg",
+ "tool": "ffmpeg -frames:v 1",
+ "parent": "/mnt/d/badcode-videos/camping-music/balaclava/video/premiere/cb-t06gf-t06gfr8-a.mp4",
+ "why": "start still for the r4 gesture test: frame 0 of the picked, mask-checked r9 clip"
+}

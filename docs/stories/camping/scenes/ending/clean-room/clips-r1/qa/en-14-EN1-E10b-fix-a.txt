@@ -1,0 +1,4 @@
+FAIL  en-14-EN1-E10b-fix-a.mp4  (gemini-3.5-flash)
+   ✗ teleport: An umbrella pops into existence above a commuter near the station entrance. [center background] → fix: keep objects still or out of frame; cut on a reaction
+   ✗ text: Readable station signs and Underground logos are visible. [upper center] → fix: blur in the edit or re-roll
+   ✗ identity: Commuter attire and accessories spontaneously shift with appearing umbrellas. [center background] → fix: attach the character reference; fewer movers; re-roll

@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN4-F1-b.png",
+ "made": "2026-12-04T19:13:09.065Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the far left edge of the frame: where a dark standing figure is, show the wet night car park ground and the rain instead, matching the surroundings. Keep the long human shadow cast across the outside of the tent wall exactly as it is, and keep the man in the tent, his pose, the light and every other detail unchanged. Compose for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai storyboard r2 note, frame 1: 'just the shadow here is enough, we don't need the additional sort of silhouette... Can we get rid of the silhouette?'",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN3-F1-b.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN3-F1-b.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "0d9bc6c0-f4d2-4c35-af9e-205a063bcd16"
+}

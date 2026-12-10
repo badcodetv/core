@@ -48,22 +48,45 @@ def motion(clip):
     return np.clip(m, 0, 2)
 
 
-def fit(clip, key, top=3, usable=None):
-    s, e, words = LINES[key]
+STEM = None
+
+
+def stem_words():
+    global STEM
+    if STEM is None:
+        import pathlib
+        STEM = [w for l in json.load(open(pathlib.Path(__file__).parent / 'words-stem.json')) for w in l['words']]
+    return STEM
+
+
+def auto_words(s, e):
+    """Every sung word that starts inside the shot, weighted by length (long words carry the stress)."""
+    return [(w, a, min(1.0, max(.3, (b - a) / .3))) for a, b, w in stem_words() if s + .04 <= a < e - .06]
+
+
+def fit(clip, key=None, top=3, usable=None, window=None, words=None, lo=0.0, avoid=()):
+    """key: a LINES entry; or window=(s, e) with words (or auto words). lo/usable bound the clip range used;
+    avoid = [(a, b)] clip ranges already shown elsewhere in the section (no overlap allowed)."""
+    if key:
+        s, e, words = LINES[key]
+    else:
+        s, e = window
+        words = words or auto_words(s, e)
     hits = snap(words, s, e)
     m = motion(clip)
     n = min(len(m) / FPS, usable or 99)
     dur = e - s
     res = []
-    for i in range(0, int((n - dur) * FPS)):
+    for i in range(int(round(lo * FPS)), int((n - dur) * FPS) + 1):
         inn = i / FPS
+        if any(inn < b and inn + dur > a for a, b in avoid):
+            continue
         score, rows = 0, []
         for w, t, wt, ok in hits:
             ct = t - s + inn
             a, b = int(round((ct - .12) * FPS)), int(round((ct + .04) * FPS)) + 1
             seg = m[max(a, 0):max(b, 1)]
             pk = float(seg.max()) if len(seg) else 0
-            # a hit is a peak: the frame must also beat its own surroundings
             ctx = m[max(a - 4, 0):b + 4]
             prom = pk - float(np.median(ctx)) if len(ctx) else 0
             score += wt * (pk + prom)
@@ -76,10 +99,16 @@ def fit(clip, key, top=3, usable=None):
             best.append(r)
         if len(best) == top:
             break
-    return {'clip': clip, 'line': key, 'shot': [s, e], 'clip_len': round(n, 2),
+    return {'clip': clip, 'shot': [s, e], 'clip_len': round(n, 2),
             'fits': [{'in': round(b[1], 2), 'score': round(b[0], 2),
                       'words': [dict(zip(('word', 'song_t', 'clip_t', 'motion', 'prominence'), r)) for r in b[2]]}
                      for b in best]}
+
+
+def score_at(clip, window, inn, words=None):
+    """The same score for one given in-point (to compare against the current cut)."""
+    r = fit(clip, window=window, words=words, lo=inn, usable=inn + window[1] - window[0] + .001, top=1)
+    return r['fits'][0]['score'] if r['fits'] else None
 
 
 if __name__ == '__main__':

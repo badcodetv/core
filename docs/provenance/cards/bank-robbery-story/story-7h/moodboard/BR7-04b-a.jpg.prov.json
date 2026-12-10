@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-04b-a.jpg",
+ "made": "2026-12-04T16:19:46.397Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Late afternoon in an English greasy-spoon café, seen straight down from the kitchen hatch shelf, 35mm lens, the blurred rim of a steel tea urn across the top edge. Below, a scratched red Formica counter. On it lies an opened letter carrying only blank ruled lines, a chunky white mug of tea on its lower edge leaving a brown ring. A broad, calloused builder's hand in a frayed fluorescent-yellow hi-vis sleeve presses one finger firmly onto the middle of the page. Beside it, a woman's hand, chipped nail varnish, settles a plate of bright orange beans on toast onto the counter, fingers still on the rim. Low red-orange sunlight slants through the steamed front window from the bottom of frame, and a green glow from a drinks fridge beside the counter lights the right side; shadows of the fingers stretch upward across the paper. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 04 café rent letter (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "114b3342-6b01-4732-b030-e8c17c6e3a65"
+}

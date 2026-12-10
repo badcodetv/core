@@ -1,0 +1,107 @@
+[
+ {
+  "kind": "edit",
+  "key": "BR7-02-r2",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "character": "Barry",
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-02a-f-b.jpg",
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-02-r2.jpg",
+  "why": "Kai r1 s04/s05: one caf\u00e9; 03a-a is the master (counter yellow)",
+  "prompt": "Keep the framing, the hands and the two newspapers of the first attached image exactly; set it in the same caf\u00e9 as the attached reference images: a mustard-yellow formica counter with a chrome edge, pale teal wall tiles, a steel tea urn, a kitchen hatch with an orange heat lamp, red and brown sauce bottles. Late afternoon. Low on the far end of the counter, 50mm lens, a red sauce bottle soft at the left edge. Two newspapers just slapped down side by side, a red band on one, a blue band on the other, the same pothole photograph on both. The orange hi-vis sleeve and rough hand of the person from the attached Character rests on the blue paper; a woman's hand with a steel spatula pins the red one. Orange heat-lamp light from the right, blue-white window light from behind. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ },
+ {
+  "kind": "edit",
+  "key": "BR7-04-r2",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "character": "Barry",
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-04a-f-b.jpg",
+   "/home/kai/.cache/br7-refs/BR7-02a-f-b.jpg",
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-04-r2.jpg",
+  "why": "Kai r1 s04: match the papers shot (02a-f-b) and the caf\u00e9",
+  "prompt": "Keep the framing and the hands of the first attached image exactly; set it in the same caf\u00e9 as the attached reference images: a mustard-yellow formica counter with a chrome edge, pale teal wall tiles, a steel tea urn, a kitchen hatch with an orange heat lamp, red and brown sauce bottles, the same counter as the other two references. Late afternoon. Low on the counter beside the till, 50mm lens, a glass sugar pourer soft at the left edge. An opened letter of blank lines lies flat under the rim of a brown mug of tea; the big rough hand of the person from the attached Character, orange hi-vis cuff at the wrist, taps it with one finger. From the left a woman's forearm sets down a plate of beans on toast. Amber heat-lamp glow from the hatch behind, pale window light from the left. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ },
+ {
+  "kind": "edit",
+  "key": "BR7-05-r2",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "character": "Barry",
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-05b-b.jpg",
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-05-r2.jpg",
+  "why": "Kai r1 s05: the outside shot must match the inside (yellow counter)",
+  "prompt": "Keep the framing of the first attached image exactly: dusk, low at the kerb across the pavement, 85mm lens, a black steel bollard soft at the left edge, looking through the caf\u00e9's steamed-up front window. Inside is the same caf\u00e9 as the attached reference images: a mustard-yellow formica counter with a chrome edge, pale teal wall tiles, a steel tea urn, a kitchen hatch with an orange heat lamp, red and brown sauce bottles, as in the second reference. The person from the attached Character sits on a stool at the yellow counter in his orange hi-vis, reading a blank newspaper; behind the counter a woman in her late fifties, grey-blonde hair in a claw clip, faded navy tabard, reads her own blank newspaper. Mouths closed, not looking at each other. Orange heat lamps above the hatch behind her; blue street light tints the glass. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ },
+ {
+  "kind": "edit",
+  "key": "BR7-06-r2",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "character": "Denise",
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-06a-f-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-06-r2.jpg",
+  "why": "Kai r1 s06/s07: Denise one of the crowd, not its leader; no bank; consistent street",
+  "prompt": "Set in the same dusk street as the attached reference image: a run-down English high street of brick terraces and shuttered shops, wet tarmac, an orange sodium streetlamp, the left-wing crowd in drifting red flare smoke on the left and the right-wing crowd in drifting blue flare smoke on the right, a narrow gap between them; a real English town mix of faces, young and old, on both sides; at the far end the street runs on into more brick terraces and shop fronts. The camera is low inside the red crowd, 50mm lens, a stranger's padded shoulder soft at the left edge. The person from the attached Character is one of many in the crowd, three rows back, half hidden between other people, seen from behind and to the side, fist up with everyone else around her, all shouting across the gap at the blue crowd. The front row is other people; she is simply part of it. Red flare light from inside the crowd, the orange streetlamp above. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ },
+ {
+  "kind": "edit",
+  "key": "BR7-07-r2",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "character": "Barry",
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-07a-f-b.jpg",
+   "/home/kai/.cache/br7-refs/BR7-06a-f-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-07-r2.jpg",
+  "why": "Kai r1 s07: Barry just in the crowd; no bank; match 06",
+  "prompt": "Set in the same dusk street as the attached reference image: a run-down English high street of brick terraces and shuttered shops, wet tarmac, an orange sodium streetlamp, the left-wing crowd in drifting red flare smoke on the left and the right-wing crowd in drifting blue flare smoke on the right, a narrow gap between them; a real English town mix of faces, young and old, on both sides; at the far end the street runs on into more brick terraces and shop fronts, the same street as the second reference, seen from the other side. The camera is low inside the blue crowd, 50mm lens, a stranger's padded shoulder soft at the right edge. The person from the attached Character, in his orange hi-vis, is one of many, two rows back, half hidden between other people, seen from behind and to the side, pointing across the gap at the red crowd along with the people around him, all shouting. The front row is other people; he is simply part of it. Blue flare light from inside the crowd, the orange streetlamp above. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ },
+ {
+  "kind": "edit",
+  "key": "BR7-08-r2",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "character": "Barry",
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-08a-f-a.jpg",
+   "/home/kai/.cache/br7-refs/BR7-06a-f-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-08-r2.jpg",
+  "why": "Kai r1 s08: consistency with 06 and 07",
+  "prompt": "Keep the framing of the first attached image: close on the person from the attached Character inside the blue crowd, 85mm lens, a padded black shoulder soft at the left edge, people pressed all round him. Set in the same dusk street as the attached reference image: a run-down English high street of brick terraces and shuttered shops, wet tarmac, an orange sodium streetlamp, the left-wing crowd in drifting red flare smoke on the left and the right-wing crowd in drifting blue flare smoke on the right, a narrow gap between them; a real English town mix of faces, young and old, on both sides; at the far end the street runs on into more brick terraces and shop fronts. He is hoarse, getting his breath back, mouth closed, looking across the gap to frame left, and his chin is just lifting in a small nod, the nod you give a mate. Blue flare light from below, the orange streetlamp rimming his head. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ },
+ {
+  "kind": "edit",
+  "key": "BR7-09-r2",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "character": "Denise",
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-09b-f-b.jpg",
+   "/home/kai/.cache/br7-refs/BR7-06a-f-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-09-r2.jpg",
+  "why": "Kai r1 s09: consistency with 06 and 07",
+  "prompt": "Keep the framing of the first attached image: close on the person from the attached Character inside the red crowd, 85mm lens, people pressed all round her. Set in the same dusk street as the attached reference image: a run-down English high street of brick terraces and shuttered shops, wet tarmac, an orange sodium streetlamp, the left-wing crowd in drifting red flare smoke on the left and the right-wing crowd in drifting blue flare smoke on the right, a narrow gap between them; a real English town mix of faces, young and old, on both sides; at the far end the street runs on into more brick terraces and shop fronts. Mouth closed, eyes rolled up to heaven, she gives one small reluctant nod back across the gap to frame right. Red flare light from below, the orange streetlamp rimming her hair. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ }
+]

@@ -1,0 +1,4 @@
+FAIL  BR7-16a-a.jpg  (gemini-3.5-flash)
+   ✗ text: Partial brand lettering ('SN') visible on candy wrapper inside jar. [bottom-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Recognizable Snickers branding visible inside glass jar. [bottom-left quarter] → fix: describe it as plain and invented; re-roll
+   ✗ missing: Sleeve is orange/hi-vis jacket instead of specified fluorescent yellow. [top-right quarter] → fix: name the missing person or prop early in the prompt; regenerate

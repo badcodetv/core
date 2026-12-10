@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/video/br7-22-t2-BR7-14a-b.mp4",
+ "made": "2026-12-04T20:56:21+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. The pink-gloved hand writes slowly across the slip from left to right with the biro. One continuous shot. The camera does not move.",
+ "parent": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-14a-b.jpg",
+ "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-14a-b.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/bank-robbery/scenes/story-7h",
+  "key": "22-t2",
+  "frame": 22,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T20:35:15.372Z"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/video/br7-01-BR7-01a-b.mp4",
+ "made": "2026-12-04T20:30:34+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. The bare bulb swings slowly on its cord, its amber light sliding back and forth across the chalk plan and the brick. The pink glove lets go of the cord and leaves frame. One continuous shot. The camera does not move.",
+ "parent": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-01a-b.jpg",
+ "why": "Swinging bulb",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-01a-b.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/bank-robbery/scenes/story-7h",
+  "key": "01",
+  "frame": 1,
+  "option": "1A"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T20:05:27.372Z"
+ }
+}

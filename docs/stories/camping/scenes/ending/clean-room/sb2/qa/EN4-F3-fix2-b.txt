@@ -1,0 +1,2 @@
+FAIL  EN4-F3-fix2-b.png  (gemini-3.5-flash)
+   ✗ eyeline: Stares towards screen-left (his right) instead of to his left. [top-right quarter] → fix: start the still already facing the target; name the one person and have them look back; regenerate

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-03-r2-EN4-F3-fix2-b.mp4",
+ "made": "2026-12-04T21:59:02+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The man in the tent keeps his hand in his hair, looks toward the shadow on the left, and says, bewildered: \"I've got no fucking idea where I am.\" Rain falls outside. The shadow on the tent wall stays where it is.\n\nSound: his voice, rain on the tent. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN4-F3-fix2-b.jpg",
+ "why": "Lip-sync rule (docs/rules/voices.md): a dubbed talking clip carries the exact line; r1 said only 'a few words'",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN4-F3-fix2-b.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/ending",
+  "key": "03-r2",
+  "frame": 3,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T21:57:12.392Z"
+ }
+}

@@ -1,0 +1,3 @@
+FAIL  BR7-09a-f-b.jpg  (gemini-3.5-flash)
+   ✗ text: Readable text appears on cardboard placards in the background crowd. [right background] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ eyeline: Subject looks straight ahead rather than eyes rolled up toward the sky. [main subject face] → fix: start the still already facing the target; name the one person and have them look back; regenerate

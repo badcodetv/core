@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/gesture/compare/what-the-fuck.mp4",
+ "made": "2026-12-07T13:02:48+00:00",
+ "by": "claude",
+ "kind": "cut",
+ "engine": "ffmpeg",
+ "tool": "hstack/vstack compare, inline in session (2026-12-07)",
+ "why": "Kai's r4 gesture test: the current clip beside the two new takes, over the song"
+}

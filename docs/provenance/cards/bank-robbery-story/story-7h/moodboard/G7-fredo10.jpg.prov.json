@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/G7-fredo10.jpg",
+ "made": "2026-12-04T19:11:00+00:00",
+ "by": "claude",
+ "kind": "image",
+ "engine": "ffmpeg",
+ "tool": "ffmpeg",
+ "why": "7h storyboard: middle frame of a cut 7g clip, kept as is"
+}

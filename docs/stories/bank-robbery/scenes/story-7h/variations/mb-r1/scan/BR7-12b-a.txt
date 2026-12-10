@@ -1,0 +1,2 @@
+FAIL  BR7-12b-a.jpg  (gemini-3.5-flash)
+   ✗ text: Legible numbers and text-like markings visible on currency bundles. [bottom-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

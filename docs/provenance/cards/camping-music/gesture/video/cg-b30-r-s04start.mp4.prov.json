@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/gesture/video/cg-b30-r-s04start.mp4",
+ "made": "2026-12-07T13:14:15+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Low wide-angle camera, locked off, close on him, one continuous shot, in the narrow graffiti alley at night. For the first second he stands dead still, staring down the lens. Then he raps hard and aggressive, a UK drill delivery, attacking the camera on every stressed word: his forearm swings forward and his gloved finger stabs at the lens and stops dead, head jutting on each word, shoulders rocking, feet planted. He raps: I get that you think your deals are slick, but I bet that you paid for your wheels on tick. On slick a flat hand glides sideways, smooth and mocking. On bet he stabs a finger at the lens. On wheels both fists turn an invisible steering wheel. On tick he flicks a finger at the lens. Then he raps the same line again, harder, with the same moves. Sound: water dripping from a gutter, a distant car passing, his voice dry and close, no music.",
+ "parent": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/s04start.jpg",
+ "why": "0:28-0:32 masked Bob (two slots): raps the line (timing guide, muted)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/s04start.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/mv-gesture",
+  "key": "b30-r",
+  "frame": 0,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-07T13:09:04.004Z"
+ }
+}

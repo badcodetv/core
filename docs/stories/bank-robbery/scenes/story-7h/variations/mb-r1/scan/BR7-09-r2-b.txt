@@ -1,0 +1,3 @@
+FAIL  BR7-09-r2-b.jpg  (gemini-3.5-flash)
+   ✗ expression: Subject's eyes look straight/up-right rather than distinctly rolled up to heaven. [main subject face] → fix: name the expression and the reason for it; regenerate
+   ✗ overacted: Background extras feature exaggerated shouting open-mouth expressions. [left and right background crowd] → fix: name a small, ordinary expression and its reason ('puzzled, frowning slightly'); real skin; regenerate

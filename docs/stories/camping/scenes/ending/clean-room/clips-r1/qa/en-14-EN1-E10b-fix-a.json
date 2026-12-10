@@ -1,0 +1,29 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-14-EN1-E10b-fix-a.mp4": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "teleport",
+    "fail": true,
+    "evidence": "An umbrella pops into existence above a commuter near the station entrance.",
+    "where": "center background",
+    "fix": "keep objects still or out of frame; cut on a reaction"
+   },
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Readable station signs and Underground logos are visible.",
+    "where": "upper center",
+    "fix": "blur in the edit or re-roll"
+   },
+   {
+    "id": "identity",
+    "fail": true,
+    "evidence": "Commuter attire and accessories spontaneously shift with appearing umbrellas.",
+    "where": "center background",
+    "fix": "attach the character reference; fewer movers; re-roll"
+   }
+  ]
+ }
+}

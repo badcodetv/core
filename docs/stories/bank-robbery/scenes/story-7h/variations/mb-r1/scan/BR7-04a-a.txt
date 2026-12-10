@@ -1,0 +1,2 @@
+FAIL  BR7-04a-a.jpg  (gemini-3.5-flash)
+   ✗ text: Readable text 'KITCHEN HATCH' on background menu board. [Top-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

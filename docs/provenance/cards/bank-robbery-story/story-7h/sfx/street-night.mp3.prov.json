@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/sfx/street-night.mp3",
+ "made": "2026-12-04T22:34:08+00:00",
+ "by": "claude",
+ "kind": "sfx",
+ "engine": "freesound",
+ "tool": "scripts/bank-robbery/sfx-7h.py",
+ "why": "Bank Robbery 7h: street-night. CC0, https://freesound.org/people/Dr.%20Macak/sounds/252690/ by Dr.%20Macak"
+}

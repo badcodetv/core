@@ -1,0 +1,2 @@
+FAIL  BR7-08b-f-a.jpg  (gemini-3.5-flash)
+   ✗ text: Indistinct letter-like text markings are visible on a protest sign in the background. [top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

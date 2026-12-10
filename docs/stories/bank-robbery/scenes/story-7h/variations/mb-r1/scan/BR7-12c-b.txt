@@ -1,0 +1,2 @@
+FAIL  BR7-12c-b.jpg  (gemini-3.5-flash)
+   ✗ text: Readable text and numbers visible on the banknote bundles. [bottom-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

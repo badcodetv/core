@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-10b-b.jpg",
+ "made": "2026-12-04T16:20:20.067Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "A high-angle view from the top rear corner of a basement bank strongroom, the camera tucked beside a ceiling strip light, 35mm lens looking down the room to the door; the bright tube blurs soft across the top edge. Brushed-steel shelves rise floor to ceiling on both sides, entirely bare. The round steel vault door has just swung open, its ring of chrome locking bolts gleaming. In the circular doorway stand two men in black suits, white shirts and thin black ties, one in a scuffed plain matt pink full-face helmet, pink gloves and long black overcoat, the other in a small black-and-white check helmet and gloves, mirrored visors down. Their hard white torch beams cut across the bare shelves; two heavy zipped black holdalls slump at their feet. A rotating red alarm beacon in the corridor behind washes them crimson, their shadows thrown sideways onto the shelves. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 10 vault opens on nothing (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "931256b5-e55e-4c51-bf65-e42e8e13ef90"
+}

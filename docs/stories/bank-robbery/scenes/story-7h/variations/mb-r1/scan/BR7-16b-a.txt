@@ -1,0 +1,3 @@
+FAIL  BR7-16b-a.jpg  (gemini-3.5-flash)
+   ✗ text: Visible letters and brand-like text on chocolate wrappers and till receipt. [bottom-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ missing: Sticker is placed on side of jar instead of lid; wrist cuff is orange rather than fluorescent yellow. [top-left quarter] → fix: name the missing person or prop early in the prompt; regenerate

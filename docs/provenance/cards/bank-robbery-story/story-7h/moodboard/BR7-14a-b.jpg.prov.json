@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-14a-b.jpg",
+ "made": "2026-12-04T16:22:48.659Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Inside a bank strongroom, the camera rests on the concrete floor with a 40mm lens, a few feet from a flat black holdall laid down like a desk. On the holdall lies an open paying-in book: a pale mint-green slip with an empty ruled grid and one large empty rectangular total box at its lower right, torn counterfoil stubs fanned at the spine. A hand in a scuffed pink leather glove, black overcoat cuff above it, holds a cheap clear plastic biro, its tip in the top corner of the big box, the first stroke half made. Behind, soft, brushed steel shelves rise floor to ceiling, packed with shrink-wrapped bricks of banknotes. Blue-white fluorescent strip tubes glow along the ceiling, and a warm yellow torch beam lies across the slip, throwing the glove's shadow left over the stubs. The holdall's black strap blurs across the right foreground edge. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 14 paying-in slip (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "58d21a3d-a2f4-48ab-877a-5263e9ba0732"
+}

@@ -1,0 +1,2 @@
+FAIL  BR7-13b-b.jpg  (gemini-3.5-flash)
+   ✗ text: Readable number '200' visible on the held banknote bundle. [held banknote, center-right] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

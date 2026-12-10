@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/video/br7-11-BR7-18-bank-a.mp4",
+ "made": "2026-12-04T21:01:12+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. Across the road two workmen set a metal crowd barrier down along the bank's steps. Condensation runs slowly down the window. One continuous shot. The camera does not move.",
+ "parent": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-18-bank-a.jpg",
+ "why": "Barriers",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-18-bank-a.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/bank-robbery/scenes/story-7h",
+  "key": "11",
+  "frame": 11,
+  "option": "11A"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T20:32:37.236Z"
+ }
+}

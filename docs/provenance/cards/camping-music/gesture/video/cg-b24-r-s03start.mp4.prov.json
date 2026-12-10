@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/gesture/video/cg-b24-r-s03start.mp4",
+ "made": "2026-12-07T13:10:44+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Low wide-angle camera, locked off, close on him, one continuous shot, on the flat rooftop at dusk with the city lights behind him. For the first second he stands dead still, staring down the lens. Then he raps hard and aggressive, a UK drill delivery, attacking the camera on every stressed word: his forearm swings forward and his gloved finger stabs at the lens and stops dead, head jutting on each word, shoulders rocking, feet planted. He raps: Presenting yourself with your shiny teeth, fucking sense of entitlement and self-belief. On shiny teeth he jabs a finger at the lens twice. On fucking his whole arm swings down and stabs at the lens. On entitlement his flat hand sweeps across, palm down. On self-belief he thumps his own chest twice with his fist. Then he raps the same line again, harder, with the same moves. Sound: wind across the roof, distant city traffic, his voice dry and close, no music.",
+ "parent": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/s03start.jpg",
+ "why": "0:22-0:27 masked Bob (two slots): raps the line (timing guide, muted)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/s03start.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/mv-gesture",
+  "key": "b24-r",
+  "frame": 0,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-07T13:08:56.339Z"
+ }
+}

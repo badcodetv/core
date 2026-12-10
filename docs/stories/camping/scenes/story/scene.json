@@ -8,9 +8,9 @@
   "premiere_project": "/mnt/d/badcode-videos/camping-story/Camping Video NEW!/camping jack/camping jack.prproj",
   "source_sequence": "0 synced",
   "cut": {
-    "edl": "/mnt/d/badcode-videos/camping-story/timeline/cut-r3/edl.json",
-    "preview": "/mnt/d/badcode-videos/camping-story/timeline/cut-r3/preview.mp4",
-    "script": "python3 scripts/camping/story-cut-r3.py"
+    "edl": "/mnt/d/badcode-videos/camping-story/timeline/cut-r4/edl.json",
+    "preview": "/mnt/d/badcode-videos/camping-story/timeline/cut-r4/preview.mp4",
+    "script": "python3 scripts/camping/story-cut-r4.py"
   },
   "premiere": {
     "current": "synced",

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-04-EN4-F4-fix-b.mp4",
+ "made": "2026-12-04T19:59:32+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The hooded man in the foreground leans in a little and speaks; the man in the tent frowns, then answers him with a few words, mouth moving. Rain falls on the wet tarmac and the far lamp posts glow.\n\nSound: two men's low voices, rain. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN4-F4-fix-b.jpg",
+ "why": "Locked, small natural motion",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN4-F4-fix-b.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/ending",
+  "key": "04",
+  "frame": 4,
+  "option": "a"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T19:49:10.051Z"
+ }
+}

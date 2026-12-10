@@ -30,6 +30,11 @@ def main(scene_dir, out):
     sb = sc.load('storyboard.json')
     anim = sc.load('animation-options.json', {})
     by_n = {str(f['n']): f for f in anim.get('frames', [])}
+    # `lanes` must be a list; a plain sentence blanked the whole page (2026-12-04, Bank Robbery 7h).
+    for fr in by_n.values():
+        for o in fr.get('options', []):
+            if isinstance(o.get('lanes'), str):
+                o['lanes'] = [x.strip() for x in o['lanes'].split('. ') if x.strip()]
     images = {}
     width = 1400 if sum(len(f['stills']) for f in sb['frames']) <= 40 else 1100  # the Present view fills the screen
     for f in sb['frames']:

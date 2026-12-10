@@ -1,0 +1,80 @@
+[
+  {
+    "name": "cool-jazz-vibes-caper",
+    "style": "cool jazz, small combo instrumental, soft vibraphone lead in upper register, quiet walking upright bass low, brushed snare and ride cymbal, sparse cup-muted trumpet answering phrases, 100 BPM, sly, understated, steady dynamics, one even groove, open midrange, dry intimate mix",
+    "exclude": "vocals, scat, choir, big band shouts, drum fills, crescendos, drum solo, extended solos, saxophone, piano, big finale, key change",
+    "lyrics": "",
+    "model": "v6",
+    "variety": "off",
+    "weirdness": 25,
+    "styleInfluence": 75,
+    "vocalGender": null,
+    "durationSec": 160,
+    "maxMode": false
+  },
+  {
+    "name": "ticking-analog-pulse",
+    "style": "Instrumental electronic heist underscore built as sound design, 110 BPM, cool and patient with a dry wink. Dry, close woodblock-style clock tick on eighth notes keeps time under narration, never louder than a whisper. Soft analog synth arpeggio, rounded filter, gentle 16th-note pattern that circles a few notes without becoming a tune. Warm sub bass pulse sidechained to a soft kick, breathing on every beat. Pads stay quiet and wide in the background. No lead line and no melody instrument anywhere. Layers simply drop out and slip back in; the energy and volume stay level from first second to last, ending on the tick alone. Clean, uncluttered, mid-range left open for spoken voice.",
+    "exclude": "vocals, vocal chops, humming, choir, EDM drop, riser, build-up, trailer hit, braams, impacts, distorted lead, guitar solo, piano melody, saxophone, crescendo, big finale",
+    "lyrics": "",
+    "model": "v6",
+    "variety": "off",
+    "weirdness": 25,
+    "styleInfluence": 75,
+    "vocalGender": null,
+    "durationSec": 160,
+    "maxMode": true
+  },
+  {
+    "name": "pizzicato-chamber-mischief",
+    "style": "A deadpan, tiptoeing chamber score for a polite bank job that turns out to be a con, played by a small group creeping along on plucked strings with a dry, raised-eyebrow wit. Instrumental, pizzicato string quartet, staccato bassoon, low chalumeau clarinet, light woodblock ticks, sparse and airy, dry close room, mezzo-piano throughout, steady 100 BPM, flat dynamics, understated British crime comedy",
+    "exclude": "vocals, choir, full orchestra, epic, cinematic percussion, legato string swells, sustained bowed strings, crescendo",
+    "lyrics": "",
+    "model": "v6",
+    "variety": "off",
+    "weirdness": 30,
+    "styleInfluence": 75,
+    "vocalGender": null,
+    "durationSec": 160,
+    "maxMode": false
+  },
+  {
+    "name": "seventies-tv-funk-bed",
+    "style": "library music, 1970s TV crime underscore, instrumental, 96 BPM, D minor, laid-back background groove, Hammond organ short staccato stabs, clean wah-wah guitar ticking steady sixteenths, bongos, dry round electric bass, mono-ish drums, dry close-mic studio sound, sparse midrange left open for voiceover, looping vamp with small variations, steady even level from start to finish",
+    "exclude": "vocals, singing, choir, brass section, horn stabs, guitar solo, disco strings, drum fills, breakdown, crescendo",
+    "lyrics": "",
+    "model": "v6",
+    "variety": "off",
+    "weirdness": 20,
+    "styleInfluence": 80,
+    "vocalGender": null,
+    "durationSec": 160,
+    "maxMode": true
+  },
+  {
+    "name": "dusty-lofi-sampler",
+    "style": "lo-fi hip hop instrumental, 82 BPM, one unbroken loop from first bar to last, dusty boom-bap drums with a soft round kick and a lazy laid-back snare, detuned Rhodes swaying between two jazzy seventh chords, heavily low-passed keys, warm plucked upright bass sample, steady tape hiss and quiet vinyl crackle, drum bus glued with tape saturation, compressed, even level, warm and muffled, rolled-off highs, scooped thin mids, sparse and unobtrusive, groove starts on beat one, ends on a cold stop, instrumental only",
+    "exclude": "vocals, vocal samples, vocal chops, spoken word, rap, singing, choir, bright synths, drops, risers, build-ups, fade-in, crash cymbals, distortion",
+    "lyrics": "",
+    "model": "v6",
+    "variety": "normal",
+    "weirdness": 20,
+    "styleInfluence": 80,
+    "vocalGender": null,
+    "durationSec": 160,
+    "maxMode": true
+  },
+  {
+    "name": "low-brass-deadpan-march",
+    "style": "instrumental deadpan low-brass march, dry and slightly absurd, film underscore for a sly caper. Tuba walks a plodding oom-pah bass, muted trombone mumbles the tune, bass clarinet creeps alongside, soft snare played with brushes. Quiet, low register, steady march tempo 104 BPM, same gentle volume throughout. Story in plain words: starts sneaky, stays sneaky, ends with a dry shrug on one soft low note. Distant and roomy, like a small band playing two rooms away, sitting under a spoken narrator",
+    "exclude": "vocals, trumpets, fanfare, marching band crowd, cymbal crashes, crescendo",
+    "lyrics": "",
+    "model": "v6",
+    "variety": "off",
+    "weirdness": 35,
+    "styleInfluence": 75,
+    "vocalGender": null,
+    "durationSec": 160,
+    "maxMode": false
+  }
+]

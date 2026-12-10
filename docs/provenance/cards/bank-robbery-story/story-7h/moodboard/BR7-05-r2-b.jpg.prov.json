@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-05-r2-b.jpg",
+ "made": "2026-12-04T18:41:52.585Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the framing of the first attached image exactly: dusk, low at the kerb across the pavement, 85mm lens, a black steel bollard soft at the left edge, looking through the café's steamed-up front window. Inside is the same café as the attached reference images: a mustard-yellow formica counter with a chrome edge, pale teal wall tiles, a steel tea urn, a kitchen hatch with an orange heat lamp, red and brown sauce bottles, as in the second reference. The person from the attached Character sits on a stool at the yellow counter in his orange hi-vis, reading a blank newspaper; behind the counter a woman in her late fifties, grey-blonde hair in a claw clip, faded navy tabard, reads her own blank newspaper. Mouths closed, not looking at each other. Orange heat lamps above the hatch behind her; blue street light tints the glass. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r1 s05: the outside shot must match the inside (yellow counter)",
+ "parent": "/home/kai/.cache/br7-refs/BR7-05b-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br7-refs/BR7-05b-b.jpg",
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg"
+  ],
+  "character": "Barry"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "7a03aa50-5dc5-4636-a036-2c08e8e0cb60"
+}

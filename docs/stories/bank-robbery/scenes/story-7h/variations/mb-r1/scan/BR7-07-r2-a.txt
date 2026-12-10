@@ -1,0 +1,2 @@
+FAIL  BR7-07-r2-a.jpg  (gemini-3.5-flash)
+   ✗ missing: The hi-vis figure is in the foreground rather than two rows back and half hidden. [right foreground] → fix: name the missing person or prop early in the prompt; regenerate

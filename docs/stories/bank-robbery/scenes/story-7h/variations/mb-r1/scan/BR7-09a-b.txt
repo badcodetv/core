@@ -1,0 +1,2 @@
+FAIL  BR7-09a-b.jpg  (gemini-3.5-flash)
+   ✗ text: Visible legible text 'FOR RIGHTS' appears on a cardboard sign. [top-right quadrant] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

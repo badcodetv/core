@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r4/opening/city08-tight-b.png",
+ "made": "2026-12-04T18:39:32.973Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "A documentary press photograph on 35mm film — fine natural grain, muted cool-neutral colour, flat overcast daylight the only light source, even and shadowless, the sky pale grey and slightly overexposed.\n\nSubject: the City of London as it stood in 2008, seen from high in an office tower three miles to the east through a very long telephoto lens, so the City fills the frame and its two towers stand close together, large and flattened by the distance.\n\nEnvironment: in the centre of the frame, filling half the frame's height, a rounded glass tower shaped like a bullet, its skin a diagonal diamond lattice of blue-grey glass. Directly behind it and slightly to its right rises a taller dark office tower, a plain shaft of dark grey vertical ribbing with a flat top, its crown higher than the bullet's tip. To the left, a mid-height dark glass tower with a curved face, and on the hazy horizon beyond, the thin cylindrical shaft of a communications tower. Packed tightly around their feet, the low City: pale stone and concrete office blocks of eight to fifteen storeys, flat roofs with plant and water tanks, a church spire, construction cranes, a few 1960s concrete housing towers in front. Along the bottom edge of the frame, a thin band of rooftops of brick warehouses by the river.\n\nCamera: very long lens, about 400mm equivalent, high up and level, the two towers just right of centre. Deep focus, haze between the camera and the City, the far horizon flat grey.\n\nDetails: ordinary and unstyled, weathered stone and concrete, fine natural grain. Keep every sign and rooftop marking free of readable lettering.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r3 note 0:04 + pick 2026-12-04: the 2008 view from Canary Wharf, zoomed in more on the Gherkin and the rest of the City (tighter take)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "45f49962-a4ed-4872-a0ff-614625a2abbd"
+}

@@ -1,0 +1,2 @@
+FAIL  BR7-11c-b.jpg  (gemini-3.5-flash)
+   ✗ text: Faint printed numbers are visible on the banknote corners. [center shelf] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

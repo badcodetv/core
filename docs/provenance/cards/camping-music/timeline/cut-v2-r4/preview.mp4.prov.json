@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/timeline/cut-v2-r4/preview.mp4",
+ "made": "2026-12-07T13:02:49+00:00",
+ "by": "claude",
+ "kind": "cut",
+ "engine": "ffmpeg",
+ "tool": "scripts/camping/mv-rebuild.py r4",
+ "why": "r4 gesture test: r3 with two rap shots swapped (mv-song3/cut/edit4.py)"
+}

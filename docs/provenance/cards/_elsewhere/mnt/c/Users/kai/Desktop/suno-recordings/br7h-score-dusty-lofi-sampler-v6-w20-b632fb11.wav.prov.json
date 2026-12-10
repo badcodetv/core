@@ -1,0 +1,17 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/c/Users/kai/Desktop/suno-recordings/br7h-score-dusty-lofi-sampler-v6-w20-b632fb11.wav",
+ "made": "2026-12-04T23:03:47.558Z",
+ "by": "claude",
+ "kind": "music",
+ "engine": "suno",
+ "tool": "scripts/suno/suno.mts record",
+ "source_id": "b632fb11-243c-40d1-bc9c-e3f0887b0908",
+ "inputs": {
+  "title": "br7h-score-dusty-lofi-sampler-v6-w20",
+  "song": "https://suno.com/song/b632fb11-243c-40d1-bc9c-e3f0887b0908"
+ },
+ "settings": {
+  "durationSec": 154
+ }
+}

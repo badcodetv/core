@@ -1,0 +1,2 @@
+FAIL  BR7-03a-b.jpg  (gemini-3.5-flash)
+   ✗ text: Legible word 'MENU' on wall signs. [top-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-03a-b.jpg",
+ "made": "2026-12-04T16:18:06.123Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Late afternoon in an English greasy-spoon café. The camera is high in the back corner by the kitchen door, angled down, 35mm lens; a heat lamp's steel hood hangs soft across the top-left edge. In the foreground the person from the attached Character sits on a counter stool, back to the camera, a mug and a half-eaten bacon sandwich before them. Beyond, behind the counter, a woman in her late fifties, silvering blonde hair in a claw clip, faded navy tabard, stands side-on at a steel tea urn, mouth closed, face lowered, hot water already streaming into a white mug, steam curling round her cheek. Mustard Formica, tomato-red sauce bottles, teal wall tiles. Orange heat-lamp glow from the kitchen hatch warms her side; a greenish fluorescent tube overhead drops short shadows onto the counter. Far off through the steamed front window, a Victorian bank's pale stone steps. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 03 café Barry's back (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": "Barry"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "4b933047-5ddf-48b9-9174-0e4dad809f37"
+}

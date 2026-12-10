@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-05-EN1-E4a-b.mp4",
+ "made": "2026-12-04T20:03:51+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The man stays in the tent, listening. His face slowly falls as he takes in what he hears; he swallows, then says a few words under his breath, mouth barely moving.\n\nSound: a man's quiet voice, rain on the tent. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN1-E4a-b.jpg",
+ "why": "Locked, small natural motion",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN1-E4a-b.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/ending",
+  "key": "05",
+  "frame": 5,
+  "option": "a"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T19:49:10.533Z"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-09-r3-EN1-E8c-a.mp4",
+ "made": "2026-12-04T22:13:46+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The man on the left rubs his tired face and stays quiet. The man on the right in the beanie turns his face toward the camera a little, smiles, and says clearly, his mouth opening wide on each word: \"Course, mate, I've got space in other tents. Have mine.\" The fire flickers between them and rain falls.\n\nSound: his voice, fire crackling, rain. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN1-E8c-a.jpg",
+ "why": "Scanner on 09-r2: mouth under-articulates the line",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN1-E8c-a.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/ending",
+  "key": "09-r3",
+  "frame": 9,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T22:11:32.394Z"
+ }
+}

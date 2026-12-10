@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN4-F2-b.png",
+ "made": "2026-12-04T19:14:10.002Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the hooded figure in the tent doorway: he now stands fully upright, straight-backed, a few steps back from the tent on the right-hand side of the doorway, seen whole from head to knees as a dark silhouette against the burning bin behind him, arms at his sides. Keep the man in the foreground, the tent, the fire, the wet car park, the light and every other detail unchanged. Compose for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai storyboard r2 note, frame 2: 'The silhouette here should be stood like the shadow is and to the right rather than leaning over into the tent like it is now.'",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN3-F2-a.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN3-F2-a.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "3a1a492a-59b6-4e63-9c84-31990fa4c334"
+}

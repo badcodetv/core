@@ -1,0 +1,3 @@
+FAIL  BR7-21-freddo10-b.jpg  (gemini-3.5-flash)
+   ✗ text: Legible brand text 'Cadbury' and 'Freddo' on wrappers. [center jar] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Recognizable Cadbury Freddo brand packaging. [center jar] → fix: describe it as plain and invented; re-roll

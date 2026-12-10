@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r4/stills/s09c-wake-pov-b.png",
+ "made": "2026-12-04T21:57:50.254Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the first image's composition: the view from inside the tent past the hand on the blanket, out through the open doorway. Re-render everything outside the doorway as a real night photograph matching the second image: a dark, wet supermarket car park in heavy rain, puddles on worn tarmac, dim sodium lamp posts, a fire burning low in a rusty bin, a hooded figure standing beside it, ordinary and grimy, deep shadows with the fire as the only warm light. Inside the tent stays as it is. A documentary press photograph on 35mm film, natural grain visible in the shadows, muted cool colour. Compose for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r3 note 4:08: 'outside looks a bit cartoony, so could we please recut that?'",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/s09b-wake-pov.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/s09b-wake-pov.png",
+   "/home/kai/.cache/badcode-camping-ending/refs/EN4-F2-b.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "857515b0-2ede-4be0-bab7-867f1f9135ce"
+}

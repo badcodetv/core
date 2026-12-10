@@ -1,0 +1,3 @@
+FAIL  en-03-EN4-F3-fix2-b.mp4  (gemini-3.5-flash)
+   ✗ lip-sync: Mouth movement does not synchronize precisely with speech audio. [man's mouth] → fix: lip-sync-dub skill: re-time the voice; cut away if it can't match
+   ✗ lips: Mouth shapes do not clearly articulate spoken words. [man's mouth] → fix: face the camera more; re-roll the talking clip

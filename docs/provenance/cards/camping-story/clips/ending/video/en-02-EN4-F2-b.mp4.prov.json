@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-02-EN4-F2-b.mp4",
+ "made": "2026-12-04T20:04:42+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The dark figure standing outside the doorway stays upright and still, then tilts his head and speaks a few words, his shoulders rising. Behind him the fire in the bin flickers and sparks drift up. The man in the foreground stays still, looking at him.\n\nSound: a man's low voice speaking a few words, rain, fire crackling. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN4-F2-b.jpg",
+ "why": "Locked, small natural motion",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN4-F2-b.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/ending",
+  "key": "02",
+  "frame": 2,
+  "option": "a"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T19:48:47.131Z"
+ }
+}

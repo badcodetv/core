@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-18-bank-b.jpg",
+ "made": "2026-12-04T19:15:07.605Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Inside the same café as the attached references: a mustard-yellow formica counter with a chrome edge, pale teal wall tiles, a steel tea urn, a kitchen hatch with an orange heat lamp, red and brown sauce bottles, late afternoon going orange. The camera sits low on the counter by a red sauce bottle soft in the left foreground, 35mm lens, looking out through the big steamed-up front window. Across the wet street, filling the window, a grey stone Victorian bank with tall columns, a wide flight of front steps and warm lit windows; two workmen are setting up metal crowd barriers along its steps. Inside, the yellow counter runs along the bottom of frame, a half-drunk mug left on it. Blue-grey street light through the glass, the orange heat lamp warming the counter. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h storyboard: Out of the café window to the bank: 'Neither of them is looking at the bank' (replaces 7g's, a different café)",
+ "parent": "/home/kai/.cache/br7-refs/BR7-03a-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg",
+   "/home/kai/.cache/br7-refs/BR7-05-r2-a.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "8def64ec-9df5-429b-beb4-6aadd24014b3"
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r4/stills/s09c-wake-pov-b-a.png",
+ "made": "2026-12-04T21:57:32.816Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, keep the framing and everything inside the tent. Make the view through the doorway look like a real, gritty night photograph: rougher wet tarmac with litter and oily puddles, rain streaks lit by a weak sodium lamp, the fire in the bin dimmer and smokier, the hooded figure beside it a dark, solid, real person, the sky a flat murky black. A documentary press photograph on 35mm film, natural grain visible in the shadows, muted cool colour, deep black shadows. Compose for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r3 note 4:08: outside cartoony; alternative without the second reference",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/s09b-wake-pov.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/s09b-wake-pov.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "d038777c-407f-4ff9-bb03-97a9aa243cce"
+}

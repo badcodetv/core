@@ -1,0 +1,272 @@
+{
+ "sequence_notes": [
+  {
+   "rule": "Camera locked on every clip; Premiere does any push",
+   "why": "hybrid method, story rule",
+   "source": "scene-animation"
+  },
+  {
+   "rule": "One option per frame",
+   "why": "Kai 2026-12-04: 'let's go to the fastest please'",
+   "source": "Kai"
+  }
+ ],
+ "frames": [
+  {
+   "n": 1,
+   "job": "Tarquin wakes alone; a stranger's shadow arrives",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "Tarquin wakes alone; a stranger's shadow arrives",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The man sitting in the tent rubs his eyes and blinks, slowly waking. The long shadow on the tent wall shifts slightly as the unseen person outside it breathes. Rain falls steadily.\n\nSound: rain on the tent fabric. No speech, no music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "job": "The voice at the door",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "The voice at the door",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The dark figure standing outside the doorway stays upright and still, then tilts his head and speaks a few words, his shoulders rising. Behind him the fire in the bin flickers and sparks drift up. The man in the foreground stays still, looking at him.\n\nSound: a man's low voice speaking a few words, rain, fire crackling. No music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "job": "Lost",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "Lost",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The man keeps his hand in his hair, looks left and right in confusion, then says a few words, mouth moving, bewildered. Rain falls outside. The shadow on the tent wall stays where it is.\n\nSound: a man's low voice speaking a few words, rain. No music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "job": "What year",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "What year",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The hooded man in the foreground leans in a little and speaks; the man in the tent frowns, then answers him with a few words, mouth moving. Rain falls on the wet tarmac and the far lamp posts glow.\n\nSound: two men's low voices, rain. No music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "job": "2031 lands",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "2031 lands",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The man stays in the tent, listening. His face slowly falls as he takes in what he hears; he swallows, then says a few words under his breath, mouth barely moving.\n\nSound: a man's quiet voice, rain on the tent. No music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "job": "Look at this",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "Look at this",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The two men stand at the barrel. The man on the left lifts one hand off the rim and gestures down into the fire; the man on the right leans in to look. The flames flicker inside the barrel and sparks rise.\n\nSound: fire crackling, rain. No speech, no music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "job": "The friendship bridge",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "The friendship bridge",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The two men sit on either side of the fire, almost still. The man on the right leans forward and holds his hands toward the flames; the man on the left nods slowly. Sparks rise from the barrel and rain falls through the light.\n\nSound: fire crackling, steady rain. No speech, no music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "job": "Have my tent",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "Have my tent",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The man on the left rubs his face, exhausted, and says a few words; the man on the right smiles a little and answers, nodding toward the tents behind them. The fire flickers between them and rain falls.\n\nSound: two men's low voices, fire crackling, rain. No music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "job": "Into Bob's tent",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "Into Bob's tent",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The man on his knees crawls slowly forward into the tent until only his legs and boots are outside, then draws them in. Rain falls hard and the firelight flickers at the right edge.\n\nSound: heavy rain, a tent zip, fire crackling. No speech, no music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "job": "Eyes open: the window",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "Eyes open: the window",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. Grey morning light. Rain streaks run slowly down the tall window; on the river beyond, the water moves gently and a small boat passes far off. The bedding in the foreground lies still.\n\nSound: soft rain on glass, distant city. No speech, no music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "job": "Back in the penthouse",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "Back in the penthouse",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The man in the bed turns his head from the window, eyes wide, and pushes himself up on one arm, then says a few words in disbelief, mouth moving. Rain streaks run down the glass behind him.\n\nSound: a man's low voice speaking a few words, rain on glass, distant city. No music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "job": "Out to the street",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "Out to the street",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The man in pyjamas and coat snatches a newspaper from the stand and keeps moving along the pavement. Commuters behind him walk out of the station; the red bus on the left eases forward. Rain falls, shot at 24fps with a 180-degree shutter, so fast movement smears with natural motion blur.\n\nSound: a busy wet street, footsteps, a bus engine. No speech, no music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "job": "The date",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "The date",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The man's hand holds the newspaper still; it trembles slightly. Behind it commuters walk past, blurred, on the wet pavement.\n\nSound: a busy street, rain, paper rustling. No speech, no music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "job": "He quits",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "He quits",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. Nothing in the office moves except the light: grey clouds drift slowly over the city beyond the glass. The lanyard and phone lie still on the desk.\n\nSound: a quiet empty office, faint air conditioning. No speech, no music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "job": "Parked properly",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "Parked properly",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The black car sits square in its bay. Its headlights switch off, then the driver's door opens and a man steps out and walks toward the tent. Rain falls on the car park and the puddles ripple.\n\nSound: rain on tarmac, a car door, footsteps. No speech, no music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "job": "The hug",
+   "options": [
+    {
+     "id": "a",
+     "label": "Locked, small natural motion",
+     "idea": "The hug",
+     "lanes": "Omni animates the frame with the camera locked; dialogue voiced and dubbed later",
+     "veo_prompt": "The camera does not move. One continuous shot. The two men hold the hug, then one pats the other's back twice and they stay holding on. Fine rain falls in the mist; the car door stays open.\n\nSound: light rain, a distant road. No speech, no music.\n\nThanks.",
+     "cut": "",
+     "seconds": 8,
+     "risk": ""
+    }
+   ]
+  }
+ ]
+}

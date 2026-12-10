@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/gesture/video/cg-d152-r-du03start.mp4",
+ "made": "2026-12-07T13:11:39+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Low wide-angle camera, locked off, both men in frame side by side, one continuous shot, in the rainy supermarket car park by the burning barrel and the tents. For the first second they stand dead still, staring down the lens. Then they rap together in unison, hard and aggressive, a UK drill delivery, both attacking the camera with their gloved hands on every stressed word: forearms snap forward and stop dead, heads jutting, feet planted. They rap: The A.I. does the fast part, now the real question is. On A.I. both stab a finger at the lens together. On fast part both forearms snap forward. On real question both lean in and point, heads jutting. Then they rap the same line again, harder, with the same moves. Sound: heavy rain, the fire crackling in the barrel, their voices dry and close, no music.",
+ "parent": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/du03start.jpg",
+ "why": "2:32 both, the drop: raps the line (timing guide, muted)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/du03start.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/mv-gesture",
+  "key": "d152-r",
+  "frame": 0,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-07T13:09:27.842Z"
+ }
+}

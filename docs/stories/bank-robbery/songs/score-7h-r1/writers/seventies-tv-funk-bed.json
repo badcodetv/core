@@ -1,0 +1,13 @@
+{
+  "name": "seventies-tv-funk-bed",
+  "style": "library music, 1970s TV crime underscore, instrumental, 96 BPM, D minor, laid-back background groove, Hammond organ short staccato stabs, clean wah-wah guitar ticking steady sixteenths, bongos, dry round electric bass, mono-ish drums, dry close-mic studio sound, sparse midrange left open for voiceover, looping vamp with small variations, steady even level from start to finish",
+  "exclude": "vocals, singing, choir, brass section, horn stabs, guitar solo, disco strings, drum fills, breakdown, crescendo",
+  "lyrics": "",
+  "model": "v6",
+  "variety": "off",
+  "weirdness": 20,
+  "styleInfluence": 80,
+  "vocalGender": null,
+  "durationSec": 160,
+  "maxMode": true
+}

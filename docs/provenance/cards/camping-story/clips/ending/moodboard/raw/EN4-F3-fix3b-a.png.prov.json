@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN4-F3-fix3b-a.png",
+ "made": "2026-12-04T19:24:36.902Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the first image, give the seated man the face of the seated man in the second image, so they are clearly the same person: same eyes, nose, jaw, stubble and hair. Keep his hand in his hair, his bewildered look toward the shadow on the left, the jacket, blanket, tent, shadow, rain and light from the first image. Compose for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai storyboard r2 note, frame 3; pass 3 alternative: the face from frame 1 (which passed the scan), so frames 1 and 3 are visibly the same man",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN4-F3-fix2-b.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN4-F3-fix2-b.png",
+   "/home/kai/.cache/badcode-camping-ending/refs/EN4-F1-a.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "8ae11be9-39e6-4046-8b7d-4f25c92656b5"
+}

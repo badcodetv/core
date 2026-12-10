@@ -1,0 +1,7 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-09-r3-EN1-E8c-a.mp4": {
+  "model": "gemini-3.5-flash",
+  "pass": true,
+  "fails": []
+ }
+}

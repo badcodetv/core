@@ -1,0 +1,3 @@
+FAIL  BR7-07a-f-b.jpg  (gemini-3.5-flash)
+   ✗ text: Visible brand logo mark on black hoodie. [center crowd] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Recognizable Nike swoosh emblem on hoodie chest. [center-right crowd] → fix: describe it as plain and invented; re-roll

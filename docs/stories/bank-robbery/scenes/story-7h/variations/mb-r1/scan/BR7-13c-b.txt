@@ -1,0 +1,5 @@
+FAIL  BR7-13c-b.jpg  (gemini-3-flash-preview)
+   ✗ text: The banknotes contain markings that read as text and numbers. [shelves and hand] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: The banknotes are recognizable as British Pounds. [shelves and hand] → fix: describe it as plain and invented; re-roll
+   ✗ famous-face: The portrait on the banknotes resembles Queen Elizabeth II. [shelves and hand] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate
+   ✗ missing: The requested drip at the corner of the note is absent. [top-right quarter] → fix: name the missing person or prop early in the prompt; regenerate

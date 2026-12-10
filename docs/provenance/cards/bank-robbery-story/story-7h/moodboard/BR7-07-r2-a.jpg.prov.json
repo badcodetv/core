@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-07-r2-a.jpg",
+ "made": "2026-12-04T18:44:37.285Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Set in the same dusk street as the attached reference image: a run-down English high street of brick terraces and shuttered shops, wet tarmac, an orange sodium streetlamp, the left-wing crowd in drifting red flare smoke on the left and the right-wing crowd in drifting blue flare smoke on the right, a narrow gap between them; a real English town mix of faces, young and old, on both sides; at the far end the street runs on into more brick terraces and shop fronts, the same street as the second reference, seen from the other side. The camera is low inside the blue crowd, 50mm lens, a stranger's padded shoulder soft at the right edge. The person from the attached Character, in his orange hi-vis, is one of many, two rows back, half hidden between other people, seen from behind and to the side, pointing across the gap at the red crowd along with the people around him, all shouting. The front row is other people; he is simply part of it. Blue flare light from inside the crowd, the orange streetlamp above. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r1 s07: Barry just in the crowd; no bank; match 06",
+ "parent": "/home/kai/.cache/br7-refs/BR7-07a-f-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br7-refs/BR7-07a-f-b.jpg",
+   "/home/kai/.cache/br7-refs/BR7-06a-f-a.jpg"
+  ],
+  "character": "Barry"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "d163a498-2205-4fd7-8f88-a67e8d9f6b99"
+}

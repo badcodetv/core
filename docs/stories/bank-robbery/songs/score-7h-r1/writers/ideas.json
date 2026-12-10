@@ -1,0 +1,26 @@
+[
+  {
+    "name": "cool-jazz-vibes-caper",
+    "idea": "A small cool-jazz combo carries the whole film: soft vibraphone lead, upright bass walking quietly, brushed snare and ride, and one cup-muted trumpet that only answers in the gaps. Ask for it with a short, tag-style Styles line (genre, three or four instruments, about 100 BPM, 'sly', 'understated', 'steady dynamics'), with no story words. The vibes stay in the upper register and the bass stays low, so the middle stays open for the narrator. Instrumental, about 160 seconds, one even groove with no solos and no big ending. Exclude vocals, scat, choir, big band shouts, drum fills and crescendos."
+  },
+  {
+    "name": "ticking-analog-pulse",
+    "idea": "A modern electronic heist bed: a dry clock-tick ostinato, a soft analog synth arpeggio and a warm sidechained sub bass, with no melody instrument at all. Write the Styles box as sound design, not genre: name each layer's job ('tick keeps time under narration', 'sub pulse at 110 BPM', 'pads stay quiet and wide'). The mood is cool, patient and a little wry rather than menacing. Instrumental, about 160 seconds, flat level all the way through with only layers dropping in and out. Exclude vocals, vocal chops, EDM drops, risers, trailer hits and distorted leads."
+  },
+  {
+    "name": "pizzicato-chamber-mischief",
+    "idea": "A dry British crime-comedy sound from a chamber group: pizzicato string quartet, staccato bassoon and a low clarinet, with a light tick of woodblock. Ask for it as one plain sentence about the scene ('a deadpan, tiptoeing chamber score for a polite bank job that turns out to be a con'), followed by a few tags. Keep the strings plucked and sparse so they sit around the voice, never under it with sustained bowed lines. Instrumental, about 160 seconds, mezzo-piano throughout, with no swells and no big cadence. Exclude vocals, choir, full orchestra, epic, cinematic percussion and legato string swells."
+  },
+  {
+    "name": "seventies-tv-funk-bed",
+    "idea": "A low-key 1970s TV-crime library groove: Hammond organ with short stabs, a clean wah guitar ticking in sixteenths, bongos and a dry, round electric bass. Ask for it as a production spec: 'library music, 96 BPM, D minor, dry close mic, mono-ish drums, laid-back, background underscore', plus the instruments. The groove loops with small variations, like music made to sit under a voiceover, and leaves the centre clear. Instrumental, about 160 seconds, constant level, no breakdowns and no horn-section climax. Exclude vocals, brass section hits, guitar solos, disco strings and drum fills."
+  },
+  {
+    "name": "dusty-lofi-sampler",
+    "idea": "Keep the lo-fi colour the current stand-in cues already have, but as ONE continuous piece: dusty boom-bap drums, a detuned Rhodes playing two jazzy chords, a soft upright bass sample, tape hiss and vinyl crackle. Write the Styles box as a mix and texture brief: 'lo-fi hip hop instrumental, 82 BPM, heavily low-passed keys, compressed, even level, warm and muffled'. The muffled top end and thin mids leave plenty of room for dialogue, and heavy compression keeps the loudness range tight. Instrumental, about 160 seconds, no intro build and no outro fade-in. Exclude vocals, vocal samples, spoken word, rap, bright synths and drops."
+  },
+  {
+    "name": "low-brass-deadpan-march",
+    "idea": "A deadpan, slightly absurd low-brass march for a robbery that's really a property scam: a tuba playing an oom-pah line, a muted trombone, bass clarinet, and soft snare with brushes. Ask for it as a short story arc in plain words ('starts sneaky, stays sneaky, ends with a dry shrug'), plus 'quiet, low register, steady march tempo 104 BPM'. Everything stays below the voice in pitch and level, like a band playing two rooms away. Instrumental, about 160 seconds, no fanfare and no loud final chord. Exclude vocals, trumpets, fanfare, marching band crowd, cymbal crashes and crescendo."
+  }
+]

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/video/br7-25-BR7-15b-a.mp4",
+ "made": "2026-12-04T21:04:27+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. The man in the pink helmet gives the ring of keys one small shake beside his helmet. The other three stand still. One continuous shot. The camera does not move.",
+ "parent": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-15b-a.jpg",
+ "why": "Keys",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-15b-a.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/bank-robbery/scenes/story-7h",
+  "key": "25",
+  "frame": 25,
+  "option": "25A"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T21:02:37.534Z"
+ }
+}

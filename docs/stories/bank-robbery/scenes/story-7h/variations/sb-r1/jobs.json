@@ -1,0 +1,59 @@
+[
+ {
+  "kind": "edit",
+  "key": "BR7-17-fredo10",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-16a-f-b.jpg",
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-17-fredo10.jpg",
+  "why": "7h storyboard: Fredo jar at 10p, the plant (replaces 7g's talking shot, which had a different caf\u00e9 and real branding)",
+  "prompt": "Keep the framing of the first attached image exactly: late afternoon in the same caf\u00e9 as the attached references: a mustard-yellow formica counter with a chrome edge, pale teal wall tiles, a steel tea urn, a kitchen hatch with an orange heat lamp, red and brown sauce bottles. Low on the counter behind the till, 50mm lens, the chrome corner of the till soft at the left edge. A squat glass jar of small chocolate bars in plain unprinted gold foil, an old handwritten card sticker on its front, blank. The big hand of the person from the attached Character, orange hi-vis cuff at the wrist, is already in the jar, lifting one bar out; a ten pence coin sits in the white saucer beside it. Warm afternoon window light from behind, the orange heat lamp raking from the right. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+  "character": "Barry"
+ },
+ {
+  "kind": "edit",
+  "key": "BR7-18-bank",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg",
+   "/home/kai/.cache/br7-refs/BR7-05-r2-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-18-bank.jpg",
+  "why": "7h storyboard: Out of the caf\u00e9 window to the bank: 'Neither of them is looking at the bank' (replaces 7g's, a different caf\u00e9)",
+  "prompt": "Inside the same caf\u00e9 as the attached references: a mustard-yellow formica counter with a chrome edge, pale teal wall tiles, a steel tea urn, a kitchen hatch with an orange heat lamp, red and brown sauce bottles, late afternoon going orange. The camera sits low on the counter by a red sauce bottle soft in the left foreground, 35mm lens, looking out through the big steamed-up front window. Across the wet street, filling the window, a grey stone Victorian bank with tall columns, a wide flight of front steps and warm lit windows; two workmen are setting up metal crowd barriers along its steps. Inside, the yellow counter runs along the bottom of frame, a half-drunk mug left on it. Blue-grey street light through the glass, the orange heat lamp warming the counter. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ },
+ {
+  "kind": "edit",
+  "key": "BR7-19-urn",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg",
+   "/home/kai/.cache/br7-refs/BR7-02-r2-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-19-urn.jpg",
+  "why": "7h storyboard: Caf\u00e9 cutaway under the row: the urn",
+  "prompt": "Inside the same caf\u00e9 as the attached references: a mustard-yellow formica counter with a chrome edge, pale teal wall tiles, a steel tea urn, a kitchen hatch with an orange heat lamp, red and brown sauce bottles, late afternoon. Close on the steel tea urn on the yellow counter, 50mm lens from counter height, a stack of white mugs soft in the left foreground. Steam is just starting to curl from its lid; a white mug sits under the tap, half full. Behind it the teal tiles and the edge of the kitchen hatch with its orange heat lamp glowing. Pale window light from the right. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ },
+ {
+  "kind": "edit",
+  "key": "BR7-20-tables",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg",
+   "/home/kai/.cache/br7-refs/BR7-05-r2-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-20-tables.jpg",
+  "why": "7h storyboard: Caf\u00e9 cutaway under the row: the empty tables",
+  "prompt": "Inside the same caf\u00e9 as the attached references: a mustard-yellow formica counter with a chrome edge, pale teal wall tiles, a steel tea urn, a kitchen hatch with an orange heat lamp, red and brown sauce bottles, late afternoon. The camera is low at the end of an empty formica table, 35mm lens, a brown sauce bottle soft in the near foreground. Down the room, three more empty tables with chrome chairs, a sugar pourer and a half-finished mug on each; at the far end the yellow counter and the teal tiles; the steamed-up front window with the grey street beyond. Steam drifts in the heat-lamp glow from the hatch. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ }
+]

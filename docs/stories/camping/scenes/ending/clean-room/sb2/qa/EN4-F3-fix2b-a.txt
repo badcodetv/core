@@ -1,0 +1,2 @@
+FAIL  EN4-F3-fix2b-a.png  (gemini-3.5-flash)
+   ✗ famous-face: Face bears a clear resemblance to actor Ewan McGregor. [Center frame] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate

@@ -1,0 +1,2 @@
+FAIL  BR7-10c-b.jpg  (gemini-3.5-flash)
+   ✗ missing: Mirrored visor down is missing on right figure (face visible); holdall bases are suspended off floor. [Center and bottom right] → fix: name the missing person or prop early in the prompt; regenerate

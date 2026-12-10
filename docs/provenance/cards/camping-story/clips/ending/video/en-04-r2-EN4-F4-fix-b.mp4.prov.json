@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-04-r2-EN4-F4-fix-b.mp4",
+ "made": "2026-12-04T22:00:04+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The hooded man in the foreground, his back to us, says: \"Hang on, what year do you think it is?\" The man in the tent looks at him and answers, condescending: \"Twenty twenty-six, of course.\" Rain falls on the wet tarmac and the far lamp posts glow.\n\nSound: two men's voices, rain. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN4-F4-fix-b.jpg",
+ "why": "Lip-sync rule (docs/rules/voices.md): a dubbed talking clip carries the exact line; r1 said only 'a few words'",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN4-F4-fix-b.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/ending",
+  "key": "04-r2",
+  "frame": 4,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T21:57:29.941Z"
+ }
+}

@@ -79,5 +79,35 @@
   "url": "http://localhost:8765/p/camping/ending/storyboard/",
   "what": "storyboard r2: Kai's 13 notes answered, 20 frames",
   "rebuild": "python3 scripts/scene/build-storyboard.py docs/stories/camping/scenes/ending <out.html>"
+ },
+ {
+  "at": "2026-12-04T19:26:15+00:00",
+  "stage": "storyboard",
+  "round": 2,
+  "what": "Kai's 4 notes on frames 1-4 answered; frames 5-20 approved",
+  "decided": [
+   "Kai 2026-12-04: 'I think we should cut this, like this all looks great.'",
+   "Frames 1-4 fixed (EN4-F1-a, EN4-F2-b, EN4-F3-fix2-b, EN4-F4-fix-b); takes chosen by Claude for 6, 10, 12, 15"
+  ],
+  "feedback": "feedback/storyboard-r2",
+  "feedback_docs": 4
+ },
+ {
+  "at": "2026-12-04T19:48:13+00:00",
+  "stage": "clips",
+  "round": 1,
+  "what": "16 clips started on the pool (Omni 1.2 Flash, 8 s, camera locked), one motion per frame",
+  "decided": [
+   "Kai 2026-12-04: 'let's go to the fastest please, yeah I'd say go for it'"
+  ]
+ },
+ {
+  "at": "2026-12-04T20:11:28+00:00",
+  "stage": "clips",
+  "round": 1,
+  "what": "16 clips made and checked, 06 re-made as 06-r2; 14 trimmed to 0-5 s",
+  "decided": [
+   "Clips in D:\\badcode-videos\\camping-story\\clips\\ending\\video"
+  ]
  }
 ]

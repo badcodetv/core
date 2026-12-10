@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/sfx/coin-saucer.mp3",
+ "made": "2026-12-04T22:32:17+00:00",
+ "by": "claude",
+ "kind": "sfx",
+ "engine": "freesound",
+ "tool": "scripts/bank-robbery/sfx-7h.py",
+ "why": "Bank Robbery 7h: coin-saucer. CC0, https://freesound.org/people/tec_studio/sounds/362759/ by tec_studio"
+}

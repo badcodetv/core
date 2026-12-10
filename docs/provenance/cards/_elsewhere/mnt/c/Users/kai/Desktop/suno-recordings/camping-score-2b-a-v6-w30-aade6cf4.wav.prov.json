@@ -1,0 +1,17 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/c/Users/kai/Desktop/suno-recordings/camping-score-2b-a-v6-w30-aade6cf4.wav",
+ "made": "2026-12-04T22:34:06.654Z",
+ "by": "claude",
+ "kind": "music",
+ "engine": "suno",
+ "tool": "scripts/suno/suno.mts record",
+ "source_id": "aade6cf4-3149-4e4f-bc53-9df5657dbe61",
+ "inputs": {
+  "title": "camping-score-2b-A-v6-w30",
+  "song": "https://suno.com/song/aade6cf4-3149-4e4f-bc53-9df5657dbe61"
+ },
+ "settings": {
+  "durationSec": 139
+ }
+}

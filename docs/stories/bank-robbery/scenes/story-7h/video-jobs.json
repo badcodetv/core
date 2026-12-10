@@ -1,0 +1,271 @@
+{
+ "anim_picks": {
+  "1": "1A",
+  "2": "2A",
+  "3": "3A",
+  "4": "4A",
+  "5": "5A",
+  "6": "6A",
+  "7": "7A",
+  "8": "8A",
+  "9": "9A",
+  "10": "10A",
+  "11": "11A",
+  "12": "12A",
+  "13": "13A",
+  "14": "14A",
+  "15": "15A",
+  "16": "16A",
+  "17": "17A",
+  "18": "18A",
+  "19": "19B",
+  "20": "20A",
+  "21": "21A",
+  "22": "22A",
+  "23": "23A",
+  "25": "25A",
+  "26": "26A",
+  "27": "27A"
+ },
+ "still_picks": {
+  "8": "BR7-19-urn-a",
+  "10": "BR7-21-freddo10-a",
+  "11": "BR7-18-bank-a",
+  "12": "BR7-23-street-a",
+  "20": "BR7-12a-b",
+  "26": "BR7-22-freddo20-a"
+ },
+ "skip": [
+  9,
+  24,
+  28,
+  29,
+  30
+ ],
+ "extra": [
+  {
+   "key": "01-t2",
+   "n": 1,
+   "still": "BR7-01a-b",
+   "motion": "The camera does not move. The bare bulb swings slowly on its cord, its amber light sliding back and forth across the chalk plan and the brick. The pink glove lets go of the cord and leaves frame. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "02-t2",
+   "n": 2,
+   "still": "BRH1-b-f-a",
+   "motion": "The camera does not move. The man in the pink helmet taps his crowbar twice on the table. The three other helmets turn towards him and hold still. The bulb sways a little. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "03-t2",
+   "n": 3,
+   "still": "BRH2-a-f-a",
+   "motion": "The camera does not move. The man in the red helmet and the man in the blue helmet both turn their heads away from each other at the same moment, slowly, and hold. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "04-t2",
+   "n": 4,
+   "still": "BRH3-a",
+   "motion": "The camera does not move. The man in the check helmet lifts the two newspapers a little higher, one in each hand, and holds them still. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "05-t2",
+   "n": 5,
+   "still": "BR7-02-r2-a",
+   "motion": "The camera does not move. The corner of a newspaper settles flat. The man's hand smooths the blue paper once; the woman's hand presses the spatula flat on the red one. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "06-t2",
+   "n": 6,
+   "still": "BR7-03a-a",
+   "motion": "The camera does not move. The woman fills a white mug from the tea urn, steam rising round her. The man on the stool, back to us, lifts his mug and drinks. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "07-t2",
+   "n": 7,
+   "still": "BR7-04-r2-a",
+   "motion": "The camera does not move. The man's finger taps the letter twice. The woman's hand sets the plate of beans down and leaves frame. Steam rises off the beans. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "08-t2",
+   "n": 8,
+   "still": "BR7-19-urn-a",
+   "motion": "The camera does not move. Steam climbs slowly from the tea urn and the mug under the tap fills with tea. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "10-t2",
+   "n": 10,
+   "still": "BR7-21-freddo10-a",
+   "motion": "The camera does not move. The man's hand lifts one small chocolate bar out of the glass jar and leaves frame. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "11-t2",
+   "n": 11,
+   "still": "BR7-18-bank-a",
+   "motion": "The camera does not move. Across the road two workmen set a metal crowd barrier down along the bank's steps. Condensation runs slowly down the window. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "12-t2",
+   "n": 12,
+   "still": "BR7-23-street-a",
+   "motion": "The camera does not move. Red and blue smoke roll slowly across the street. Both crowds surge half a step forward and fists go up. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "13-t2",
+   "n": 13,
+   "still": "BR7-06-r2-b",
+   "motion": "The camera does not move. The crowd pumps their fists twice together, shouting across the gap. Red smoke rolls through them. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "14-t2",
+   "n": 14,
+   "still": "BR7-07-r2-b",
+   "motion": "The camera does not move. The crowd jabs their pointing arms across the gap twice together, shouting. Blue smoke rolls through them. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "15-t2",
+   "n": 15,
+   "still": "BR7-08-r2-a",
+   "motion": "The camera does not move. The man catches his breath and gives one small nod across the gap, mouth closed. Blue smoke drifts. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "16-t2",
+   "n": 16,
+   "still": "BR7-09-r2-a",
+   "motion": "The camera does not move. The woman rolls her eyes up, then gives one small reluctant nod across the gap, mouth closed. Red smoke drifts. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "17-t2",
+   "n": 17,
+   "still": "BRH5-v-b",
+   "motion": "The camera does not move. The man in the pink helmet leans on the crowbar and the steel door jolts open an inch. The policeman at the far end keeps his back to the alley. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "17-t3",
+   "n": 17,
+   "still": "BRH5-v-b",
+   "motion": "The camera does not move. The man in the pink helmet leans on the crowbar and the steel door jolts open an inch. The policeman at the far end keeps his back to the alley. One continuous shot. The camera does not move.",
+   "why": "take 3: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "18-t2",
+   "n": 18,
+   "still": "BR7-10a-a",
+   "motion": "The camera does not move. Both men sweep their torch beams slowly along the bare steel shelves, then turn their helmets to look at each other, and hold. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "18-t3",
+   "n": 18,
+   "still": "BR7-10a-a",
+   "motion": "The camera does not move. Both men sweep their torch beams slowly along the bare steel shelves, then turn their helmets to look at each other, and hold. One continuous shot. The camera does not move.",
+   "why": "take 3: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "19-t2",
+   "n": 19,
+   "still": "BR7-11a-b",
+   "motion": "The camera does not move. The pink glove pats the bundle of notes square twice and lifts away. The torchlight holds on the bundle. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "19-t3",
+   "n": 19,
+   "still": "BR7-11a-b",
+   "motion": "The camera does not move. The pink glove pats the bundle of notes square twice and lifts away. The torchlight holds on the bundle. One continuous shot. The camera does not move.",
+   "why": "take 3: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "20-t2",
+   "n": 20,
+   "still": "BR7-12a-b",
+   "motion": "The camera does not move. The last bundle of notes is pushed into the last gap on the top shelf, and both men step back to look. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "20-t3",
+   "n": 20,
+   "still": "BR7-12a-b",
+   "motion": "The camera does not move. The last bundle of notes is pushed into the last gap on the top shelf, and both men step back to look. One continuous shot. The camera does not move.",
+   "why": "take 3: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "21-t2",
+   "n": 21,
+   "still": "BR7-13c-b",
+   "motion": "The camera does not move. The man tilts the bundle of notes in his torch beam; the drop of ink at its corner swells and falls out of frame. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "21-t3",
+   "n": 21,
+   "still": "BR7-13c-b",
+   "motion": "The camera does not move. The man tilts the bundle of notes in his torch beam; the drop of ink at its corner swells and falls out of frame. One continuous shot. The camera does not move.",
+   "why": "take 3: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "22-t2",
+   "n": 22,
+   "still": "BR7-14a-b",
+   "motion": "The camera does not move. The pink-gloved hand writes slowly across the slip from left to right with the biro. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "22-t3",
+   "n": 22,
+   "still": "BR7-14a-b",
+   "motion": "The camera does not move. The pink-gloved hand writes slowly across the slip from left to right with the biro. One continuous shot. The camera does not move.",
+   "why": "take 3: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "23-t2",
+   "n": 23,
+   "still": "BRH10-a",
+   "motion": "The camera does not move. The two men walk forward out of the alley past the policeman, who gives a small nod. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "23-t3",
+   "n": 23,
+   "still": "BRH10-a",
+   "motion": "The camera does not move. The two men walk forward out of the alley past the policeman, who gives a small nod. One continuous shot. The camera does not move.",
+   "why": "take 3: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "25-t2",
+   "n": 25,
+   "still": "BR7-15b-a",
+   "motion": "The camera does not move. The man in the pink helmet gives the ring of keys one small shake beside his helmet. The other three stand still. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "26-t2",
+   "n": 26,
+   "still": "BR7-22-freddo20-a",
+   "motion": "The camera does not move. The man's hand hovers over the jar, then sets a second coin down in the saucer beside the first. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  },
+  {
+   "key": "27-t2",
+   "n": 27,
+   "still": "BR7-05-r2-a",
+   "motion": "The camera does not move. The woman turns a page of her newspaper, then the man turns a page of his. Neither looks up. One continuous shot. The camera does not move.",
+   "why": "take 2: the 7h bar (3 takes on the heist, 2 elsewhere)"
+  }
+ ]
+}

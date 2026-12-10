@@ -1,0 +1,18 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/music/br7h-score-dusty-lofi-sampler-v6-w20-b632fb11.wav",
+ "made": "2026-12-04T23:12:44+00:00",
+ "by": "claude",
+ "kind": "music",
+ "engine": "suno",
+ "tool": "scripts/suno/suno.mts record",
+ "source_id": "b632fb11-243c-40d1-bc9c-e3f0887b0908",
+ "inputs": {
+  "title": "br7h-score-dusty-lofi-sampler-v6-w20",
+  "song": "https://suno.com/song/b632fb11-243c-40d1-bc9c-e3f0887b0908"
+ },
+ "settings": {
+  "durationSec": 154,
+  "sheet": "docs/stories/bank-robbery/songs/score-7h-r1/round.json"
+ }
+}

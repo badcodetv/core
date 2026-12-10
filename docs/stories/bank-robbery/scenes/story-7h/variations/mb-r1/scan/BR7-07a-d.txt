@@ -1,0 +1,5 @@
+FAIL  BR7-07a-d.jpg  (gemini-3.5-flash)
+   ✗ text: Visible exit sign symbol and text layout on newspaper. [top-right background and bottom foreground] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ missing: Requested high street, flares, crowd, and Victorian bank are entirely absent. [whole frame] → fix: name the missing person or prop early in the prompt; regenerate
+   ✗ count: Shows two seated men instead of a crowd scene. [whole frame] → fix: state the count and name each one; regenerate
+   ✗ expression: Calm indoors demeanor contradicts the requested outdoor confrontation. [right quarter] → fix: name the expression and the reason for it; regenerate

@@ -1,0 +1,7 @@
+FAIL  BR7-07a-a.jpg  (gemini-3.5-flash)
+   ✗ text: Emergency exit sign text is visible in background. [top-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ famous-face: Subject strongly resembles actor Giancarlo Esposito. [top-right quarter] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate
+   ✗ missing: Prompt elements like street, crowd, smoke flares, and bank are missing. [whole frame] → fix: name the missing person or prop early in the prompt; regenerate
+   ✗ count: Only two people shown instead of a crowd. [whole frame] → fix: state the count and name each one; regenerate
+   ✗ recognisable: Image depicts an indoor bar chat rather than the requested outdoor street confrontation. [whole frame] → fix: describe its defining features plainly; regenerate
+   ✗ environment: Indoor brick bar setting differs completely from prompt's outdoor high street. [whole frame] → fix: describe the dirt or cleanliness explicitly; regenerate

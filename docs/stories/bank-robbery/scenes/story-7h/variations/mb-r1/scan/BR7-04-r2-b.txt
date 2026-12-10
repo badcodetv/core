@@ -1,0 +1,2 @@
+FAIL  BR7-04-r2-b.jpg  (gemini-3.5-flash)
+   ✗ text: A metal badge with visible lettering is present on the machine. [bottom-right corner] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

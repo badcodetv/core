@@ -9,6 +9,7 @@
   is **"Best one"** ([024b82e8](https://suno.com/song/024b82e8-378c-47bd-bf73-bb5eafea2ed5)): *"I loved the
   style/genre/beat/everything about it other than the voice."*
 - **Film music:** LOCKED for now — six HoliznaCC0 lo-fi tunes (CC0) since cut 9; the Suno score is parked.
+- **Cut 7h's score (2026-12-04):** LOCKED for 7h — Suno [b632fb11](https://suno.com/song/b632fb11-243c-40d1-bc9c-e3f0887b0908) (`br7h-score-dusty-lofi-sampler-v6-w20`, 2:34), one slow lo-fi instrumental under the whole film, played straight. Chosen by Claude at Kai's ask ("could you please choose the Suno track and sound effects") from round [`songs/score-7h-r1/`](./songs/score-7h-r1/) (12 takes; its boxes and settings are in `round.json`, prompt `dusty-lofi-sampler`). Measured: -15.6 LUFS, loudness range 6.1 LU, centroid 510 Hz (sits under speech). Runner-up: the cool-jazz take 97f5abab (muted trumpet; needs ducking).
 - **Narrator:** LOCKED for now — AI Studio `Sadaltager`, the Walthamstow deadpan note (cut 9 on, and the
   short). Open: the 15 Oct 2026 call moved the film to **several narrator voices**; how many and which is
   not decided.

@@ -1,0 +1,2 @@
+FAIL  BR7-05a-b.jpg  (gemini-3.5-flash)
+   ✗ text: Legible word 'MENU' written on background wall board. [top-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

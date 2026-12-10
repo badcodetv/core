@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/sfx/megaphone.mp3",
+ "made": "2026-12-04T22:39:05+00:00",
+ "by": "claude",
+ "kind": "sfx",
+ "engine": "freesound",
+ "tool": "scripts/bank-robbery/sfx-7h.py",
+ "why": "Bank Robbery 7h: megaphone. CC0, https://freesound.org/people/kyles/sounds/451445/"
+}

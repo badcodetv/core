@@ -1,0 +1,36 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-03-r2-EN4-F3-fix2-b.mp4": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "static",
+    "fail": true,
+    "evidence": "Character facial movement is almost entirely frozen.",
+    "where": "center frame",
+    "fix": "give the subject one clear action; re-roll"
+   },
+   {
+    "id": "ai-look",
+    "fail": true,
+    "evidence": "Synthetic rendering with motionless speaking face.",
+    "where": "center frame",
+    "fix": "follow the story's look; simpler action; re-roll"
+   },
+   {
+    "id": "lip-sync",
+    "fail": true,
+    "evidence": "Audio speaks dialogue while mouth remains motionless.",
+    "where": "man's mouth",
+    "fix": "lip-sync-dub skill: re-time the voice; cut away if it can't match"
+   },
+   {
+    "id": "lips",
+    "fail": true,
+    "evidence": "Lips do not shape the spoken words.",
+    "where": "man's mouth",
+    "fix": "face the camera more; re-roll the talking clip"
+   }
+  ]
+ }
+}

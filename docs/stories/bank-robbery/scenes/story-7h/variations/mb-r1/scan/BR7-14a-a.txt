@@ -1,0 +1,2 @@
+FAIL  BR7-14a-a.jpg  (gemini-3.5-flash)
+   ✗ text: Readable printed text reading 'GRAND TOTAL' on the notepad. [bottom center] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

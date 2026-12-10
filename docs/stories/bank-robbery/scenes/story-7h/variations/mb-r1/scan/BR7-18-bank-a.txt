@@ -1,0 +1,1 @@
+PASS  BR7-18-bank-a.jpg  (gemini-3.5-flash)

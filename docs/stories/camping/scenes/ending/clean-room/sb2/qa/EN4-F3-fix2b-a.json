@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN4-F3-fix2b-a.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "famous-face",
+    "fail": true,
+    "evidence": "Face bears a clear resemblance to actor Ewan McGregor.",
+    "where": "Center frame",
+    "fix": "make a big portrait of the character first and attach it; never name the real person; regenerate"
+   }
+  ]
+ }
+}

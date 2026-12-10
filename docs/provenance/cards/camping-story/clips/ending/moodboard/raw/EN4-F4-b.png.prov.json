@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN4-F4-b.png",
+ "made": "2026-12-04T19:15:48.832Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the first image's composition, both men, their poses, the tent and the light exactly as they are. Change only the background around the tent: it is the same place as the second image, an open supermarket car park at night, flat wet tarmac reflecting the rain, the dark open sky above, the tent pitched on bare ground. Use the second image for the ground, the rain and the darkness. Compose for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai storyboard r2 note, frame 4: 'great composition, it's just the background, we should use the first image as reference... this looks like it's in, we've grown a bush.'",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN3-F4-a.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN3-F4-a.png",
+   "/home/kai/.cache/badcode-camping-ending/refs/EN3-F1-b.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "6e96945f-7c68-406b-b79a-ec580fcf7952"
+}

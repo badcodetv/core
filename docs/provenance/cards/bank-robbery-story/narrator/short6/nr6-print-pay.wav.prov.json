@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/narrator/short6/nr6-print-pay.wav",
+ "made": "2026-12-04T21:54:07+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "unknown",
+ "tool": "unknown (cut 7g era, before recipe cards)",
+ "why": "carried over from Bank Robbery cut 7g into cut 7h"
+}

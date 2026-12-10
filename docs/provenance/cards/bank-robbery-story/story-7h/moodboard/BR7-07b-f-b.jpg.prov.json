@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-07b-f-b.jpg",
+ "made": "2026-12-04T16:53:46.406Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Evening protest in a tired English market town, the camera raised just above and behind the left shoulder of the person from the attached Character, 85mm lens flattening the depth. We see the back of their head and their shoulders, head turned fully away. Their left arm is thrust forward, rigid, halfway into a hard point across the narrow gap. An old sodium street lamp overhead pours amber light onto their head and shoulders and drops a short dark shadow at their feet. Navy-blue flare smoke curls around them. Across the gap, a packed crowd in quilted coats and woolly hats is soaked in glowing crimson smoke from flares held low among them, faces turned sideways or lost in haze. The pale columns of a Victorian bank show faintly through the red. The blank white back of a placard crosses the right edge, out of focus. The crowds are a real English town mix: white, Black and South Asian faces, young and old, men and women, the same mix on both sides. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA pass 2: crowd-diversity fails; 07a also came back as an unrelated old image",
+ "inputs": {
+  "character": "Barry"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "22448bbc-1c6d-439f-bd68-9c82f15ee6d2"
+}

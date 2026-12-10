@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-04a-f-a.jpg",
+ "made": "2026-12-04T16:50:03.753Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Late afternoon inside a worn English greasy-spoon café. The camera rests low on the mustard-yellow Formica counter beside the till, 50mm lens, a glass sugar pourer blurred at the left edge. Centre frame, an opened letter lies flat, printed only with blank lines and an empty letterhead box; the rim of a brown-glazed mug of tea pins one corner. A big, rough, plaster-dusted builder's hand enters from the right, a orange hi-vis cuff at the wrist, its thick forefinger lifted a centimetre above the page, mid-tap. From the left, a woman's bare forearm lowers a white plate of glossy orange beans on toast, almost touching down. An amber heat lamp in the kitchen hatch behind glows on the knuckles and the rising steam; pale turquoise daylight through the steamed front window comes from the left, so the hands throw long shadows rightward across the letter. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA pass 2: Barry's hi-vis is orange (his Character), was yellow",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "357c057f-ab0a-4bc3-86dd-db8bdd0079af"
+}

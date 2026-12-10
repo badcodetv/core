@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/video/br7-12-BR7-23-street-a.mp4",
+ "made": "2026-12-04T20:30:34+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. Red and blue smoke roll slowly across the street. Both crowds surge half a step forward and fists go up. One continuous shot. The camera does not move.",
+ "parent": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-23-street-a.jpg",
+ "why": "Smoke and surge",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-23-street-a.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/bank-robbery/scenes/story-7h",
+  "key": "12",
+  "frame": 12,
+  "option": "12A"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T20:08:02.014Z"
+ }
+}

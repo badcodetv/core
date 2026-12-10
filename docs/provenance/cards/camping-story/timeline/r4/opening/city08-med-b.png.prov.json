@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r4/opening/city08-med-b.png",
+ "made": "2026-12-04T18:39:37.535Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "A documentary press photograph on 35mm film — fine natural grain, muted cool-neutral colour, flat overcast daylight the only light source, even and shadowless, the sky pale grey and slightly overexposed.\n\nSubject: the City of London as it stood in 2008, seen from high in an office tower three miles to the east, looking west up the river through a long telephoto lens that compresses the distance, so the City's few towers stack up close behind the riverside.\n\nEnvironment: just above the centre of the frame, a rounded glass tower shaped like a bullet, about forty storeys, its skin a diagonal diamond lattice of blue-grey glass. Directly behind it and slightly to its right rises a taller dark office tower, a plain shaft of dark grey vertical ribbing with a flat top, the tallest thing in the frame. A little way to their left stands a mid-height dark glass tower with a curved face, and far off on the horizon, left of the bullet tower, the thin cylindrical shaft of a communications tower with dishes near its top. Around and in front of them the City is low and dense: pale stone and concrete office blocks of eight to fifteen storeys, flat roofs with plant, a few church spires, two construction cranes. Several 1960s concrete housing towers stand in the middle distance between the river and the City. In the lower third the grey-brown river bends across the frame from the bottom left, lined with converted brick warehouses and blocks of riverside flats; low tide shows a strip of muddy foreshore and old timber piers, and one barge sits on the water.\n\nCamera: long lens, about 200mm equivalent, high up and level, looking slightly down, the horizon in the upper third. Deep focus, haze softening the far skyline into flat grey layers.\n\nDetails: ordinary and unstyled, weathered stone and concrete, fine natural grain. Keep every sign and rooftop marking free of readable lettering.\n\nCompose for a 16:9 frame.\n\nThanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r3 note 0:04 + pick 2026-12-04: the 2008 view from Canary Wharf, zoomed in more on the Gherkin and the rest of the City, less wide",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "ee6e0f3c-841a-42e0-845a-7bcbedb2bab1"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "low-brass-deadpan-march",
+  "style": "instrumental deadpan low-brass march, dry and slightly absurd, film underscore for a sly caper. Tuba walks a plodding oom-pah bass, muted trombone mumbles the tune, bass clarinet creeps alongside, soft snare played with brushes. Quiet, low register, steady march tempo 104 BPM, same gentle volume throughout. Story in plain words: starts sneaky, stays sneaky, ends with a dry shrug on one soft low note. Distant and roomy, like a small band playing two rooms away, sitting under a spoken narrator",
+  "exclude": "vocals, trumpets, fanfare, marching band crowd, cymbal crashes, crescendo",
+  "lyrics": "",
+  "model": "v6",
+  "variety": "off",
+  "weirdness": 35,
+  "styleInfluence": 75,
+  "vocalGender": null,
+  "durationSec": 160,
+  "maxMode": false
+}

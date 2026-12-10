@@ -1,0 +1,3 @@
+FAIL  BR7-05a-a.jpg  (gemini-3.5-flash)
+   ✗ text: Readable text 'CAFÈ BREAKFAST' on glass and 'BANK' in background. [top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ missing: Prompt specified blank newspapers, but printed text/images are present. [zoomed quarters] → fix: name the missing person or prop early in the prompt; regenerate

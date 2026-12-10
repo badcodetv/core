@@ -1,0 +1,2 @@
+FAIL  BR7-15a-a.jpg  (gemini-3.5-flash)
+   ✗ text: Readable text 'LITTER BIN' on bin and text on left shopfront. [left bin and background storefront] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

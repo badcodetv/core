@@ -274,7 +274,7 @@
    "q": "Does anything jump position between frames, appear from nowhere or vanish?",
    "fail_if": "any teleport or pop",
    "fix": "keep objects still or out of frame; cut on a reaction",
-   "source": "generic + 'the horse teleported', 'when he spins around he kind of teleports', 'cars pop in and out of frame'"
+   "source": "generic + 'the horse teleported', 'when he spins around he kind of teleports', 'cars pop in and out of frame'; Jack, 2026-12-07 (Karen r26): '3:53 phone appears' (in a hand at a bar), '5:04 car disappears' (out of a car window)"
   },
   {
    "id": "ground-contact",
@@ -313,10 +313,10 @@
   },
   {
    "id": "clones",
-   "q": "Does the same person appear twice, or do extras look like clones?",
+   "q": "Does the same person appear twice, or do extras look like clones? Look hardest at people in matching roles (suited agents, generals round a table, office workers crossing a plaza): two of them sharing one face, hair and build is a fail.",
    "fail_if": "any duplicate",
    "fix": "describe each person; re-roll",
-   "source": "'two maddies actually appear'"
+   "source": "'two maddies actually appear'; Jack, 2026-12-07 (Karen r26): '1:38 duplicate people' (City Hall walkers), '4:49' (the two agents), '5:24' (the twin generals)"
   },
   {
    "id": "pass-through",

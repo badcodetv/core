@@ -1,0 +1,3 @@
+FAIL  BR7-22-freddo20-b.jpg  (gemini-3.5-flash)
+   ✗ text: Readable text 'Freddo' and 'Dairy' on wrappers. [center jar] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Features recognisable Cadbury Freddo branding. [jar contents] → fix: describe it as plain and invented; re-roll

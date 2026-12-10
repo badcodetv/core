@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/sfx/pull-cord.mp3",
+ "made": "2026-12-04T22:30:46+00:00",
+ "by": "claude",
+ "kind": "sfx",
+ "engine": "freesound",
+ "tool": "scripts/bank-robbery/sfx-7h.py",
+ "why": "Bank Robbery 7h: pull-cord. CC0, https://freesound.org/people/Chilsville/sounds/591569/ by Chilsville"
+}

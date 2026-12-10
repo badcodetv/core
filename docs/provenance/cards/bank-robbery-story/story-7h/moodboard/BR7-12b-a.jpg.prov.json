@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-12b-a.jpg",
+ "made": "2026-12-04T16:23:00.822Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "The camera is wedged high in the corner above the open round steel vault door, looking down into the strongroom through a 21mm lens, a rusty caged emergency lamp soft and out of focus at the right edge. The strip lights are dark; the caged lamp floods the room deep red, and a hard blue-white torch beam held in a pink leather glove cuts across brushed steel shelves that climb floor to ceiling, crammed almost full with banded bundles of banknotes in blank paper bands. The torch holder wears a black suit, long black overcoat and scuffed matt pink full-face motorcycle helmet, dark mirrored visor down. Beside him a man in a black suit, white shirt and thin black tie, helmet and gloves in small black-and-white check, has a final bundle half pushed into the last space at shoulder height. Empty holdalls lie folded flat on the floor, shadows thrown long toward the back wall. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 12 shelves full (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "6c14b177-5ec3-4f2f-8ef6-8ad35ab02d6e"
+}

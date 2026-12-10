@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/cut/r1/segs/023.mp4",
+ "made": "2026-12-04T21:54:17+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "ffmpeg",
+ "tool": "scripts/bank-robbery/cut-7h.py",
+ "why": "the ONE SUCCESSFUL BANK ROBBERY LATER card"
+}

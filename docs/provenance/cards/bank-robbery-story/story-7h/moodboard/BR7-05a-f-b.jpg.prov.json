@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-05a-f-b.jpg",
+ "made": "2026-12-04T16:50:19.545Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Dusk, seen from the pavement outside an English greasy-spoon café, the camera at hip height close to the steamed-up front window, 50mm lens. Through a clear patch in the condensation, small in frame: a bald builder of about fifty in an orange hi-vis jacket sits on a stool at the counter, and behind it a woman in her late fifties with ash-blonde hair in a claw clip and a faded navy tabard apron; both look down at their own blank newspapers, mouths closed, not at each other. She is halfway through turning a page. A fluorescent tube overhead throws greenish-white light and drops their shadows onto the formica counter beside a steel tea urn; red flare glow from the street behind the camera rakes across the wet glass, which faintly mirrors a wide flight of stone bank steps and columns. Water droplets on the glass blur soft along the right edge. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA pass 2: Barry's hi-vis is orange (his Character), was yellow",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "2d59ba88-01d9-4ae9-8729-2833beb10b3c"
+}

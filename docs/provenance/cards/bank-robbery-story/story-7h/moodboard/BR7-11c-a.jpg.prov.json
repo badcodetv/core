@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-11c-a.jpg",
+ "made": "2026-12-04T16:20:49.223Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Inside a bank vault, the camera sits on a shelf of the facing steel rack across a narrow aisle, at exactly shelf height, looking straight across through the gap between two uprights, 35mm lens. On the bare brushed-steel shelf opposite, a pink leather glove has just placed one banded bundle of plain banknotes and is pressing its corners square with the flat of the fingers. The band is blank white paper; no printing on the notes. A blue-white LED torch beam from the upper left hits the bundle, its shadow falling down-right across the steel lip. Far behind, through the open round steel vault door, a bulkhead lamp in the corridor glows sodium orange, rimming the glove and the shelf edges. Colours: vivid pink glove, electric-blue torchlight, burnt-orange doorway glow. The top of an open zipped holdall, its zip teeth soft and out of focus, crosses the bottom foreground edge. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 11 first bundle down (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "8a645fad-6b6b-4454-a465-d0f9c23b75eb"
+}

@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/sfx/ding.mp3",
+ "made": "2026-12-04T22:34:37+00:00",
+ "by": "claude",
+ "kind": "sfx",
+ "engine": "freesound",
+ "tool": "scripts/bank-robbery/sfx-7h.py",
+ "why": "Bank Robbery 7h: ding. CC0, https://freesound.org/people/5ro4/sounds/611113/ by 5ro4"
+}

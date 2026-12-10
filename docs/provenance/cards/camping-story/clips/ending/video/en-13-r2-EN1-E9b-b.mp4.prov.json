@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-13-r2-EN1-E9b-b.mp4",
+ "made": "2026-12-04T22:04:12+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The man in the bed turns his head from the window, eyes wide, pushes himself up on one arm and says, shocked: \"What the fuck?\" Rain streaks run down the glass behind him.\n\nSound: his voice, soft rain on glass. No music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN1-E9b-b.jpg",
+ "why": "Lip-sync rule (docs/rules/voices.md): a dubbed talking clip carries the exact line; r1 said only 'a few words'",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/EN1-E9b-b.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/ending",
+  "key": "13-r2",
+  "frame": 13,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T21:57:49.377Z"
+ }
+}

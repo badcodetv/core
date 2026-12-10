@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r4/voices/r4-b8-t1-t1.wav",
+ "made": "2026-12-04T21:45:29+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "Where the fuck am I?",
+ "inputs": {
+  "profile": "Read the following transcript based on the audio profile.\n\n# Audio Profile\nTarquin. Deep, masculine English voice. Calm but openly unimpressed. Cold, condescending, mildly irritated by incompetence. Clipped consonants and heavy downward sentence endings. Speaks as though the conclusion was obvious some time ago. Neutral London accent, well-educated but not aristocratic. Offhand rather than warm.\n\n## Scene:\nA cold tent at night, rain on the fabric. He has just woken up somewhere he has never seen.\n\n## Sample Context:\nTarquin's composure has gone for once: he is genuinely startled and confused, the words come out before he can control them.\n\n## Transcript:\n",
+  "profile_file": "/mnt/d/badcode-videos/camping-story/timeline/r4/voices/profiles/t-woken.md"
+ },
+ "settings": {
+  "voice": "Zubenelgenubi",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "audio profile"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-03-EN4-F3-fix2-b.mp4": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "lip-sync",
+    "fail": true,
+    "evidence": "Mouth movement does not synchronize precisely with speech audio.",
+    "where": "man's mouth",
+    "fix": "lip-sync-dub skill: re-time the voice; cut away if it can't match"
+   },
+   {
+    "id": "lips",
+    "fail": true,
+    "evidence": "Mouth shapes do not clearly articulate spoken words.",
+    "where": "man's mouth",
+    "fix": "face the camera more; re-roll the talking clip"
+   }
+  ]
+ }
+}

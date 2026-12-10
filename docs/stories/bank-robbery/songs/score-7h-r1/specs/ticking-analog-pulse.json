@@ -1,0 +1,17 @@
+{
+  "style": "Instrumental electronic heist underscore built as sound design, 110 BPM, cool and patient with a dry wink. Dry, close woodblock-style clock tick on eighth notes keeps time under narration, never louder than a whisper. Soft analog synth arpeggio, rounded filter, gentle 16th-note pattern that circles a few notes without becoming a tune. Warm sub bass pulse sidechained to a soft kick, breathing on every beat. Pads stay quiet and wide in the background. No lead line and no melody instrument anywhere. Layers simply drop out and slip back in; the energy and volume stay level from first second to last, ending on the tick alone. Clean, uncluttered, mid-range left open for spoken voice.",
+  "exclude": "vocals, vocal chops, humming, choir, EDM drop, riser, build-up, trailer hit, braams, impacts, distorted lead, guitar solo, piano melody, saxophone, crescendo, big finale",
+  "lyrics": "",
+  "model": "v6",
+  "variety": "off",
+  "weirdness": [
+    25
+  ],
+  "styleInfluence": 75,
+  "vocalGender": null,
+  "durationSec": 160,
+  "maxMode": true,
+  "title": "br7h-score-ticking-analog-pulse",
+  "mode": "custom",
+  "workspace": "bank-robbery-Jack"
+}

@@ -1,0 +1,2 @@
+FAIL  BR7-19-urn-b.jpg  (gemini-3.5-flash)
+   ✗ missing: Prompt requested red and brown sauce bottles, which are absent. [counter area] → fix: name the missing person or prop early in the prompt; regenerate

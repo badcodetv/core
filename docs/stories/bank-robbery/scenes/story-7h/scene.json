@@ -1,0 +1,127 @@
+{
+  "story": "bank-robbery",
+  "scene": "story-7h",
+  "prefix": "br7",
+  "title": "Bank Robbery Story, cut 7h",
+  "heading": "The Bank Robbery: cut 7h (7g with the helmet gang)",
+  "media": "/mnt/d/badcode-videos/bank-robbery-story/story-7h",
+  "flow_project": "63d22c4b-4bb8-46c6-81a1-ac598fc01030",
+  "script": "docs/stories/bank-robbery/scenes/story/restructure-r1/draft-7.md",
+  "bar": "docs/stories/bank-robbery/scenes/story/restructure-r1/quality-audit.md",
+  "moodboard_intro": "Round 2 (2026-12-04), answering your notes. The café is one place in every shot: 3 (Barry's back, your pick) is its master, so 2, 4 and 5 are remade with its yellow counter and teal tiles. Barry and Denise are inside their crowds now, not leading them, on one street (your 6 pick's) with no bank in view, and both stay as Flow Characters. The crowd shouts the lines, with their voices among it. Each redone shot shows two new takes first, then your round-1 pick; the other shots show your pick only. Faults left in: 04-r2-b a small badge on the till; 05-r2-b the inside doesn't match the café; 06-r2-a and 07-r2-a still have them at the front of the crowd; 09-r2-b her eyes aren't rolled up, and extras overact behind her.",
+  "beats": [
+    {
+      "key": "s01",
+      "name": "1. plan",
+      "at": "basement",
+      "blurb": "The opening: the bulb clicks on over the chalk plan. (Then the four at the table: already picked.)"
+    },
+    {
+      "key": "s02",
+      "name": "2. café: the papers",
+      "at": "café",
+      "blurb": "The papers slapped down: Barry's hand on the blue, Denise's on the red."
+    },
+    {
+      "key": "s03",
+      "name": "3. café: Barry's back",
+      "at": "café",
+      "blurb": "Barry's lines go over his back; Denise at the urn, not talking."
+    },
+    {
+      "key": "s04",
+      "name": "4. café: the rent letter",
+      "at": "café",
+      "blurb": "'Nine hundred quid. For a box room.' Hands, the letter, the plate."
+    },
+    {
+      "key": "s05",
+      "name": "5. café: through the window",
+      "at": "café",
+      "blurb": "Through the window: 'Neither of them is looking at the bank.' Also the ending."
+    },
+    {
+      "key": "s06",
+      "name": "6. street: Denise shouts",
+      "at": "street",
+      "blurb": "Denise on the left: 'Get off our streets, you Nazi scum!' From behind."
+    },
+    {
+      "key": "s07",
+      "name": "7. street: Barry shouts",
+      "at": "street",
+      "blurb": "Barry on the right: 'Stop the boats!' From behind."
+    },
+    {
+      "key": "s08",
+      "name": "8. street: Barry spots her",
+      "at": "street",
+      "blurb": "Barry spots her across the gap and nods."
+    },
+    {
+      "key": "s09",
+      "name": "9. street: Denise nods back",
+      "at": "street",
+      "blurb": "Denise nods back, eyes to heaven."
+    },
+    {
+      "key": "s10",
+      "name": "10. vault: the door opens on nothing",
+      "at": "vault",
+      "blurb": "The vault opens on nothing. (Three ideas: heist.)"
+    },
+    {
+      "key": "s11",
+      "name": "11. vault: the first bundle goes down",
+      "at": "vault",
+      "blurb": "The first bundle goes DOWN. 'Most people rob a bank to get money out.'"
+    },
+    {
+      "key": "s12",
+      "name": "12. vault: the shelves full",
+      "at": "vault",
+      "blurb": "The shelves full. 'This lot print the money... then pay it in.'"
+    },
+    {
+      "key": "s13",
+      "name": "13. vault: still wet",
+      "at": "vault",
+      "blurb": "'Still wet.' / 'Put it at the back.'"
+    },
+    {
+      "key": "s14",
+      "name": "14. vault: the paying-in slip",
+      "at": "vault",
+      "blurb": "The paying-in slip (the noughts go on in the edit)."
+    },
+    {
+      "key": "s15",
+      "name": "15. estate agent's: the keys",
+      "at": "later",
+      "blurb": "'He's not a thief. He's just early.' The keys at the estate agent's (prices in the edit)."
+    },
+    {
+      "key": "s16",
+      "name": "16. café: twenty p",
+      "at": "ending",
+      "blurb": "'Twenty p?' His hand stops over the jar (the price goes on in the edit)."
+    }
+  ],
+  "boards": {
+    "moodboard": "https://claude.ai/artifact/WrPH3kEqcZG7tZfjKMuFk4",
+    "storyboard": "https://claude.ai/artifact/VdShEoeaJSyWneHBpB4G4n",
+    "timeline": "http://localhost:8765/t/bank-robbery/story-7h/"
+  },
+  "storyboard_intro": "Cut 7h, the whole film in order (draft 7). Each frame: pick a still if it has two, and one way to move it. 'have' = picked already or kept from 7g; 'new' = made this week; 'edit' = made in the edit. Frames 8–11 are new café stills (7g's café didn't match): pick a take. Frame 20 has your two round-1 picks: choose one.",
+  "video": {
+    "model": "Omni 1.2 Flash",
+    "aspect": "16:9",
+    "mode": "Frames",
+    "duration": 8
+  },
+  "cut": {
+    "edl": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/cut/r3/edl.json",
+    "preview": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/cut/r3/preview.mp4",
+    "round": 3
+  }
+}

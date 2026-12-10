@@ -1,0 +1,2 @@
+FAIL  BR7-18-bank-b.jpg  (gemini-3.5-flash)
+   ✗ text: Scribbled text and numbers visible on the wall-mounted box. [top-left quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

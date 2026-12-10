@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-02-r2-b.jpg",
+ "made": "2026-12-04T18:38:49.691Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the framing, the hands and the two newspapers of the first attached image exactly; set it in the same café as the attached reference images: a mustard-yellow formica counter with a chrome edge, pale teal wall tiles, a steel tea urn, a kitchen hatch with an orange heat lamp, red and brown sauce bottles. Late afternoon. Low on the far end of the counter, 50mm lens, a red sauce bottle soft at the left edge. Two newspapers just slapped down side by side, a red band on one, a blue band on the other, the same pothole photograph on both. The orange hi-vis sleeve and rough hand of the person from the attached Character rests on the blue paper; a woman's hand with a steel spatula pins the red one. Orange heat-lamp light from the right, blue-white window light from behind. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai r1 s04/s05: one café; 03a-a is the master (counter yellow)",
+ "parent": "/home/kai/.cache/br7-refs/BR7-02a-f-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br7-refs/BR7-02a-f-b.jpg",
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg"
+  ],
+  "character": "Barry"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "55d02348-292c-4180-ab42-a75a59807463"
+}

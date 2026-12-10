@@ -1,0 +1,2 @@
+FAIL  en-15-EN3-F15-a.mp4  (gemini-3.5-flash)
+   ✗ ai-look: Slightly synthetic skin texture and smooth rendering. [foreground hands] → fix: follow the story's look; simpler action; re-roll

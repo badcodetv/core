@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-02a-f-b.jpg",
+ "made": "2026-12-04T16:50:07.268Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Late afternoon in an English greasy-spoon café. The camera rests low on the far end of a turquoise formica counter, 50mm lens, a red sauce bottle out of focus at the left edge. Two newspapers have just been slapped down side by side, one corner still lifting: one topped by a solid red band, one by a solid blue band, both front pages blank except for the same photograph of a rain-filled pothole. A orange hi-vis cuff and a rough-knuckled hand rest on the blue paper's corner; a woman's hand gripping a steel spatula pins the red one. The frame ends at the forearms. Orange heat-lamp light from the kitchen hatch falls from the right, throwing shadows left; blue-white daylight through the steamed-up front window rims the counter from behind. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "QA pass 2: Barry's hi-vis is orange (his Character), was yellow",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "9441ccbc-4fe2-4288-a073-2576b469f7e8"
+}

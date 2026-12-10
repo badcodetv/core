@@ -1,0 +1,2 @@
+FAIL  BR7-05a-f-a.jpg  (gemini-3.5-flash)
+   ✗ text: Readable text lettering visible on shop sign and sauce bottle. [top-left quadrant and bottom-right counter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

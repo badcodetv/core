@@ -1,0 +1,3 @@
+FAIL  BR7-08b-f-b.jpg  (gemini-3.5-flash)
+   ✗ text: A recognizable Nike swoosh logo appears on the jacket of a crowd member. [top-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Nike swoosh logo visible on black athletic hoodie. [top-right quarter] → fix: describe it as plain and invented; re-roll

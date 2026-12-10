@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/gesture/video/cg-t83-r-t04start.mp4",
+ "made": "2026-12-07T13:15:13+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Low wide-angle camera, locked off, close on him, one continuous shot, on the glass balcony high above the City towers. For the first second he stands dead still, chin up, staring down the lens. Then he raps hard and aggressive, a UK drill delivery, every word punched at the camera with his leather-gloved hands: forearms snap forward and stop dead, head jutting on each word, feet planted. He raps: It seems that you were just a bum. On seems he points at the lens. On just a bum he jabs his finger down at the lens on each word, leaning in. Then he raps the same line again, harder, with the same moves. Sound: wind on the balcony, distant traffic far below, his voice dry and close, no music.",
+ "parent": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/t04start.jpg",
+ "why": "1:23 masked Tarquin: raps the line (timing guide, muted)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/t04start.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/mv-gesture",
+  "key": "t83-r",
+  "frame": 0,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-07T13:10:13.316Z"
+ }
+}

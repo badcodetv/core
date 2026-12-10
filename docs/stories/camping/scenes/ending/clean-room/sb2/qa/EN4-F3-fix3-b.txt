@@ -1,0 +1,2 @@
+FAIL  EN4-F3-fix3-b.png  (gemini-3.5-flash)
+   ✗ famous-face: Face displays strong resemblance to actor Dennis Quaid. [center] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate

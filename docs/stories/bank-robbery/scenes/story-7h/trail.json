@@ -1,0 +1,78 @@
+[
+ {
+  "at": "2026-12-04T17:10:10+00:00",
+  "stage": "moodboard",
+  "round": 1,
+  "url": "https://claude.ai/artifact/WrPH3kEqcZG7tZfjKMuFk4",
+  "what": "7h mood board r1: 16 new shots for draft 7, 71 takes after two QA passes (pass 2: Barry's hi-vis orange, crowd mix, 07a re-run, plain-foil Fredo bars)",
+  "rebuild": "python3 scripts/scene/build-moodboard.py docs/stories/bank-robbery/scenes/story-7h <out.html>"
+ },
+ {
+  "at": "2026-12-04T18:39:06+00:00",
+  "stage": "moodboard",
+  "round": 1,
+  "url": "https://claude.ai/artifact/WrPH3kEqcZG7tZfjKMuFk4",
+  "what": "Kai's picks and notes, round 1",
+  "decided": [
+   "A This on every shot (picks.md); Kai: 'These all look really great, well done.' s04 match the papers shot; s05 match the inside, counter yellow; s06/s07 Barry and Denise in the crowd, not its main protagonists, no bank, consistent street, keep them as Flow Characters; s08/s09 consistency"
+  ],
+  "feedback": "feedback/moodboard-r1",
+  "feedback_docs": 25
+ },
+ {
+  "at": "2026-12-04T18:58:36+00:00",
+  "stage": "moodboard",
+  "round": 2,
+  "url": "https://claude.ai/artifact/WrPH3kEqcZG7tZfjKMuFk4",
+  "what": "Round 2: café matched to 03a-a (2, 4, 5); Barry and Denise inside their crowds on one street, no bank (6-9); two takes each",
+  "rebuild": "python3 scripts/scene/build-moodboard.py docs/stories/bank-robbery/scenes/story-7h <out.html>"
+ },
+ {
+  "at": "2026-12-04T19:10:25+00:00",
+  "stage": "moodboard",
+  "round": 2,
+  "url": "https://claude.ai/artifact/WrPH3kEqcZG7tZfjKMuFk4",
+  "what": "Kai's round 2 picks",
+  "decided": [
+   "Kai: 'Let's just go with your picks': 02-r2-a, 04-r2-a, 05-r2-a, 06-r2-b, 07-r2-b, 08-r2-a, 09-r2-a"
+  ],
+  "feedback": "feedback/moodboard-r2",
+  "feedback_docs": 1
+ },
+ {
+  "at": "2026-12-04T19:18:49+00:00",
+  "stage": "storyboard",
+  "round": 1,
+  "url": "https://claude.ai/artifact/VdShEoeaJSyWneHBpB4G4n",
+  "what": "7h storyboard: 30 frames in draft-7 order, 2-3 animation options per new frame; 4 new café stills replace 7g's mismatched café",
+  "rebuild": "python3 scripts/scene/build-storyboard.py docs/stories/bank-robbery/scenes/story-7h <out.html>"
+ },
+ {
+  "at": "2026-12-04T19:49:02+00:00",
+  "stage": "storyboard",
+  "round": 1,
+  "url": "https://claude.ai/artifact/VdShEoeaJSyWneHBpB4G4n",
+  "what": "Kai's go",
+  "decided": [
+   "Proceed to the cut with Claude's picks (18A, 19B, 20A on 12a-b, frame 9 cut); real Freddos in the jar; Red and Blue not on the bank steps"
+  ],
+  "feedback": "feedback/storyboard-r1",
+  "feedback_docs": 1
+ },
+ {
+  "at": "2026-12-04T21:54:18+00:00",
+  "stage": "timeline",
+  "round": 1,
+  "url": "http://localhost:8765/t/bank-robbery/story-7h/",
+  "what": "Cut 7h round 1: draft 7 with the helmet gang, 57 Omni clips, 7g voices + 8 new lines, 7g score as stand-in, 2:36",
+  "rebuild": "python3 scripts/bank-robbery/cut-7h.py"
+ },
+ {
+  "at": "2026-12-04T23:19:55+00:00",
+  "stage": "timeline",
+  "round": 3,
+  "url": "http://localhost:8765/t/bank-robbery/story-7h/",
+  "what": "Cut 7h round 3: the film's Suno score (b632fb11) and CC0 sound effects; -16.1 LUFS, LRA 5.5",
+  "rebuild": "python3 scripts/bank-robbery/cut-7h.py"
+ }
+]

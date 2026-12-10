@@ -1624,8 +1624,28 @@ export class FlowClient {
     }
     if (aspect) {
       const a = this.settingsRadio(new RegExp(`${escapeRegExp(aspect)}$`))
-      if (!(await a.count())) throw new Error(`ASPECT_UNAVAILABLE: ${aspect}`)
-      await a.click()
+      if (await a.count()) {
+        await a.click()
+      } else {
+        // 2026-12-04 Flow change: the aspect radios became a dropdown, a button labelled
+        // "Aspect ratio: 16:9" whose menu holds menuitemradio rows like "16:9 Widescreen".
+        const dd = this.page.locator('.cdk-overlay-container [aria-label^="Aspect ratio"]').first()
+        if (!(await dd.count())) throw new Error(`ASPECT_UNAVAILABLE: ${aspect}`)
+        if ((await dd.getAttribute('aria-label'))?.trim() !== `Aspect ratio: ${aspect}`) {
+          await dd.click()
+          const item = this.page
+            .locator('.cdk-overlay-container [role="menuitemradio"]')
+            .filter({ hasText: new RegExp(`^\\s*${escapeRegExp(aspect)}\\b`) })
+            .first()
+          if (!(await item.waitFor({ state: 'visible', timeout: 2_500 }).then(() => true).catch(() => false))) {
+            await this.page.keyboard.press('Escape')
+            throw new Error(`ASPECT_UNAVAILABLE: ${aspect}`)
+          }
+          await item.click()
+          // The menu closes on pick; the settings popover stays open for the count radios.
+          if (!(await this.settingsRadio(new RegExp(`^${countTab}$`)).isVisible().catch(() => false))) await this.openSettings()
+        }
+      }
     }
     await this.settingsRadio(new RegExp(`^${countTab}$`)).click()
     await this.closeSettings()

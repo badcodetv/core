@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-09a-b.jpg",
+ "made": "2026-12-04T16:30:22.268Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Dusk on a run-down English high street, deep inside a protesting crowd wrapped in drifting crimson flare smoke. Close shot on a 100mm lens, the camera at chest height just below the chin of the person from the attached Character, looking slightly up past the soft, out-of-focus shoulder of a navy anorak filling the left edge of the frame. Their lips are pressed shut, their eyes rolled up toward the darkening sky, their head already dipped forward halfway through one small, reluctant nod aimed across the gap toward the far crowd off frame right. A hand-held red flare just below frame left lights their face from beneath in hot crimson, throwing shadow upward over the brow. Behind, a sodium streetlamp on a lamp post lays a warm amber rim along the hair and shoulders. Blurred faces in parkas, blank cardboard placards and swirling red smoke behind. Colours: crimson, sodium amber, dusk indigo. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 09 Denise nods back (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": "Denise"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "6525b464-a622-42cd-9a3c-405565775eb6"
+}

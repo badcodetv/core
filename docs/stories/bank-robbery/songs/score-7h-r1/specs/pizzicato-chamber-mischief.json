@@ -1,0 +1,17 @@
+{
+  "style": "A deadpan, tiptoeing chamber score for a polite bank job that turns out to be a con, played by a small group creeping along on plucked strings with a dry, raised-eyebrow wit. Instrumental, pizzicato string quartet, staccato bassoon, low chalumeau clarinet, light woodblock ticks, sparse and airy, dry close room, mezzo-piano throughout, steady 100 BPM, flat dynamics, understated British crime comedy",
+  "exclude": "vocals, choir, full orchestra, epic, cinematic percussion, legato string swells, sustained bowed strings, crescendo",
+  "lyrics": "",
+  "model": "v6",
+  "variety": "off",
+  "weirdness": [
+    30
+  ],
+  "styleInfluence": 75,
+  "vocalGender": null,
+  "durationSec": 160,
+  "maxMode": false,
+  "title": "br7h-score-pizzicato-chamber-mischief",
+  "mode": "custom",
+  "workspace": "bank-robbery-Jack"
+}

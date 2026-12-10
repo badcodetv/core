@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-07b-b.jpg",
+ "made": "2026-12-04T16:26:30.694Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Evening protest in a tired English market town, the camera raised just above and behind the left shoulder of the person from the attached Character, 85mm lens flattening the depth. We see the back of their head and their shoulders, head turned fully away. Their left arm is thrust forward, rigid, halfway into a hard point across the narrow gap. An old sodium street lamp overhead pours amber light onto their head and shoulders and drops a short dark shadow at their feet. Navy-blue flare smoke curls around them. Across the gap, a packed crowd in quilted coats and woolly hats is soaked in glowing crimson smoke from flares held low among them, faces turned sideways or lost in haze. The pale columns of a Victorian bank show faintly through the red. The blank white back of a placard crosses the right edge, out of focus. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 07 Barry shouts (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": "Barry"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "7408909a-7105-4906-a971-4cdf361337b5"
+}

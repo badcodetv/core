@@ -1,0 +1,2 @@
+FAIL  BR7-02a-a.jpg  (gemini-3.5-flash)
+   ✗ anatomy: Extra hands and arms are visible on both sides of the counter. [left and right sides] → fix: re-roll; if one small figure, crop or blur it

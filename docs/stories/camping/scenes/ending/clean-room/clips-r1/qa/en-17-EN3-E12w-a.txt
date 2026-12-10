@@ -1,0 +1,3 @@
+FAIL  en-17-EN3-E12w-a.mp4  (gemini-3.5-flash)
+   ✗ text: Clear readable store sign text 'Waitrose' displayed. [top center storefront] → fix: blur in the edit or re-roll
+   ✗ ai-look: Synthetic aesthetic visible in lighting and motion rendering. [entire frame] → fix: follow the story's look; simpler action; re-roll

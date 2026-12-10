@@ -1,0 +1,8 @@
+FAIL  BR7-06a-f-a.jpg  (gemini-3-flash-preview)
+   ✗ anatomy: Melted and distorted facial features on background figures. [top-right quarter] → fix: re-roll; if one small figure, crop or blur it
+   ✗ ground-contact: Man in blue puffer jacket lacks clear contact shadows on the tarmac. [bottom-right quarter] → fix: describe feet planted and the shadow under them; regenerate from words
+   ✗ pasted: Blue smoke appears as a flat digital overlay rather than volumetric. [right half] → fix: regenerate the whole frame from words (no edit that adds people)
+   ✗ physics: Smoke does not interact naturally with the physical forms of the crowd. [right half] → fix: re-roll with the fault described away positively
+   ✗ overacted: Some background faces show exaggerated, distorted expressions. [top-right quarter] → fix: name a small, ordinary expression and its reason ('puzzled, frowning slightly'); real skin; regenerate
+   ✗ ai-look: Generic high-contrast lighting and smooth, waxy skin textures. [whole frame] → fix: follow the story's look; real-photo references, imperfect light, asymmetric staging; regenerate
+   ✗ plastic: Skin on several faces has a waxy, CGI-like appearance. [whole frame] → fix: describe real materials and grain; regenerate

@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/video/st-s09c-s09c-wake-pov.mp4",
+ "made": "2026-12-04T22:01:45+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "The camera does not move. One continuous shot. The hand on the blanket slowly tightens its grip and lets go. Outside the doorway rain falls through the lamplight, smoke drifts up from the fire in the bin, and the hooded figure stands still beside it.\n\nSound: rain on the tent, fire crackling. No speech, no music.\n\nThanks.",
+ "parent": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s09c-wake-pov.jpg",
+ "why": "Kai r3 note 4:08: 'outside looks a bit cartoony, so could we please recut that?'",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-story/timeline/moodboard/s09c-wake-pov.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/scenes/story",
+  "key": "s09c",
+  "frame": 9,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-04T21:59:32.700Z"
+ }
+}

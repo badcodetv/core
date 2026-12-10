@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/voices/guv-side-a.wav",
+ "made": "2026-12-04T21:42:56+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "We just stroll right in the side. Easy peasy.",
+ "inputs": {
+  "profile": "Accent: British, privately educated English, a former cabinet minister.\nStyle: about sixty. Warm, unhurried and reassuring, as if every sentence is a small favour. Never raises his voice. Talking to people round a table, not performing.\nPace: unhurried.\n",
+  "profile_file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/voices/guv-side-a.note"
+ },
+ "settings": {
+  "voice": "Umbriel",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "director's note"
+ }
+}

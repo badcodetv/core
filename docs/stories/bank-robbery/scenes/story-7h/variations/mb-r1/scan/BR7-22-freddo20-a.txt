@@ -1,0 +1,3 @@
+FAIL  BR7-22-freddo20-a.jpg  (gemini-3.5-flash)
+   ✗ text: Readable text 'Dairy Mily' and 'Freddo' on chocolate wrappers. [Inside glass jar] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ real-brand: Recognizable Cadbury Freddo brand logo and character. [Inside glass jar] → fix: describe it as plain and invented; re-roll

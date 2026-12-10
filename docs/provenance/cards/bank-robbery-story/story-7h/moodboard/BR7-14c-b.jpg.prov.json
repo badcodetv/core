@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-14c-b.jpg",
+ "made": "2026-12-04T16:22:46.353Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "The camera stands low in a basement corridor, shooting through an open round steel vault door with an 85mm lens, the door's thick polished edge a soft silver blur along the left of frame. Inside, sharp in the middle distance, a flat black holdall lies on the floor with an open paying-in book on top: a pale blue slip, blank, its large empty amount box clear and square. A pink leather glove holds a cheap biro tilted into the box, the pen already moving through a figure. At the right edge, the man is a dark shape: black overcoat and the curve of a matt pink helmet, mirrored visor down. Behind him brushed steel shelves of banknote bricks rise soft to the ceiling. A bare orange bulb in the corridor throws warm light past the camera, and a white torch stood upright on the floor bounces a pale circle off the vault ceiling, pushing his shadow toward the shelves. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 14 paying-in slip (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "140f2d80-9eda-4cf5-9f5b-58308b65ecc2"
+}

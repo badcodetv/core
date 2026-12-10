@@ -1,0 +1,4 @@
+FAIL  BR7-06a-a.jpg  (gemini-3.5-flash)
+   ✗ diversity: All visible crowd faces present as a single ethnicity. [left and right crowds] → fix: describe the nearest faces one by one with heritage; give the crowd a stated mix
+   ✗ stray-gaze: Extra in hooded jacket on left looks directly into lens. [midground left quarter] → fix: give the extras a task facing away; regenerate
+   ✗ crowd-diversity: Crowd lacks ethnic diversity among readable faces. [left and right crowds] → fix: name a mixed London crowd (Black, South Asian, East Asian and white faces, all ages); re-roll

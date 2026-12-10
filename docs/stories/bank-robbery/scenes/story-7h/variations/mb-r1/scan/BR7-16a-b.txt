@@ -1,0 +1,2 @@
+FAIL  BR7-16a-b.jpg  (gemini-3.5-flash)
+   ✗ text: Readable text 'CAFÉ' on window glass. [top left and top right quarters] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

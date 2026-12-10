@@ -27,19 +27,20 @@
    "act": "tent",
    "title": "The shadow on the tent",
    "stills": [
-    "EN3-F1-b"
+    "EN4-F1-a",
+    "EN4-F1-b"
    ],
    "status": "new",
    "move": "The shadow of a man falls across the tent; Tarquin inside.",
-   "flag": "The fire bin is gone, per your note. The cut has this as a clip, so it gets animated again from this still."
+   "flag": ""
   },
   {
    "n": 2,
    "act": "tent",
    "title": "Who is that?",
    "stills": [
-    "EN3-F2-a",
-    "EN3-F2-b"
+    "EN4-F2-b",
+    "EN4-F2-a"
    ],
    "status": "new",
    "line": "Bob: \"Oi, what are you doing in my tent?\"",
@@ -50,20 +51,20 @@
    "act": "tent",
    "title": "Lost",
    "stills": [
-    "EN3-F3-a",
-    "EN3-F3-b"
+    "EN4-F3-fix2-b"
    ],
    "status": "new",
    "line": "Tarquin: \"I've got no fucking idea where I am.\"",
    "move": "Hand in his hair, looking round.",
-   "flag": "Your round 1 pick, with the bin and fire gone."
+   "flag": "Scanner, pass 3 of 3: the other 7 retakes of this frame were each flagged as looking like a different real actor; this one was not. It flagged him looking left, which is right (Bob's shadow is on the left)."
   },
   {
    "n": 4,
    "act": "tent",
    "title": "What year",
    "stills": [
-    "EN3-F4-a"
+    "EN4-F4-fix-b",
+    "EN4-F4-fix-a"
    ],
    "status": "new",
    "line": "Bob: \"Hang on, what year do you think it is?\" · Tarquin: \"2026, of course.\"",
@@ -86,7 +87,6 @@
    "act": "barrel",
    "title": "Look at this",
    "stills": [
-    "EN3-F7-a",
     "EN3-F7-b"
    ],
    "status": "new",
@@ -131,8 +131,7 @@
    "act": "sleep",
    "title": "Into Bob's tent",
    "stills": [
-    "EN3-F12b-a",
-    "EN3-F12b-b"
+    "EN3-F12b-a"
    ],
    "status": "new",
    "move": "Tarquin crawls into Bob's tent, exhausted."
@@ -152,8 +151,7 @@
    "act": "sleep",
    "title": "Eyes open: the window",
    "stills": [
-    "EN3-F13a-a",
-    "EN3-F13a-b"
+    "EN3-F13a-a"
    ],
    "status": "new",
    "move": "We are Tarquin: eyes open on the penthouse window, soft then sharp (blink and blur done in the edit).",
@@ -186,8 +184,7 @@
    "act": "back",
    "title": "The date",
    "stills": [
-    "EN3-F15-a",
-    "EN3-F15-b"
+    "EN3-F15-a"
    ],
    "status": "new",
    "line": "Tarquin: \"I'm back.\"",

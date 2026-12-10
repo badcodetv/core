@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r4/voices/e8-t-t1.wav",
+ "made": "2026-12-04T22:31:16+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "Five years, and I'm still knackered. Is there anywhere I can sleep?",
+ "inputs": {
+  "profile": "Read the following transcript based on the audio profile.\n\n# Audio Profile\nTarquin. Deep, masculine English voice. Calm but openly unimpressed. Cold, condescending, mildly irritated by incompetence. Clipped consonants and heavy downward sentence endings. Speaks as though the conclusion was obvious some time ago. Neutral London accent, well-educated but not aristocratic. Offhand rather than warm.\n\n## Scene:\nA fire in a rusty barrel in a ruined car park at night, rain. He sits next to a homeless man who has just been kind to him.\n\n## Sample Context:\nTarquin, exhausted and humbled, the condescension gone, a tired half-laugh at his own situation, asking for help for the first time in his life.\n\n## Transcript:\n",
+  "profile_file": "/mnt/d/badcode-videos/camping-story/timeline/r4/voices/profiles/t-tired.md"
+ },
+ "settings": {
+  "voice": "Zubenelgenubi",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "audio profile"
+ }
+}

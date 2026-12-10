@@ -1,7 +1,7 @@
 {
  "title": "Camping Story Inspiration",
  "eyebrow": "Camping Story \u00b7 Unsplash inspiration",
- "round": 2,
+ "round": 5,
  "heading": "Camping Story: inspiration from real photos",
  "intro": "Real photos from Unsplash, one row per search, as a starting point for the generated stills (never a frame of the film). In each row: pick a photo and say whether it is for the look (colour, light, grain), the layout (where things are, where the camera stands) or both. Or pick none and say: use the story's own, or search again (the note says for what).",
  "sections": [
@@ -9,6 +9,167 @@
    "h": "Searches",
    "lede": "Photos by their Unsplash photographers, named under each one.",
    "groups": [
+    {
+     "slot": "open-2008",
+     "title": "The 2008 City opening: made from your pick, zoomed in",
+     "round": 5,
+     "line": "Made in Flow from a written description of the 2008 Canary Wharf photo (the photo itself is ShareAlike, so it is never fed in). Pick the one to animate, or note what to change.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "city08-tight-b",
+       "src": "r4/opening/city08-tight-b.png",
+       "label": "Tight B: Gherkin and the dark tower close together, City packed round them"
+      },
+      {
+       "id": "city08-tight-a",
+       "src": "r4/opening/city08-tight-a.png",
+       "label": "Tight A: closest in, the two towers fill half the height"
+      },
+      {
+       "id": "city08-med-b",
+       "src": "r4/opening/city08-med-b.png",
+       "label": "Medium B: closest to the real photo, river along the bottom"
+      },
+      {
+       "id": "city08-med-a",
+       "src": "r4/opening/city08-med-a.png",
+       "label": "Medium A: river and wharves, more towers on the left"
+      },
+      {
+       "id": "commons-d03",
+       "src": "commons/commons-d03.jpg",
+       "label": "For comparison: the real photo you picked (Sept 2008)"
+      }
+     ]
+    },
+    {
+     "slot": "ref-10",
+     "title": "The whole City of London from above (Wikimedia Commons)",
+     "round": 4,
+     "line": "Helicopter, plane, balloon and high views of the City, newest search. Oldest first: 2007 helicopter, 2008 riverside views, then 2014-2019.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "commons-d21",
+       "src": "commons/commons-d21.jpg",
+       "label": "Broadgate aerial 1.jpg \u00b7 2007 \u00b7 Wjfox2005 \u00b7 Public domain"
+      },
+      {
+       "id": "commons-d03",
+       "src": "commons/commons-d03.jpg",
+       "label": "City of London Skyline from Canary Wharf - Sept 2008.jp \u00b7 2008 \u00b7 Diliff \u00b7 CC BY-SA 3.0"
+      },
+      {
+       "id": "commons-d04",
+       "src": "commons/commons-d04.jpg",
+       "label": "City of London from London City Hall - Oct 2008.jpg \u00b7 2008 \u00b7 Diliff \u00b7 CC BY-SA 3.0"
+      },
+      {
+       "id": "commons-d14",
+       "src": "commons/commons-d14.jpg",
+       "label": "The City of London from the air (geograph 4601031).jpg \u00b7 2015 \u00b7 Thomas Nugent \u00b7 CC BY-SA 2.0"
+      },
+      {
+       "id": "commons-d06",
+       "src": "commons/commons-d06.jpg",
+       "label": "City of London from the air - geograph.org.uk - 4418452 \u00b7 2015 \u00b7 Thomas Nugent \u00b7 CC BY-SA 2.0"
+      },
+      {
+       "id": "commons-d07",
+       "src": "commons/commons-d07.jpg",
+       "label": "City of London from the air - geograph.org.uk - 4418516 \u00b7 2015 \u00b7 Thomas Nugent \u00b7 CC BY-SA 2.0"
+      },
+      {
+       "id": "commons-d05",
+       "src": "commons/commons-d05.jpg",
+       "label": "City of London from the air - geograph.org.uk - 2577646 \u00b7 2011 \u00b7 Thomas Nugent \u00b7 CC BY-SA 2.0"
+      },
+      {
+       "id": "commons-d24",
+       "src": "commons/commons-d24.jpg",
+       "label": "London from a hot air balloon.jpg \u00b7 2014 \u00b7 Daniel Chapman \u00b7 CC BY 2.0"
+      },
+      {
+       "id": "commons-d20",
+       "src": "commons/commons-d20.jpg",
+       "label": "Bishopsgate from the air - geograph.org.uk - 6255907.jp \u00b7 2019 \u00b7 Thomas Nugent \u00b7 CC BY-SA 2.0"
+      },
+      {
+       "id": "commons-d15",
+       "src": "commons/commons-d15.jpg",
+       "label": "The City of London from the air - geograph.org.uk - 389 \u00b7 2014 \u00b7 Thomas Nugent \u00b7 CC BY-SA 2.0"
+      }
+     ]
+    },
+    {
+     "slot": "ref-8",
+     "title": "Tower 42 from above (Wikimedia Commons, real dated photos)",
+     "round": 3,
+     "line": "Aerial and high views centred on the old NatWest Tower. 2004-2006 ones show the City before the newer towers.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "commons-c00",
+       "src": "commons/commons-c00.jpg",
+       "label": "050114 2495 london city.jpg \u00b7 14 January 2005\u00a0(according to  \u00b7 Joe D \u00b7 CC BY-SA 3.0"
+      },
+      {
+       "id": "commons-c01",
+       "src": "commons/commons-c01.jpg",
+       "label": "Aerial view of the City of London.jpg \u00b7 2005 \u00b7 Andrew Bossi \u00b7 CC BY-SA 3.0"
+      },
+      {
+       "id": "commons-c19",
+       "src": "commons/commons-c19.jpg",
+       "label": "UK Londen 20040713 18891.JPG \u00b7 2004 \u00b7 Debot at Dutch Wikipedia \u00b7 CC BY-SA 3.0"
+      },
+      {
+       "id": "commons-c04",
+       "src": "commons/commons-c04.jpg",
+       "label": "City of London Skyline.jpg \u00b7 21 June 2006 (original upload  \u00b7 WikiWitch at English Wikipedia \u00b7 CC BY-SA 3.0"
+      },
+      {
+       "id": "commons-c07",
+       "src": "commons/commons-c07.jpg",
+       "label": "Helicopter over the Nat West Tower (5140390017).jpg \u00b7 2010 \u00b7 Tony Hisgett from Birmingham, \u00b7 CC BY 2.0"
+      },
+      {
+       "id": "commons-c16",
+       "src": "commons/commons-c16.jpg",
+       "label": "Tower 42 from 22 Bishopsgate.jpg \u00b7 2023 \u00b7 Matt Brown \u00b7 CC BY 2.0"
+      },
+      {
+       "id": "commons-c17",
+       "src": "commons/commons-c17.jpg",
+       "label": "Tower 42 from Horizon 22.jpg \u00b7 2023 \u00b7 The wub \u00b7 CC BY-SA 4.0"
+      }
+     ]
+    },
+    {
+     "slot": "ref-9",
+     "title": "Tower 42 from the ground and the river (Wikimedia Commons)",
+     "round": 3,
+     "line": "Lower views; the 2008 one is from January 2008.",
+     "kind": "image",
+     "opts": [
+      {
+       "id": "commons-c13",
+       "src": "commons/commons-c13.jpg",
+       "label": "Nat West Tower and Swiss Re Building - geograph.org.uk  \u00b7 2008 \u00b7 John Salmon \u00b7 CC BY-SA 2.0"
+      },
+      {
+       "id": "commons-c06",
+       "src": "commons/commons-c06.jpg",
+       "label": "Gherkin & Tower 42.jpg \u00b7 2008 \u00b7 morebyless \u00b7 CC BY 2.0"
+      },
+      {
+       "id": "commons-c14",
+       "src": "commons/commons-c14.jpg",
+       "label": "St Paul's Cathedral and London Skyline from New Zealand \u00b7 2016 \u00b7 Christine Matthews \u00b7 CC BY-SA 2.0"
+      }
+     ]
+    },
     {
      "slot": "ref-1",
      "title": "City of London skyline Gherkin",

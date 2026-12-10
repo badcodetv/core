@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN4-F3-fix2-a.png",
+ "made": "2026-12-04T19:20:54.751Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the first image as it is: the tent, the camera, the light, the rain, the bare wet ground at the left edge and the long shadow on the tent wall. The seated man is the man from the second image, with his face, hair and build. Change only his pose and expression: his right hand pushed up into his messy hair, mouth a little open, eyes wide and lost, staring toward the open doorway on his left, still half asleep under the blanket in the same jacket. Compose for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai storyboard r2 note, frame 3; pass 2 read as a real actor (scanner famous-face), so Tarquin's sheet is attached",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN4-F1-a.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN4-F1-a.png",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "3e422892-94df-4b6a-85b7-08fef2c4fd80"
+}

@@ -1,0 +1,5 @@
+FAIL  BR7-07a-f-a.jpg  (gemini-3-flash-preview)
+   ✗ anatomy: Melted facial features on background extras. [top-left and top-right quarters] → fix: re-roll; if one small figure, crop or blur it
+   ✗ text: Legible text on street and shop signs. [top-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ physics: Hand holding blue flare is malformed and merged. [top-right quarter] → fix: re-roll with the fault described away positively
+   ✗ plastic: Waxy skin textures on crowd members. [top-left quarter] → fix: describe real materials and grain; regenerate

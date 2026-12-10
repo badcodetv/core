@@ -1,0 +1,5 @@
+FAIL  BR7-07a-b.jpg  (gemini-3.5-flash)
+   ✗ text: Visible text on green exit sign and newspaper. [top-right quarter and bottom half] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ famous-face: Strong likeness to actor Giancarlo Esposito. [right side of frame] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate
+   ✗ missing: Prompt requested an outdoor high street with flares, smoke, crowd, and Victorian bank. [whole frame] → fix: name the missing person or prop early in the prompt; regenerate
+   ✗ count: Shows two people instead of a crowd of townspeople. [whole frame] → fix: state the count and name each one; regenerate

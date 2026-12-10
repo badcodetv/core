@@ -1,0 +1,6 @@
+FAIL  BR7-23-street-b.jpg  (gemini-3.5-flash)
+   ✗ anatomy: Distorted hands holding cardboard signs. [bottom-left and bottom-right crowd] → fix: re-roll; if one small figure, crop or blur it
+   ✗ text: Readable text on police uniform back. [center back officer] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ eyeline: Some crowd members face camera instead of steps. [right-center crowd] → fix: start the still already facing the target; name the one person and have them look back; regenerate
+   ✗ stray-gaze: Extra turns around looking directly back. [blue smoke crowd area] → fix: give the extras a task facing away; regenerate
+   ✗ missing: Requirement for every back to be turned is violated. [right-center crowd] → fix: name the missing person or prop early in the prompt; regenerate

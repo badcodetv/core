@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-09b-b.jpg",
+ "made": "2026-12-04T16:31:05.146Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Dusk on a declining English high street, two angry crowds split by a narrow gap. The camera stands low in that gap at waist height on an 85mm lens, angled up at the person from the attached Character at the front edge of the left-hand crowd, close on head and shoulders. A ragged edge of electric-blue smoke drifts soft and out of focus across the right edge of the frame. Their mouth is firmly closed, their eyes rolled to heaven, their chin lowered at the bottom of one small, grudging nod across the gap. Blue flares burning in the crowd behind the camera throw a cyan-blue light across the right cheek; a red flare held aloft behind them turns the smoke at their back into a glowing scarlet haze, edging the hair in red, with the shadow falling across the left side of the face. Blurred coats, raised fists and blank placards in the red fog. Colours: scarlet, electric blue, violet sky. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 09 Denise nods back (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": "Denise"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "52e5a572-e054-44b0-b55a-acc8ad35a4f7"
+}

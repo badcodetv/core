@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-15-EN3-F15-a.mp4": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "ai-look",
+    "fail": true,
+    "evidence": "Slightly synthetic skin texture and smooth rendering.",
+    "where": "foreground hands",
+    "fix": "follow the story's look; simpler action; re-roll"
+   }
+  ]
+ }
+}

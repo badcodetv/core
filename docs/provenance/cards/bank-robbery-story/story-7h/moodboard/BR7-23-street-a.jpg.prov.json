@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-23-street-a.jpg",
+ "made": "2026-12-04T20:04:43.554Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the camera, the street, the two crowds, the smoke and the light of the first attached image exactly, with the crowds dressed and mixed like the second. Dusk, from behind the two crowds: red flare smoke over the left half, blue over the right, a real English town mix of people in both, every back to us, all facing the bank's wide front steps at the end of the street. The steps are bare stone, with a line of metal crowd barriers along the bottom and one police officer in a dark navy tunic standing at them. Fists and blank cardboard placards up on both sides. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-04: Red and Blue on the bank's steps is 'a bit obvious' (frame 12)",
+ "parent": "/home/kai/.cache/br7-refs/BRH4-b-f-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br7-refs/BRH4-b-f-a.jpg",
+   "/home/kai/.cache/br7-refs/BR7-06-r2-b.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "9871c68e-c2d5-444c-af9c-3d57c64d0046"
+}

@@ -1,0 +1,2 @@
+FAIL  BR7-06-r2-a.jpg  (gemini-3.5-flash)
+   ✗ missing: The central woman is placed in the immediate foreground rather than three rows back and half-hidden. [center foreground] → fix: name the missing person or prop early in the prompt; regenerate

@@ -1,0 +1,4 @@
+FAIL  BR7-07b-a.jpg  (gemini-3.5-flash)
+   ✗ text: Legible lettering reading 'SHIRLEY BANK' on the building facade. [zoomed top-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ diversity: All discernible faces appear to belong to a single ethnicity. [whole frame] → fix: describe the nearest faces one by one with heritage; give the crowd a stated mix
+   ✗ crowd-diversity: Background crowd lacks demographic diversity. [whole frame] → fix: name a mixed London crowd (Black, South Asian, East Asian and white faces, all ages); re-roll

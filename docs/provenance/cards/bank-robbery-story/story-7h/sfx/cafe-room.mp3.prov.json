@@ -1,0 +1,10 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/sfx/cafe-room.mp3",
+ "made": "2026-12-04T22:31:15+00:00",
+ "by": "claude",
+ "kind": "sfx",
+ "engine": "freesound",
+ "tool": "scripts/bank-robbery/sfx-7h.py",
+ "why": "Bank Robbery 7h: cafe-room. CC0, https://freesound.org/people/markystar/sounds/42194/ by markystar"
+}

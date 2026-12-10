@@ -1,0 +1,3 @@
+FAIL  BR7-16b-b.jpg  (gemini-3.5-flash)
+   ✗ text: Text-like markings and brand labels visible on chocolate wrappers. [inside the glass jar] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ missing: Wrist cuff is dark blue instead of the requested fluorescent yellow. [wrist on left side] → fix: name the missing person or prop early in the prompt; regenerate

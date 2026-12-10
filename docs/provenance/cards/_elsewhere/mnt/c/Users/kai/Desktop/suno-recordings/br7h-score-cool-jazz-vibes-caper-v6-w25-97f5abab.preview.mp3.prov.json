@@ -1,0 +1,18 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/c/Users/kai/Desktop/suno-recordings/br7h-score-cool-jazz-vibes-caper-v6-w25-97f5abab.preview.mp3",
+ "made": "2026-12-04T23:06:53.847Z",
+ "by": "claude",
+ "kind": "music",
+ "engine": "suno",
+ "tool": "scripts/suno/suno.mts record",
+ "source_id": "97f5abab-b221-46ad-ae12-39aa5fa4cfaf",
+ "inputs": {
+  "title": "br7h-score-cool-jazz-vibes-caper-v6-w25",
+  "song": "https://suno.com/song/97f5abab-b221-46ad-ae12-39aa5fa4cfaf"
+ },
+ "settings": {
+  "durationSec": 178
+ },
+ "parent": "/mnt/c/Users/kai/Desktop/suno-recordings/br7h-score-cool-jazz-vibes-caper-v6-w25-97f5abab.wav"
+}

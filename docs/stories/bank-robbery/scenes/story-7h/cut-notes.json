@@ -1,0 +1,27 @@
+{
+ "round": 3,
+ "plan": [
+  {
+   "h": "New this round (Kai: 'could you please choose the Suno track and sound effects')",
+   "items": [
+    "Music: the film's own Suno score, a slow lo-fi instrumental played straight (dusty-lofi-sampler, take b632fb11), chosen from 12 takes in 6 different directions. It dips under every line and cuts to silence when the vault opens on nothing, coming back on the pat of the first bundle.",
+    "Sound effects: the pull cord, the paper slap, the caf\u00e9 room, the tea pouring, megaphone squawks, the side door cracking, the vault clunk and torches, the zip, the pen on the slip, footsteps out, keys and two dings at the estate agent's, the coin in the saucer, the neon hum. Freesound CC0, plus two ffmpeg synths.",
+    "Mix: every line levelled to the same loudness; the film at -16.1 LUFS with a 5.5 LU range (the bar: 6 or less)."
+   ]
+  },
+  {
+   "h": "Still rough",
+   "items": [
+    "The estate agent's prices don't roll up yet; the dings play over the still window.",
+    "Sound effects are Freesound previews; originals for the final."
+   ]
+  },
+  {
+   "h": "You decide",
+   "items": [
+    "Note anything on the page: a shot, a line, a sound, or a frame."
+   ]
+  }
+ ],
+ "replies": {}
+}

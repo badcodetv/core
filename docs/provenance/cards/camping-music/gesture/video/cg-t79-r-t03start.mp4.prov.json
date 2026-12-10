@@ -1,0 +1,29 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-music/gesture/video/cg-t79-r-t03start.mp4",
+ "made": "2026-12-07T13:12:34+00:00",
+ "by": "claude",
+ "kind": "video",
+ "engine": "google-flow",
+ "tool": "scripts/scene/run.mts",
+ "model": "Omni 1.2 Flash",
+ "prompt": "Low wide-angle camera, locked off, close on him, one continuous shot, in the wood-panelled dining room with the diners behind him. For the first second he stands dead still, chin up, staring down the lens. Then he raps hard and aggressive, a UK drill delivery, every word punched at the camera with his leather-gloved hands: forearms snap forward and stop dead, head jutting on each word, feet planted. He raps: It's a lack of work ethic, pathetic. On lack he wags a finger at the lens. On work ethic he chops his flat hand down twice. On pathetic he flicks the back of his hand at the lens. Then he raps the same line again, harder, with the same moves. Sound: cutlery clinking, a low murmur of diners with no words picked out, his voice dry and close, no music.",
+ "parent": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/t03start.jpg",
+ "why": "1:19 masked Tarquin: raps the line (timing guide, muted)",
+ "inputs": {
+  "start": "/mnt/d/badcode-videos/camping-music/gesture/moodboard/t03start.jpg",
+  "character": null,
+  "scene": "/home/kai/projects/badcode/badcode/docs/stories/camping/mv-gesture",
+  "key": "t79-r",
+  "frame": 0,
+  "option": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "mode": "Frames",
+  "durationSeconds": 8,
+  "count": 1,
+  "resolution": "1080p (Flow upscale of the 720p render)",
+  "at": "2026-12-07T13:10:01.307Z"
+ }
+}

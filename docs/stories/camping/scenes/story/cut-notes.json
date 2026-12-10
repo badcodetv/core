@@ -1,31 +1,44 @@
 {
- "round": 4,
+ "round": 5,
  "plan": [
   {
-   "h": "New in cut r3",
+   "h": "New in cut r4",
    "items": [
-    "All 28 notes on r2 are in. 4:32 (was 5:29).",
-    "14 new or re-made pieces: four mania shots, three cold doorways, the tent close, the waking shot without bottles, the calmer face; five re-recorded lines.",
-    "Jack's blink and the opening pupil are back."
+    "All 7 notes on r3 are in. 5:59 (was 4:32): the new ending adds about 1:40.",
+    "The ending, 2031 to the BAD C0DE plate: 16 new clips, 14 new lines in the locked voices (Bob, Tarquin, the narrator).",
+    "Talking clips: each line is put where the clip's own mouth starts moving, never stretched. Two clips were re-made because the scanner caught a frozen face and a mouth that didn't shape the words."
    ]
   },
   {
-   "h": "Also changed",
+   "h": "Your notes on r3",
    "items": [
-    "Every line is now the same loudness: the takes came back up to 20 dB apart, which also makes one voice sound like two.",
-    "The black before the crash was dark grey in r1 and r2. Now black."
+    "0:04 the real 2008 City, moving. 0:31 the shake is out (stabilised). 0:34 the music fades and 'Nice tie, mate.' is said in silence, drier.",
+    "1:07 a new Suno strings cue in the crash silence: a lone violin over low strings.",
+    "4:08 a longer pause, a new 'Where the fuck am I?', cue 8 plays out and fades slowly, a real-looking car park outside the tent.",
+    "4:12 and 4:14 (the dejected face, the cartoony camp): replaced by the new ending.",
+    "Each answer is also kept in cut-notes-r3.json in the scene folder."
    ]
   },
   {
-   "h": "Your notes on r2",
+   "h": "New since you asked (2026-12-04)",
    "items": [
-    "Each answered in cut-notes-r2.json in the scene folder; they stay on the r2 page because every moment has moved."
+    "Music under 2031: a new Suno cue, fingerpicked guitar with a low cello, from when cue 8 fades to the eye closing.",
+    "Two lines I wrote, as you asked; change them on the page. At the fire, Tarquin: 'Five years, and I'm still knackered. Is there anywhere I can sleep?' Parking properly, the narrator: 'Here he is again, parking in one bay. Personal growth.'",
+    "The credits card is left out: the plate ends it."
+   ]
+  },
+  {
+   "h": "Known faults",
+   "items": [
+    "Frames 2 and 5: the clip made up its own words; Bob is a silhouette or off screen there, so his line plays over.",
+    "The newspaper's date and masthead are not drawn yet: the paper moves in his hand, so flat text would float.",
+    "Bob's 'Have mine' runs about 1 s longer than the mouth moves."
    ]
   },
   {
    "h": "You decide",
    "items": [
-    "Note this cut as usual. Then the ending."
+    "Note this cut as usual."
    ]
   }
  ],

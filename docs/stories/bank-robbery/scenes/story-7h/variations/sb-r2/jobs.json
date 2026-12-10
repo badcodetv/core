@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "edit",
+  "key": "BR7-21-freddo10",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-17-fredo10-a.jpg",
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-21-freddo10.jpg",
+  "why": "Kai 2026-12-04: real Freddos in the jar (frame 10)",
+  "prompt": "Keep the framing, the hand, the till, the saucer and the caf\u00e9 of the first attached image exactly. The squat glass jar is now full of real Freddo chocolate bars in their purple wrappers with the little cartoon frog on each, packed upright, with a handwritten card sticker on its front, blank. The big hand of the person from the attached Character, orange hi-vis cuff at the wrist, is already in the jar, lifting one Freddo out; a ten pence coin sits in the white saucer. Warm afternoon window light from behind, the orange heat lamp raking from the right. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+  "character": "Barry"
+ },
+ {
+  "kind": "edit",
+  "key": "BR7-22-freddo20",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BR7-16a-f-b.jpg",
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-22-freddo20.jpg",
+  "why": "Kai 2026-12-04: real Freddos in the jar (frame 26)",
+  "prompt": "Keep the framing, the hand, the till, the saucer and the caf\u00e9 of the first attached image exactly. Morning. The squat glass jar is now full of real Freddo chocolate bars in their purple wrappers with the little cartoon frog on each, packed upright, with a fresh plain white sticker on its front, blank. The big hand of the person from the attached Character, orange hi-vis cuff at the wrist, hangs stopped in mid-air just above the jar's open mouth; one ten pence coin sits in the white saucer beside it. Pale morning window light from behind, the orange heat lamp from the right. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+  "character": "Barry"
+ },
+ {
+  "kind": "edit",
+  "key": "BR7-23-street",
+  "model": "Nano Banana 2.1",
+  "aspect": "16:9",
+  "numOutputs": 2,
+  "referenceImages": [
+   "/home/kai/.cache/br7-refs/BRH4-b-f-a.jpg",
+   "/home/kai/.cache/br7-refs/BR7-06-r2-b.jpg"
+  ],
+  "outPath": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-23-street.jpg",
+  "why": "Kai 2026-12-04: Red and Blue on the bank's steps is 'a bit obvious' (frame 12)",
+  "prompt": "Keep the camera, the street, the two crowds, the smoke and the light of the first attached image exactly, with the crowds dressed and mixed like the second. Dusk, from behind the two crowds: red flare smoke over the left half, blue over the right, a real English town mix of people in both, every back to us, all facing the bank's wide front steps at the end of the street. The steps are bare stone, with a line of metal crowd barriers along the bottom and one police officer in a dark navy tunic standing at them. Fists and blank cardboard placards up on both sides. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks."
+ }
+]

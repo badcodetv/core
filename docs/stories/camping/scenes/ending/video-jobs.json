@@ -1,0 +1,71 @@
+{
+ "option": "a",
+ "skip": [
+  7,
+  11,
+  19,
+  20
+ ],
+ "why": "Kai 2026-12-04: 'let's go to the fastest please, yeah I'd say go for it'",
+ "extra": [
+  {
+   "key": "06-r2",
+   "n": 6,
+   "still": "EN3-F7-b",
+   "motion": "The camera does not move. One continuous shot. Both men stay standing straight at the barrel, shoulders square, their heads staying above the top of the frame the whole time. The man on the left lifts one hand off the rim and points down into the fire, then rests it back on the rim. The flames flicker low inside the barrel and a few sparks rise.\n\nSound: fire crackling, rain. No speech, no music.\n\nThanks.",
+   "why": "Clip check 2026-12-04: in 06 the man on the right leaned down into frame and showed his face; Kai's storyboard r1 note: bodies bigger, no faces"
+  },
+  {
+   "key": "03-r2",
+   "n": 3,
+   "still": "EN4-F3-fix2-b",
+   "motion": "The camera does not move. One continuous shot. The man in the tent keeps his hand in his hair, looks toward the shadow on the left, and says, bewildered: \"I've got no fucking idea where I am.\" Rain falls outside. The shadow on the tent wall stays where it is.\n\nSound: his voice, rain on the tent. No music.\n\nThanks.",
+   "why": "Lip-sync rule (docs/rules/voices.md): a dubbed talking clip carries the exact line; r1 said only 'a few words'"
+  },
+  {
+   "key": "04-r2",
+   "n": 4,
+   "still": "EN4-F4-fix-b",
+   "motion": "The camera does not move. One continuous shot. The hooded man in the foreground, his back to us, says: \"Hang on, what year do you think it is?\" The man in the tent looks at him and answers, condescending: \"Twenty twenty-six, of course.\" Rain falls on the wet tarmac and the far lamp posts glow.\n\nSound: two men's voices, rain. No music.\n\nThanks.",
+   "why": "Lip-sync rule (docs/rules/voices.md): a dubbed talking clip carries the exact line; r1 said only 'a few words'"
+  },
+  {
+   "key": "05-r2",
+   "n": 5,
+   "still": "EN1-E4a-b",
+   "motion": "The camera does not move. One continuous shot. The man in the tent listens in silence to someone off screen, his face slowly falling, then says quietly: \"What do you mean?\"\n\nSound: a voice off screen, then his, rain on the tent. No music.\n\nThanks.",
+   "why": "Lip-sync rule (docs/rules/voices.md): a dubbed talking clip carries the exact line; r1 said only 'a few words'"
+  },
+  {
+   "key": "09-r2",
+   "n": 9,
+   "still": "EN1-E8c-a",
+   "motion": "The camera does not move. One continuous shot. The man on the left rubs his tired face and stays quiet. The man on the right in the beanie smiles a little, nods toward the tents behind them and says: \"Course, mate, I've got space in other tents. Have mine.\" The fire flickers between them and rain falls.\n\nSound: his voice, fire crackling, rain. No music.\n\nThanks.",
+   "why": "Lip-sync rule (docs/rules/voices.md): a dubbed talking clip carries the exact line; r1 said only 'a few words'"
+  },
+  {
+   "key": "13-r2",
+   "n": 13,
+   "still": "EN1-E9b-b",
+   "motion": "The camera does not move. One continuous shot. The man in the bed turns his head from the window, eyes wide, pushes himself up on one arm and says, shocked: \"What the fuck?\" Rain streaks run down the glass behind him.\n\nSound: his voice, soft rain on glass. No music.\n\nThanks.",
+   "why": "Lip-sync rule (docs/rules/voices.md): a dubbed talking clip carries the exact line; r1 said only 'a few words'"
+  },
+  {
+   "key": "03-r3",
+   "n": 3,
+   "still": "EN4-F3-fix2-b",
+   "motion": "The camera does not move. One continuous shot. The man in the tent drags his hand down through his hair, his eyes darting around the tent, then he turns his face toward the shadow on the left and says, frowning and bewildered: \"I've got no fucking idea where I am.\" His eyebrows rise and his jaw works as he speaks. Rain falls outside; the shadow on the tent wall stays still.\n\nSound: his voice, rain on the tent. No music.\n\nThanks.",
+   "why": "Scanner on 03-r2: face almost frozen while speaking"
+  },
+  {
+   "key": "09-r3",
+   "n": 9,
+   "still": "EN1-E8c-a",
+   "motion": "The camera does not move. One continuous shot. The man on the left rubs his tired face and stays quiet. The man on the right in the beanie turns his face toward the camera a little, smiles, and says clearly, his mouth opening wide on each word: \"Course, mate, I've got space in other tents. Have mine.\" The fire flickers between them and rain falls.\n\nSound: his voice, fire crackling, rain. No music.\n\nThanks.",
+   "why": "Scanner on 09-r2: mouth under-articulates the line"
+  }
+ ],
+ "trim": {
+  "14": "use 0-5 s: the street redraws after about 5 s (bus vanishes, umbrellas appear)"
+ }
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "n": "01",
+  "name": "plan",
+  "k": 2,
+  "character": null
+ },
+ {
+  "n": "02",
+  "name": "caf\u00e9: the papers",
+  "k": 2,
+  "character": null
+ },
+ {
+  "n": "03",
+  "name": "caf\u00e9: Barry's back",
+  "k": 2,
+  "character": "Barry"
+ },
+ {
+  "n": "04",
+  "name": "caf\u00e9: the rent letter",
+  "k": 2,
+  "character": null
+ },
+ {
+  "n": "05",
+  "name": "caf\u00e9: through the window",
+  "k": 2,
+  "character": null
+ },
+ {
+  "n": "06",
+  "name": "street: Denise shouts",
+  "k": 2,
+  "character": "Denise"
+ },
+ {
+  "n": "07",
+  "name": "street: Barry shouts",
+  "k": 2,
+  "character": "Barry"
+ },
+ {
+  "n": "08",
+  "name": "street: Barry spots her",
+  "k": 2,
+  "character": "Barry"
+ },
+ {
+  "n": "09",
+  "name": "street: Denise nods back",
+  "k": 2,
+  "character": "Denise"
+ },
+ {
+  "n": "10",
+  "name": "vault: the door opens on nothing",
+  "k": 3,
+  "character": null
+ },
+ {
+  "n": "11",
+  "name": "vault: the first bundle goes down",
+  "k": 3,
+  "character": null
+ },
+ {
+  "n": "12",
+  "name": "vault: the shelves full",
+  "k": 3,
+  "character": null
+ },
+ {
+  "n": "13",
+  "name": "vault: still wet",
+  "k": 3,
+  "character": null
+ },
+ {
+  "n": "14",
+  "name": "vault: the paying-in slip",
+  "k": 3,
+  "character": null
+ },
+ {
+  "n": "15",
+  "name": "estate agent's: the keys",
+  "k": 2,
+  "character": null
+ },
+ {
+  "n": "16",
+  "name": "caf\u00e9: twenty p",
+  "k": 2,
+  "character": "Barry"
+ }
+]

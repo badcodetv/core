@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-17-fredo10-b.jpg",
+ "made": "2026-12-04T19:13:40.613Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the framing of the first attached image exactly: late afternoon in the same café as the attached references: a mustard-yellow formica counter with a chrome edge, pale teal wall tiles, a steel tea urn, a kitchen hatch with an orange heat lamp, red and brown sauce bottles. Low on the counter behind the till, 50mm lens, the chrome corner of the till soft at the left edge. A squat glass jar of small chocolate bars in plain unprinted gold foil, an old handwritten card sticker on its front, blank. The big hand of the person from the attached Character, orange hi-vis cuff at the wrist, is already in the jar, lifting one bar out; a ten pence coin sits in the white saucer beside it. Warm afternoon window light from behind, the orange heat lamp raking from the right. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h storyboard: Fredo jar at 10p, the plant (replaces 7g's talking shot, which had a different café and real branding)",
+ "parent": "/home/kai/.cache/br7-refs/BR7-16a-f-b.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br7-refs/BR7-16a-f-b.jpg",
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg"
+  ],
+  "character": "Barry"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "4a3429c6-41e5-4e9b-9ff1-c10eeaebe7b3"
+}

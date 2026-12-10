@@ -1,0 +1,3 @@
+FAIL  BR7-06a-f-b.jpg  (gemini-3.5-flash)
+   ✗ text: Readable lettering 'IAN BANK' on the distant building facade. [top center background] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ stray-gaze: Multiple background extras stare directly into the camera lens. [right side crowd] → fix: give the extras a task facing away; regenerate

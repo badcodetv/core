@@ -1,0 +1,22 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-17-EN3-E12w-a.mp4": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "text",
+    "fail": true,
+    "evidence": "Clear readable store sign text 'Waitrose' displayed.",
+    "where": "top center storefront",
+    "fix": "blur in the edit or re-roll"
+   },
+   {
+    "id": "ai-look",
+    "fail": true,
+    "evidence": "Synthetic aesthetic visible in lighting and motion rendering.",
+    "where": "entire frame",
+    "fix": "follow the story's look; simpler action; re-roll"
+   }
+  ]
+ }
+}

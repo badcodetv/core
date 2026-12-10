@@ -79,12 +79,12 @@ and Mr Blue on the bank's steps, a megaphone each. (BRH street pick)
 - **NARRATOR:** Then give both sides something to shout about. → **Give both sides something to shout about.**
   [7g, changed: "Then" dropped, since the line before it has gone]
 
-**6.** Denise in the red smoke, apron still on, shouting across the gap. (new)
-- **DENISE:** Get off our streets, you Nazi scum! [7g crowd line, changed: now Denise's; "fucking Nazi bastards" →
+**6.** Inside the red crowd: Denise is one of many, a couple of rows back, fist up with everyone. (new; Kai 2026-12-04: they're in the crowd, not leading it)
+- **RED CROWD**, Denise's voice among them: Get off our streets, you Nazi scum! [7g crowd line, changed: now Denise's; "fucking Nazi bastards" →
   "Nazi scum", Kai's words]
 
-**7.** Barry in the blue smoke, in his hi-vis, shouting back. (new)
-- **BARRY:** Stop the boats! We're not Nazis, we're skint, you posh little wankers! [7g crowd line, now Barry's;
+**7.** Inside the blue crowd: Barry is one of many, pointing with everyone. (new)
+- **BLUE CROWD**, Barry's voice among them: Stop the boats! We're not Nazis, we're skint, you posh little wankers! [7g crowd line, now Barry's;
   "Stop the boats!" new, Kai's words]
 
 **8.** They clock each other across the gap. His chin lifts: the nod you give a mate. One nod back. (new; d6)

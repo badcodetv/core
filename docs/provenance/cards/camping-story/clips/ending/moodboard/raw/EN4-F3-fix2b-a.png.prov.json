@@ -1,0 +1,26 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN4-F3-fix2b-a.png",
+ "made": "2026-12-04T19:21:27.698Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the first image's tent, camera, light, rain, bare wet ground at the left edge and the long shadow on the tent wall. Seat the man from the third image inside the tent, with his face and hair, in the pose and expression of the man in the second image: one hand pushed into his hair, mouth a little open, bewildered. Same jacket and blanket as the first image. Compose for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai storyboard r2 note, frame 3: frame 1's composition with frame 3's face and hand; pass 2 alternative with the original pose attached too",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN4-F1-a.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN4-F1-a.png",
+   "/home/kai/.cache/badcode-camping-ending/refs/EN3-F3-a.png",
+   "/home/kai/.cache/badcode-camping-ending/refs/tarquin-sheet.jpg"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "1848abdc-5706-437f-88e2-8528b02c4d9c"
+}

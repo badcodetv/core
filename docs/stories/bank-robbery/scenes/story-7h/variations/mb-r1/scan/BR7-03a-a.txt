@@ -1,0 +1,1 @@
+PASS  BR7-03a-a.jpg  (gemini-3.5-flash)

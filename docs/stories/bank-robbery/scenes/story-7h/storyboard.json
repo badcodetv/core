@@ -1,0 +1,368 @@
+{
+ "acts": [
+  {
+   "id": "plan",
+   "title": "1. The plan"
+  },
+  {
+   "id": "cafe",
+   "title": "2. The café"
+  },
+  {
+   "id": "street",
+   "title": "3. The street"
+  },
+  {
+   "id": "vault",
+   "title": "4. The vault"
+  },
+  {
+   "id": "later",
+   "title": "5. Later"
+  },
+  {
+   "id": "end",
+   "title": "6. The ending"
+  }
+ ],
+ "frames": [
+  {
+   "n": 1,
+   "act": "plan",
+   "title": "The bulb on the plan",
+   "stills": [
+    "BR7-01a-b"
+   ],
+   "line": "NARRATOR: This lot wear helmets. Nobody's ever looked at them.",
+   "status": "new",
+   "move": "The bulb swings on; its light sweeps the chalk plan."
+  },
+  {
+   "n": 2,
+   "act": "plan",
+   "title": "The four at the table",
+   "stills": [
+    "BRH1-b-f-a"
+   ],
+   "line": "GUV'NOR: The distraction outside the bank is ready to go. All eyes will be on that protest.",
+   "status": "have",
+   "move": "The Guv'nor taps the board; three visors turn to him."
+  },
+  {
+   "n": 3,
+   "act": "plan",
+   "title": "Red and Blue",
+   "stills": [
+    "BRH2-a-f-a"
+   ],
+   "line": "GUV'NOR (off): We just stroll right in the side. Easy peasy.",
+   "status": "have",
+   "move": "Red and Blue turn their visors away from each other."
+  },
+  {
+   "n": 4,
+   "act": "plan",
+   "title": "Mr Black-and-White's papers",
+   "stills": [
+    "BRH3-a"
+   ],
+   "line": "MR RED: Good job with those headlines, old boy.",
+   "status": "have",
+   "move": "He lifts the two front pages; the slap carries into the café."
+  },
+  {
+   "n": 5,
+   "act": "cafe",
+   "title": "The papers on the counter",
+   "stills": [
+    "BR7-02-r2-a"
+   ],
+   "line": "BARRY: Nine hundred quid. For a box room. / DENISE: Mine's gone up again. The café and the flat.",
+   "status": "new",
+   "move": "The papers land; his hand smooths his, her spatula pins hers."
+  },
+  {
+   "n": 6,
+   "act": "cafe",
+   "title": "Barry's back",
+   "stills": [
+    "BR7-03a-a"
+   ],
+   "line": "BARRY: Another boat last night. Where are they all going to live? 'Cause it ain't round here. I can't afford round here.",
+   "status": "new",
+   "move": "Denise pours; steam; Barry shifts on his stool."
+  },
+  {
+   "n": 7,
+   "act": "cafe",
+   "title": "The rent letter",
+   "stills": [
+    "BR7-04-r2-a"
+   ],
+   "line": "DENISE: It's not the boats, Barry, it's the landlord. Put mine up twice this year. And the council's put my rates up for the privilege.",
+   "status": "new",
+   "move": "His finger taps the letter; her plate lands."
+  },
+  {
+   "n": 8,
+   "act": "cafe",
+   "title": "The urn",
+   "stills": [
+    "BR7-19-urn-a",
+    "BR7-19-urn-b"
+   ],
+   "line": "BARRY: You sound like my daughter. / DENISE: Your daughter's right. She still lives with you.",
+   "status": "new",
+   "move": "Steam climbs; the mug fills.",
+   "flag": "New still: pick a take. urn-b has no sauce bottles (minor)."
+  },
+  {
+   "n": 9,
+   "act": "cafe",
+   "title": "The empty tables",
+   "stills": [
+    "BR7-20-tables-a",
+    "BR7-20-tables-b"
+   ],
+   "line": "(the row runs on under it; optional, a spare cutaway)",
+   "status": "new",
+   "move": "Steam drifts in the heat-lamp glow.",
+   "flag": "New still: pick a take, or cut the frame"
+  },
+  {
+   "n": 10,
+   "act": "cafe",
+   "title": "The Fredo jar at 10p",
+   "stills": [
+    "BR7-17-fredo10-a",
+    "BR7-17-fredo10-b"
+   ],
+   "line": "BARRY: Least something's still cheap.",
+   "status": "new",
+   "move": "His hand lifts one bar out; the 10p card is drawn in the edit.",
+   "flag": "New still: pick a take"
+  },
+  {
+   "n": 11,
+   "act": "cafe",
+   "title": "The bank through the window",
+   "stills": [
+    "BR7-18-bank-a",
+    "BR7-18-bank-b"
+   ],
+   "line": "NARRATOR: Both of them are right. Neither of them is looking at the bank.",
+   "status": "new",
+   "move": "Barriers go up across the road; push in on the bank.",
+   "flag": "New still: pick a take. bank-b: scribbles on a wall box (top left)."
+  },
+  {
+   "n": 12,
+   "act": "street",
+   "title": "The street",
+   "stills": [
+    "BRH4-b-f-a"
+   ],
+   "line": "NARRATOR: Give both sides something to shout about. (megaphones squawk; both halves roar)",
+   "status": "have",
+   "move": "Smoke rolls; the crowds surge a step."
+  },
+  {
+   "n": 13,
+   "act": "street",
+   "title": "Denise in the red crowd",
+   "stills": [
+    "BR7-06-r2-b"
+   ],
+   "line": "RED CROWD, Denise among them: Get off our streets, you Nazi scum!",
+   "status": "new",
+   "move": "Fists pump with the chant; she's one of them."
+  },
+  {
+   "n": 14,
+   "act": "street",
+   "title": "Barry in the blue crowd",
+   "stills": [
+    "BR7-07-r2-b"
+   ],
+   "line": "BLUE CROWD, Barry among them: Stop the boats! We're not Nazis, we're skint, you posh little wankers!",
+   "status": "new",
+   "move": "Arms jab across the gap; blue smoke."
+  },
+  {
+   "n": 15,
+   "act": "street",
+   "title": "Barry spots her",
+   "stills": [
+    "BR7-08-r2-a"
+   ],
+   "line": "(the roar drops to a drum)",
+   "status": "new",
+   "move": "His chin lifts: the nod you give a mate."
+  },
+  {
+   "n": 16,
+   "act": "street",
+   "title": "Denise nods back",
+   "stills": [
+    "BR7-09-r2-a"
+   ],
+   "line": "NARRATOR: They agree on the first line; only the blame was bought and paid for.",
+   "status": "new",
+   "move": "Eyes to heaven, one nod back."
+  },
+  {
+   "n": 17,
+   "act": "street",
+   "title": "The side door",
+   "stills": [
+    "BRH5-v-b"
+   ],
+   "line": "NARRATOR: Everyone's watching the front door. Nobody's watching the side one. (crack, under a 'Scum!')",
+   "status": "have",
+   "move": "The crowbar levers; the door gives; the policeman never turns."
+  },
+  {
+   "n": 18,
+   "act": "vault",
+   "title": "The vault opens on nothing",
+   "stills": [
+    "BR7-10a-a"
+   ],
+   "line": "(silence; the drum stops)",
+   "status": "new",
+   "move": "Torch beams sweep bare shelves; the two visors turn to each other."
+  },
+  {
+   "n": 19,
+   "act": "vault",
+   "title": "The first bundle goes down",
+   "stills": [
+    "BR7-11a-b"
+   ],
+   "line": "NARRATOR: Most people rob a bank to get money out.",
+   "status": "new",
+   "move": "The glove pats the bundle square and lets go."
+  },
+  {
+   "n": 20,
+   "act": "vault",
+   "title": "The shelves full",
+   "stills": [
+    "BR7-12a-b",
+    "BR7-12c-b"
+   ],
+   "line": "NARRATOR: This lot print the money... then pay it in.",
+   "status": "new",
+   "move": "The last bundle goes in; the shelves are full.",
+   "flag": "Two takes picked in round 1: choose one"
+  },
+  {
+   "n": 21,
+   "act": "vault",
+   "title": "Still wet",
+   "stills": [
+    "BR7-13c-b"
+   ],
+   "line": "BLACK-AND-WHITE: Still wet. / GUV'NOR (off): Put it at the back.",
+   "status": "new",
+   "move": "He tilts the bundle in his torch; the drip swells."
+  },
+  {
+   "n": 22,
+   "act": "vault",
+   "title": "The paying-in slip",
+   "stills": [
+    "BR7-14a-b"
+   ],
+   "line": "(no words; the pen scratches)",
+   "status": "new",
+   "move": "The pen writes; a 1 and noughts run off the edge of the box (drawn in the edit)."
+  },
+  {
+   "n": 23,
+   "act": "vault",
+   "title": "Out past the policeman",
+   "stills": [
+    "BRH10-a"
+   ],
+   "line": "POLICEMAN: Evening. / GUV'NOR: Evening.",
+   "status": "have",
+   "move": "They walk out past him.",
+   "flag": "Kai's look-test pick BRH10-a."
+  },
+  {
+   "n": 24,
+   "act": "later",
+   "title": "One successful bank robbery later",
+   "stills": [],
+   "line": "NARRATOR: One successful bank robbery later.",
+   "status": "edit",
+   "move": "A black card, white type."
+  },
+  {
+   "n": 25,
+   "act": "later",
+   "title": "The estate agent's",
+   "stills": [
+    "BR7-15b-a"
+   ],
+   "line": "NARRATOR: The new money gets to him first. He buys before the prices catch up. He's not a thief. He's just early.",
+   "status": "new",
+   "move": "The keys jingle; the prices roll up like a fruit machine (drawn in the edit)."
+  },
+  {
+   "n": 26,
+   "act": "end",
+   "title": "Twenty p",
+   "stills": [
+    "BR7-16a-f-b"
+   ],
+   "line": "BARRY: Twenty p?",
+   "status": "new",
+   "move": "His hand stops over the jar; the 20p sticker is drawn in the edit."
+  },
+  {
+   "n": 27,
+   "act": "end",
+   "title": "Through the window, again",
+   "stills": [
+    "BR7-05-r2-a"
+   ],
+   "line": "BARRY: Bloody boats. / DENISE: Bloody landlord.",
+   "status": "new",
+   "move": "Each turns a page; neither looks up."
+  },
+  {
+   "n": 28,
+   "act": "end",
+   "title": "The policeman",
+   "stills": [],
+   "line": "NARRATOR: Take a pound off someone and they call the police.",
+   "status": "have",
+   "move": "Frame 17 again: his back.",
+   "reuse": 17
+  },
+  {
+   "n": 29,
+   "act": "end",
+   "title": "The sink",
+   "stills": [
+    "G7-sink"
+   ],
+   "line": "NARRATOR: Make every pound they've got worth less, and there's no law for that one, mate.",
+   "status": "have",
+   "move": "7g's clip, as cut."
+  },
+  {
+   "n": 30,
+   "act": "end",
+   "title": "badcode",
+   "stills": [
+    "G7-neon"
+   ],
+   "line": "",
+   "status": "have",
+   "move": "7g's neon, two seconds."
+  }
+ ]
+}

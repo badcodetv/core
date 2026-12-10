@@ -1,0 +1,2 @@
+FAIL  BR7-09b-f-a.jpg  (gemini-3.5-flash)
+   ✗ stray-gaze: Background extra in black hood on far left stares directly into camera lens. [top-left quarter] → fix: give the extras a task facing away; regenerate

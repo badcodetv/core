@@ -1,0 +1,25 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-21-freddo10-b.jpg",
+ "made": "2026-12-04T19:55:11.752Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Keep the framing, the hand, the till, the saucer and the café of the first attached image exactly. The squat glass jar is now full of real Freddo chocolate bars in their purple wrappers with the little cartoon frog on each, packed upright, with a handwritten card sticker on its front, blank. The big hand of the person from the attached Character, orange hi-vis cuff at the wrist, is already in the jar, lifting one Freddo out; a ten pence coin sits in the white saucer. Warm afternoon window light from behind, the orange heat lamp raking from the right. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai 2026-12-04: real Freddos in the jar (frame 10)",
+ "parent": "/home/kai/.cache/br7-refs/BR7-17-fredo10-a.jpg",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/br7-refs/BR7-17-fredo10-a.jpg",
+   "/home/kai/.cache/br7-refs/BR7-03a-a.jpg"
+  ],
+  "character": "Barry"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "1666165e-2323-44c1-a4ce-ec424aab9e35"
+}

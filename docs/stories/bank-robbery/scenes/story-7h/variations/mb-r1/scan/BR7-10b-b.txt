@@ -1,0 +1,2 @@
+FAIL  BR7-10b-b.jpg  (gemini-3.5-flash)
+   ✗ missing: The second man lacks a full-face helmet with a down visor as requested. [center-right] → fix: name the missing person or prop early in the prompt; regenerate

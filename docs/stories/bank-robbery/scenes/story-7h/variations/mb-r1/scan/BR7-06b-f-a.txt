@@ -1,0 +1,2 @@
+FAIL  BR7-06b-f-a.jpg  (gemini-3.5-flash)
+   ✗ stray-gaze: An extra in the background crowd breaks scene immersion by looking directly into the camera lens. [top-right quarter] → fix: give the extras a task facing away; regenerate

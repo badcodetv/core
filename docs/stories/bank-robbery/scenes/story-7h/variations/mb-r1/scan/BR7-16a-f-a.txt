@@ -1,0 +1,2 @@
+FAIL  BR7-16a-f-a.jpg  (gemini-3.5-flash)
+   ✗ anatomy: Hand structure is warped with thumb positioned between upper and lower fingers. [top right quarter] → fix: re-roll; if one small figure, crop or blur it

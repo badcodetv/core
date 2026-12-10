@@ -57,3 +57,16 @@
 - **Frame 15:** "cut the date in it looks very blatant here... a better job of the newspaper".
 - **Frame 18:** "Tarquin should just give Bob a hug. That's all that should happen. And then I think we cut to bad code car. And we're out of here."
 - **Storyboard r2:** all 13 notes answered with 15 new takes (3 dropped: an extra figure, two faces that read as real actors). Round 1 notes moved off the live page to feedback/storyboard-r1-live/ so they don't land on renumbered frames.
+
+## 2026-12-04: storyboard round 2, Kai's notes on frames 1–4, and "this all looks great"
+
+- Kai: "So, just the shadow here is enough… Can we get rid of the silhouette?" (frame 1) → **EN4-F1-a** (figure gone, shadow kept; scan pass).
+- Kai: "The silhouette here should be stood like the shadow is and to the right rather than leaning over into the tent" (frame 2) → **EN4-F2-b** (upright, right of the doorway; scan pass).
+- Kai: "This should be the same as the first scene in terms of composition… a really good facial expression and a really good hand" (frame 3) → **EN4-F3-fix2-b**, made from EN4-F1-a. 3 passes: every other take was flagged as a real actor's likeness (a different actor each time); this one was not. Its eyeline flag is wrong for the story (Bob is on the left).
+- Kai: "this is a great composition, it's just the background… we've grown a bush" (frame 4) → **EN4-F4-fix-b** (car park tarmac and lamp posts; pass 1 had added a readable supermarket sign, so it was redone).
+- Kai on frames 5–20: "I think we should cut this, like this all looks great." No picks made, so Claude chose the takes: frame 6 **EN3-F7-b** (flames stay in the barrel), 10 **EN3-F12b-a** (whole body in shot), 12 **EN3-F13a-a** (Tower Bridge clearest), 15 **EN3-F15-a** (near-identical pair).
+
+## 2026-12-04: animation, the fastest way
+
+- Kai: "let's go to the fastest please, yeah I'd say go for it". One motion per frame (`animation-options.json`, camera locked, small natural motion; talking frames move the mouth for dubbing later), 16 Omni 1.2 Flash clips of 8 s through the pool. Skipped: 7 and 19 (already in the cut), 11 and 20 (made in the edit).
+- Clips (2026-12-04, 18 min, all 16 made, none refused). QA scan: 12 pass; flags kept on purpose: 17 Waitrose sign (story rule), 14 Underground sign. Claude's own check: **06** showed a face (re-made as **06-r2**, heads out of frame, scan pass); **14** redraws after ~5 s, so it is trimmed to 0–5 s in the cut; **03** scanner says the lips don't shape the words (the line is dubbed; cut away if it won't match); **15** "slightly synthetic hands" left as it is.

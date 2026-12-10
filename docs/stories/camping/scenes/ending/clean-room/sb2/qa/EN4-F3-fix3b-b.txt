@@ -1,0 +1,2 @@
+FAIL  EN4-F3-fix3b-b.png  (gemini-3.5-flash)
+   ✗ famous-face: Face clearly resembles actor Sean Bean. [center] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate

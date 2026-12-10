@@ -1,0 +1,2 @@
+FAIL  BR7-04a-f-a.jpg  (gemini-3.5-flash)
+   ✗ text: Readable text on background menu board such as 'CHICKEN' and 'DESSERT'. [top-right background] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

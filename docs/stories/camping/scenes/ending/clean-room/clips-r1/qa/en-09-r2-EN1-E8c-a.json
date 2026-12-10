@@ -1,0 +1,22 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/video/en-09-r2-EN1-E8c-a.mp4": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "lip-sync",
+    "fail": true,
+    "evidence": "Mouth movement on the right character under-articulates spoken audio line.",
+    "where": "man on right",
+    "fix": "lip-sync-dub skill: re-time the voice; cut away if it can't match"
+   },
+   {
+    "id": "lips",
+    "fail": true,
+    "evidence": "Lip shapes do not match all spoken phonetic sounds accurately.",
+    "where": "man on right",
+    "fix": "face the camera more; re-roll the talking clip"
+   }
+  ]
+ }
+}

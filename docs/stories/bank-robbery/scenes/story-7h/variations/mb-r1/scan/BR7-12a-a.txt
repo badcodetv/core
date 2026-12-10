@@ -1,0 +1,2 @@
+FAIL  BR7-12a-a.jpg  (gemini-3.5-flash)
+   ✗ text: Faint readable numbers and currency symbols visible on banknote stacks. [bottom-right shelf area] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

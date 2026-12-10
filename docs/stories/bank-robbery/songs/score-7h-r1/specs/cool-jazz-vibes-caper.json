@@ -1,0 +1,17 @@
+{
+  "style": "cool jazz, small combo instrumental, soft vibraphone lead in upper register, quiet walking upright bass low, brushed snare and ride cymbal, sparse cup-muted trumpet answering phrases, 100 BPM, sly, understated, steady dynamics, one even groove, open midrange, dry intimate mix",
+  "exclude": "vocals, scat, choir, big band shouts, drum fills, crescendos, drum solo, extended solos, saxophone, piano, big finale, key change",
+  "lyrics": "",
+  "model": "v6",
+  "variety": "off",
+  "weirdness": [
+    25
+  ],
+  "styleInfluence": 75,
+  "vocalGender": null,
+  "durationSec": 160,
+  "maxMode": false,
+  "title": "br7h-score-cool-jazz-vibes-caper",
+  "mode": "custom",
+  "workspace": "bank-robbery-Jack"
+}

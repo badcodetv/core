@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-15b-b.jpg",
+ "made": "2026-12-04T16:24:03.567Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Locked-off shot down in the wet gutter beside the kerb of a run-down English high street at night, 50mm lens, a rain puddle blurred across the bottom right corner. Four ordinary men in black suits and white shirt collars stand shoulder to shoulder with their backs to us, gazing into a small estate agent's window crowded with plain blank property cards in glowing acrylic pockets. Each wears a scuffed, plain matt full-face motorcycle helmet in one flat colour, pink, red, blue and a small black-and-white check, with leather gloves to match. The pink-helmeted man in a long black overcoat has lifted a ring of house keys beside his helmet, about to shake it. Icy blue-white light from the window silhouettes the four; a red neon strip over the takeaway next door spills a red edge down their right sides, their shadows falling left across the pavement. Colours: neon red, pink, ink black. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 15 estate agent's keys (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "bc91c190-e284-47d1-ab5c-7c03382bdb60"
+}

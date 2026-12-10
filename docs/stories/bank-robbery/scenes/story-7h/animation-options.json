@@ -1,0 +1,671 @@
+{
+ "sequence_notes": [
+  {
+   "rule": "Omni's camera is locked; Premiere does every push and pull, eased.",
+   "why": "hybrid method",
+   "source": "docs/video-fx/hybrid-method.md"
+  },
+  {
+   "rule": "No mouth mimes a dubbed line: voices go over hands, backs, crowds and helmets.",
+   "why": "7h quality bar",
+   "source": "restructure-r1/quality-audit.md"
+  },
+  {
+   "rule": "Every word, price and nought is drawn in ffmpeg.",
+   "why": "the model can't write",
+   "source": "scene-animation"
+  },
+  {
+   "rule": "Nothing falls on screen: the drip and the coin leave frame or land at once.",
+   "why": "no physics in the model",
+   "source": "scene-animation"
+  }
+ ],
+ "frames": [
+  {
+   "n": 1,
+   "job": "Open cold on the job, before we know who.",
+   "options": [
+    {
+     "id": "1A",
+     "label": "Swinging bulb",
+     "idea": "The bulb swings, its light sliding back and forth over the plan; the glove lets go of the cord.",
+     "lanes": [
+      "Veo: bulb, light, glove.",
+      "Premiere: none.",
+      "ffmpeg: open on 0.5 s of black and the click."
+     ],
+     "veo_prompt": "The camera does not move. The bare bulb swings slowly on its cord, its amber light sliding back and forth across the chalk plan and the brick. The pink glove lets go of the cord and leaves frame. One continuous shot. The camera does not move.",
+     "cut": "in from black on the click; out on 'looked at them'",
+     "seconds": 7,
+     "risk": "low"
+    },
+    {
+     "id": "1B",
+     "label": "Swing and push",
+     "idea": "1A, plus a slow eased push towards the arrow at the side door.",
+     "lanes": [
+      "Veo: as 1A.",
+      "Premiere: 6% push to the arrow."
+     ],
+     "veo_prompt": "The camera does not move. The bare bulb swings slowly on its cord, its amber light sliding back and forth across the chalk plan. One continuous shot. The camera does not move.",
+     "cut": "as 1A",
+     "seconds": 7,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "job": "Meet the gang; the Guv'nor runs it.",
+   "options": [
+    {
+     "id": "2A",
+     "label": "The tap",
+     "idea": "The Guv'nor taps the crowbar on the table twice; the three other helmets turn to him.",
+     "lanes": [
+      "Veo: one action, three small head turns.",
+      "Premiere: none."
+     ],
+     "veo_prompt": "The camera does not move. The man in the pink helmet taps his crowbar twice on the table. The three other helmets turn towards him and hold still. The bulb sways a little. One continuous shot. The camera does not move.",
+     "cut": "cut on the second tap",
+     "seconds": 7,
+     "risk": "medium: four figures, keep the turns small"
+    },
+    {
+     "id": "2B",
+     "label": "Only the light",
+     "idea": "Nobody moves; the bulb sways and the light slides over four visors.",
+     "lanes": [
+      "Veo: the bulb only.",
+      "Premiere: slow push in."
+     ],
+     "veo_prompt": "The camera does not move. The bulb sways slowly on its cord and its light slides across four dark visors. The four men sit perfectly still. One continuous shot. The camera does not move.",
+     "cut": "as the line",
+     "seconds": 7,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "job": "The two enemies, who are on the same job.",
+   "options": [
+    {
+     "id": "3A",
+     "label": "The sulk",
+     "idea": "Red and Blue, helmet to helmet, each turns his visor away from the other at the same moment.",
+     "lanes": [
+      "Veo: two head turns."
+     ],
+     "veo_prompt": "The camera does not move. The man in the red helmet and the man in the blue helmet both turn their heads away from each other at the same moment, slowly, and hold. One continuous shot. The camera does not move.",
+     "cut": "on 'Easy peasy'",
+     "seconds": 6,
+     "risk": "low"
+    },
+    {
+     "id": "3B",
+     "label": "Megaphones up",
+     "idea": "Each lifts a megaphone towards the other's helmet.",
+     "lanes": [
+      "Veo: two arm lifts."
+     ],
+     "veo_prompt": "The camera does not move. The man in the red helmet and the man in the blue helmet each lift a megaphone and point it at the other's visor, and hold. One continuous shot. The camera does not move.",
+     "cut": "on 'Easy peasy'",
+     "seconds": 6,
+     "risk": "medium: props in hands"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "job": "The man who writes both papers.",
+   "options": [
+    {
+     "id": "4A",
+     "label": "The lift",
+     "idea": "He raises the two papers a little higher, side by side, and holds them.",
+     "lanes": [
+      "Veo: one lift.",
+      "Sound: the slap lands on the cut to 5."
+     ],
+     "veo_prompt": "The camera does not move. The man in the check helmet lifts the two newspapers a little higher, one in each hand, and holds them still. One continuous shot. The camera does not move.",
+     "cut": "cut on 'old boy'; slap over the cut",
+     "seconds": 6,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "job": "The row starts on the counter.",
+   "options": [
+    {
+     "id": "5A",
+     "label": "Hands",
+     "idea": "The corner of one paper settles; his hand smooths the blue paper, her spatula presses the red.",
+     "lanes": [
+      "Veo: two hands.",
+      "Premiere: none."
+     ],
+     "veo_prompt": "The camera does not move. The corner of a newspaper settles flat. The man's hand smooths the blue paper once; the woman's hand presses the spatula flat on the red one. One continuous shot. The camera does not move.",
+     "cut": "in on the slap",
+     "seconds": 7,
+     "risk": "low"
+    },
+    {
+     "id": "5B",
+     "label": "Hands and drift",
+     "idea": "5A with a slow drift right along the counter.",
+     "lanes": [
+      "Veo: as 5A.",
+      "Premiere: 5% drift right."
+     ],
+     "veo_prompt": "The camera does not move. The man's hand smooths the blue paper once; the woman's hand presses the spatula flat on the red one. Steam drifts past. One continuous shot. The camera does not move.",
+     "cut": "as 5A",
+     "seconds": 7,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "job": "His words over his back; she keeps working.",
+   "options": [
+    {
+     "id": "6A",
+     "label": "She pours",
+     "idea": "Denise fills the mug from the urn, steam rising; Barry lifts his mug.",
+     "lanes": [
+      "Veo: two small actions."
+     ],
+     "veo_prompt": "The camera does not move. The woman fills a white mug from the tea urn, steam rising round her. The man on the stool, back to us, lifts his mug and drinks. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 8,
+     "risk": "low"
+    },
+    {
+     "id": "6B",
+     "label": "Steam only",
+     "idea": "Only the steam and her pouring; he stays still.",
+     "lanes": [
+      "Veo: one action."
+     ],
+     "veo_prompt": "The camera does not move. Steam rises from the tea urn as the woman fills a white mug. The man on the stool stays still. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 8,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "job": "The number that hurts, under his finger.",
+   "options": [
+    {
+     "id": "7A",
+     "label": "Tap, tap",
+     "idea": "His finger taps the letter twice; her hand sets the plate down and goes.",
+     "lanes": [
+      "Veo: two hands."
+     ],
+     "veo_prompt": "The camera does not move. The man's finger taps the letter twice. The woman's hand sets the plate of beans down and leaves frame. Steam rises off the beans. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 8,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "job": "A breath in the room under the jab.",
+   "options": [
+    {
+     "id": "8A",
+     "label": "Steam",
+     "idea": "Steam climbs from the urn; the mug under the tap fills.",
+     "lanes": [
+      "Veo: steam and liquid."
+     ],
+     "veo_prompt": "The camera does not move. Steam climbs slowly from the tea urn and the mug under the tap fills with tea. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 6,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "job": "A spare cutaway if the row needs room.",
+   "options": [
+    {
+     "id": "9A",
+     "label": "Haze",
+     "idea": "Steam drifts through the heat-lamp glow; nothing else moves.",
+     "lanes": [
+      "Veo: haze.",
+      "Premiere: slow push."
+     ],
+     "veo_prompt": "The camera does not move. Steam drifts slowly through the orange heat-lamp glow over the empty tables. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 6,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "job": "The plant for the ending.",
+   "options": [
+    {
+     "id": "10A",
+     "label": "He takes one",
+     "idea": "His hand lifts one bar out of the jar and leaves frame.",
+     "lanes": [
+      "Veo: one hand.",
+      "ffmpeg: '10p' on the card."
+     ],
+     "veo_prompt": "The camera does not move. The man's hand lifts one small chocolate bar out of the glass jar and leaves frame. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 6,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "job": "Show the third party the row hides.",
+   "options": [
+    {
+     "id": "11A",
+     "label": "Barriers",
+     "idea": "Across the road the two workmen set a crowd barrier down along the steps; steam on the glass.",
+     "lanes": [
+      "Veo: two small figures far off."
+     ],
+     "veo_prompt": "The camera does not move. Across the road two workmen set a metal crowd barrier down along the bank's steps. Condensation runs slowly down the window. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 7,
+     "risk": "low"
+    },
+    {
+     "id": "11B",
+     "label": "Barriers and push",
+     "idea": "11A with a slow push in on the bank over 'looking at the bank'.",
+     "lanes": [
+      "Veo: as 11A.",
+      "Premiere: 8% push."
+     ],
+     "veo_prompt": "The camera does not move. Across the road two workmen set a metal crowd barrier down along the bank's steps. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 7,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "job": "The trap is set: two angry halves.",
+   "options": [
+    {
+     "id": "12A",
+     "label": "Smoke and surge",
+     "idea": "Red and blue smoke roll across; both crowds surge half a step; fists go up.",
+     "lanes": [
+      "Veo: environment plus crowd."
+     ],
+     "veo_prompt": "The camera does not move. Red and blue smoke roll slowly across the street. Both crowds surge half a step forward and fists go up. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 7,
+     "risk": "medium: crowd"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "job": "She's in it, not leading it.",
+   "options": [
+    {
+     "id": "13A",
+     "label": "The chant",
+     "idea": "The crowd around her pumps fists twice on the chant; red smoke rolls.",
+     "lanes": [
+      "Veo: crowd and smoke."
+     ],
+     "veo_prompt": "The camera does not move. The crowd pumps their fists twice together, shouting across the gap. Red smoke rolls through them. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 6,
+     "risk": "medium: crowd"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "job": "The same anger from the other side.",
+   "options": [
+    {
+     "id": "14A",
+     "label": "The jab",
+     "idea": "The crowd around him jabs pointing arms across the gap twice; blue smoke rolls.",
+     "lanes": [
+      "Veo: crowd and smoke."
+     ],
+     "veo_prompt": "The camera does not move. The crowd jabs their pointing arms across the gap twice together, shouting. Blue smoke rolls through them. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 6,
+     "risk": "medium: crowd"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "job": "The two of them, across the line.",
+   "options": [
+    {
+     "id": "15A",
+     "label": "The nod",
+     "idea": "He catches his breath and gives one small nod across the gap.",
+     "lanes": [
+      "Veo: one small head move."
+     ],
+     "veo_prompt": "The camera does not move. The man catches his breath and gives one small nod across the gap, mouth closed. Blue smoke drifts. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 5,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "job": "They know each other; they're on opposite sides anyway.",
+   "options": [
+    {
+     "id": "16A",
+     "label": "The nod back",
+     "idea": "She rolls her eyes up, then gives one small nod.",
+     "lanes": [
+      "Veo: eyes and one nod."
+     ],
+     "veo_prompt": "The camera does not move. The woman rolls her eyes up, then gives one small reluctant nod across the gap, mouth closed. Red smoke drifts. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 6,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "job": "The real job, ten yards behind a policeman.",
+   "options": [
+    {
+     "id": "17A",
+     "label": "The crack",
+     "idea": "The pink glove leans on the crowbar and the steel door jolts open an inch; the policeman at the alley mouth stays still.",
+     "lanes": [
+      "Veo: one action.",
+      "Sound: the crack under the chant."
+     ],
+     "veo_prompt": "The camera does not move. The man in the pink helmet leans on the crowbar and the steel door jolts open an inch. The policeman at the far end keeps his back to the alley. One continuous shot. The camera does not move.",
+     "cut": "cut on the crack",
+     "seconds": 6,
+     "risk": "medium: prop force"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "job": "Make the audience think they've been beaten to it.",
+   "options": [
+    {
+     "id": "18A",
+     "label": "Sweep and look",
+     "idea": "Both torch beams sweep the bare shelves; then the two helmets turn to each other.",
+     "lanes": [
+      "Veo: two lights, two head turns."
+     ],
+     "veo_prompt": "The camera does not move. Both men sweep their torch beams slowly along the bare steel shelves, then turn their helmets to look at each other, and hold. One continuous shot. The camera does not move.",
+     "cut": "hold 5 s on nothing",
+     "seconds": 8,
+     "risk": "low"
+    },
+    {
+     "id": "18B",
+     "label": "Hold, then sweep",
+     "idea": "Hold still two full seconds, then the beams sweep.",
+     "lanes": [
+      "Veo: timed.",
+      "[00:00-00:02] still; [00:02-00:07] beams sweep."
+     ],
+     "veo_prompt": "The camera does not move. [00:00-00:02] Both men stand perfectly still in the doorway. [00:02-00:07] They sweep their torch beams slowly along the bare steel shelves. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 8,
+     "risk": "low"
+    },
+    {
+     "id": "18C",
+     "label": "Push on nothing",
+     "idea": "Beams only, with a slow push in past them onto the bare shelves.",
+     "lanes": [
+      "Veo: beams.",
+      "Premiere: 8% push."
+     ],
+     "veo_prompt": "The camera does not move. Both men sweep their torch beams slowly along the bare steel shelves. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 8,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "job": "The twist, in one gesture.",
+   "options": [
+    {
+     "id": "19A",
+     "label": "The pat",
+     "idea": "The glove pats the bundle square twice and lifts away, leaving it alone on the steel.",
+     "lanes": [
+      "Veo: one hand."
+     ],
+     "veo_prompt": "The camera does not move. The pink glove pats the bundle of notes square twice and lifts away, leaving it alone on the bare steel shelf. One continuous shot. The camera does not move.",
+     "cut": "the drum stops on the pat",
+     "seconds": 6,
+     "risk": "low"
+    },
+    {
+     "id": "19B",
+     "label": "Pat and hold",
+     "idea": "19A, then hold on the single bundle in silence.",
+     "lanes": [
+      "Veo: as 19A.",
+      "Edit: a 1 s hold."
+     ],
+     "veo_prompt": "The camera does not move. The pink glove pats the bundle of notes square twice and lifts away. The torchlight holds on the bundle. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 7,
+     "risk": "low"
+    },
+    {
+     "id": "19C",
+     "label": "Pat and push",
+     "idea": "19A with a slow push in on the bundle.",
+     "lanes": [
+      "Veo: as 19A.",
+      "Premiere: 6% push."
+     ],
+     "veo_prompt": "The camera does not move. The pink glove pats the bundle of notes square twice and lifts away. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 6,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "job": "The reveal at full size.",
+   "options": [
+    {
+     "id": "20A",
+     "label": "The last one in",
+     "idea": "The last bundle is pushed into the last gap; both step back.",
+     "lanes": [
+      "Veo: one push, two steps."
+     ],
+     "veo_prompt": "The camera does not move. The last bundle of notes is pushed into the last gap on the top shelf, and both men step back to look. One continuous shot. The camera does not move.",
+     "cut": "'...then pay it in' on the step back",
+     "seconds": 7,
+     "risk": "medium: two figures"
+    },
+    {
+     "id": "20B",
+     "label": "Crash out",
+     "idea": "20A with a quick eased pull out in Premiere on 'pay it in'.",
+     "lanes": [
+      "Veo: as 20A.",
+      "Premiere: quick pull out."
+     ],
+     "veo_prompt": "The camera does not move. The last bundle of notes is pushed into the last gap on the top shelf. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 7,
+     "risk": "medium"
+    },
+    {
+     "id": "20C",
+     "label": "Three cuts",
+     "idea": "Hard cuts in the edit: one bundle (19) / half the shelves / full (this), each 1 s.",
+     "lanes": [
+      "Post only: needs a half-full still (one more edit from this still)."
+     ],
+     "veo_prompt": null,
+     "cut": "",
+     "seconds": 3,
+     "risk": "needs one more still"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "job": "The joke: the money is fresh off the press.",
+   "options": [
+    {
+     "id": "21A",
+     "label": "The drip",
+     "idea": "He tilts the bundle in the beam; the drip swells at the corner and falls out of frame.",
+     "lanes": [
+      "Veo: one hand.",
+      "Rule: the drip leaves frame, never seen in flight."
+     ],
+     "veo_prompt": "The camera does not move. The man tilts the bundle of notes in his torch beam; the drop of ink at its corner swells and falls out of frame. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 6,
+     "risk": "medium: liquid"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "job": "He's paying it in. The noughts are the gag.",
+   "options": [
+    {
+     "id": "22A",
+     "label": "Pen and noughts",
+     "idea": "The pen moves across the box; ffmpeg writes '1' then noughts that run off the edge in time with it.",
+     "lanes": [
+      "Veo: the pen hand.",
+      "ffmpeg: the figures."
+     ],
+     "veo_prompt": "The camera does not move. The pink-gloved hand writes slowly across the slip from left to right with the biro. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 6,
+     "risk": "low"
+    },
+    {
+     "id": "22B",
+     "label": "Still, noughts only",
+     "idea": "The frame holds still; ffmpeg writes the noughts.",
+     "lanes": [
+      "Post only."
+     ],
+     "veo_prompt": null,
+     "cut": "",
+     "seconds": 5,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "job": "Nobody stops them.",
+   "options": [
+    {
+     "id": "23A",
+     "label": "The walk",
+     "idea": "They walk towards us past the policeman, who nods.",
+     "lanes": [
+      "Veo: two walkers, one nod."
+     ],
+     "veo_prompt": "The camera does not move. The two men walk forward out of the alley past the policeman, who gives a small nod. One continuous shot. The camera does not move.",
+     "cut": "cut on the second 'Evening'",
+     "seconds": 6,
+     "risk": "medium: walkers"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "job": "Who gains: first in line.",
+   "options": [
+    {
+     "id": "25A",
+     "label": "Keys",
+     "idea": "The Guv'nor gives the keys one shake; the others stay still.",
+     "lanes": [
+      "Veo: one hand.",
+      "ffmpeg: the prices roll and ding."
+     ],
+     "veo_prompt": "The camera does not move. The man in the pink helmet gives the ring of keys one small shake beside his helmet. The other three stand still. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 8,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "job": "The payoff of the Fredo.",
+   "options": [
+    {
+     "id": "26A",
+     "label": "The stop",
+     "idea": "His hand hovers, then drops a second coin into the saucer.",
+     "lanes": [
+      "Veo: one hand.",
+      "Rule: the coin leaves the hand into the saucer at once."
+     ],
+     "veo_prompt": "The camera does not move. The man's hand hovers over the jar, then sets a second coin down in the saucer beside the first. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 6,
+     "risk": "low"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "job": "Nothing has changed for them.",
+   "options": [
+    {
+     "id": "27A",
+     "label": "Pages",
+     "idea": "She turns a page; he turns a page; neither looks up.",
+     "lanes": [
+      "Veo: two small actions."
+     ],
+     "veo_prompt": "The camera does not move. The woman turns a page of her newspaper, then the man turns a page of his. Neither looks up. One continuous shot. The camera does not move.",
+     "cut": "",
+     "seconds": 7,
+     "risk": "low"
+    }
+   ]
+  }
+ ]
+}

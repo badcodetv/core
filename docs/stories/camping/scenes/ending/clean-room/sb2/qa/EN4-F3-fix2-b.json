@@ -1,0 +1,15 @@
+{
+ "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN4-F3-fix2-b.png": {
+  "model": "gemini-3.5-flash",
+  "pass": false,
+  "fails": [
+   {
+    "id": "eyeline",
+    "fail": true,
+    "evidence": "Stares towards screen-left (his right) instead of to his left.",
+    "where": "top-right quarter",
+    "fix": "start the still already facing the target; name the one person and have them look back; regenerate"
+   }
+  ]
+ }
+}

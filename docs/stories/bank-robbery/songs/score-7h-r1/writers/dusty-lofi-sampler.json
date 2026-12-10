@@ -1,0 +1,13 @@
+{
+  "name": "dusty-lofi-sampler",
+  "style": "lo-fi hip hop instrumental, 82 BPM, one unbroken loop from first bar to last, dusty boom-bap drums with a soft round kick and a lazy laid-back snare, detuned Rhodes swaying between two jazzy seventh chords, heavily low-passed keys, warm plucked upright bass sample, steady tape hiss and quiet vinyl crackle, drum bus glued with tape saturation, compressed, even level, warm and muffled, rolled-off highs, scooped thin mids, sparse and unobtrusive, groove starts on beat one, ends on a cold stop, instrumental only",
+  "exclude": "vocals, vocal samples, vocal chops, spoken word, rap, singing, choir, bright synths, drops, risers, build-ups, fade-in, crash cymbals, distortion",
+  "lyrics": "",
+  "model": "v6",
+  "variety": "normal",
+  "weirdness": 20,
+  "styleInfluence": 80,
+  "vocalGender": null,
+  "durationSec": 160,
+  "maxMode": true
+}

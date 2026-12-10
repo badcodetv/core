@@ -1,0 +1,7 @@
+FAIL  BR7-07a-c.jpg  (gemini-3-flash-preview)
+   ✗ text: A readable 'EXIT' sign is visible in the background. [top-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large
+   ✗ famous-face: The man on the right bears a strong resemblance to actor Giancarlo Esposito. [top-right quarter] → fix: make a big portrait of the character first and attach it; never name the real person; regenerate
+   ✗ missing: The high street, crowd, flares, smoke, and Victorian bank are all absent. [whole frame] → fix: name the missing person or prop early in the prompt; regenerate
+   ✗ count: The requested crowd of townspeople is missing. [whole frame] → fix: state the count and name each one; regenerate
+   ✗ environment: The setting is an indoor room rather than an outdoor high street. [whole frame] → fix: describe the dirt or cleanliness explicitly; regenerate
+   ✗ expression: The subject is smiling instead of showing the requested aggressive intent. [top-right quarter] → fix: name the expression and the reason for it; regenerate

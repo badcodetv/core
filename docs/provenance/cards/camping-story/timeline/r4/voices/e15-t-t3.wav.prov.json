@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/timeline/r4/voices/e15-t-t3.wav",
+ "made": "2026-12-04T21:45:28+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.1-flash-tts-preview",
+ "prompt": "I'm back.",
+ "inputs": {
+  "profile": "Read the following transcript based on the audio profile.\n\n# Audio Profile\nTarquin. Deep, masculine English voice. Calm but openly unimpressed. Cold, condescending, mildly irritated by incompetence. Clipped consonants and heavy downward sentence endings. Speaks as though the conclusion was obvious some time ago. Neutral London accent, well-educated but not aristocratic. Offhand rather than warm.\n\n## Scene:\nA busy wet London pavement in the morning, a newspaper in his hand showing today's date.\n\n## Sample Context:\nTarquin, quietly stunned, almost a whisper, relief and disbelief at once.\n\n## Transcript:\n",
+  "profile_file": "/mnt/d/badcode-videos/camping-story/timeline/r4/voices/profiles/t-back.md"
+ },
+ "settings": {
+  "voice": "Zubenelgenubi",
+  "temperature": 1,
+  "channels": 2,
+  "wrapper": "audio profile"
+ }
+}

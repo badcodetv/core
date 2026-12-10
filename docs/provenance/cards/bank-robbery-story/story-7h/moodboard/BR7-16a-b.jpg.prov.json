@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-16a-b.jpg",
+ "made": "2026-12-04T16:31:44.609Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "Morning in a small English greasy-spoon café, close shot along a mustard-yellow Formica counter. The camera sits low on the counter top behind the till, 50mm lens, the chrome corner of the till soft and out of focus at the left edge. In the middle of the frame stands a squat glass jar packed with small chocolate bars in red and purple wrappers, a fresh plain white sticker on its front, blank. Beside it a chipped white saucer holds a single worn silver coin. From the right, the big hand of the person from the attached Character, a fluorescent yellow work sleeve at the wrist, hangs frozen in mid-air just above the jar's open mouth, fingers half curled, stopped. Pale pink-gold daylight comes through the steamed-up front window behind, haloing the jar; a hot orange glow from the kitchen hatch heat lamp rakes the counter from the right, throwing the hand's shadow across the sticker. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 16 twenty p (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": "Barry"
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "b47d3ae5-e25e-4c7c-9b71-f4f893eb047c"
+}

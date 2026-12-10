@@ -180,6 +180,40 @@ Exclude styles:
 vocals, singing, choir, humming, piano ballad, acoustic guitar, happy ending, triumphant, beat drop
 ```
 
+#### cue-2b-crash-strings
+
+**Added 2026-12-04 (Kai, note on cut r3 at 1:07: "very haunting sad music here very briefly").** The crash is no longer
+silent: a few seconds of strings in the black after the impact. durationSec 20 (Suno's floor is 10; the cut uses ~6 s).
+
+Style:
+
+```
+Instrumental elegy for a lone string quartet: a single sustained high violin note that wavers, then a slow falling cello line underneath, bowed very softly, cold and grieving, close and intimate, lots of air and silence around each note. No pulse, rubato, minimal.
+```
+
+Exclude styles:
+
+```
+vocals, singing, choir, piano, drums, percussion, synth, guitar, braams, hits, uplifting, major key, epic
+```
+
+#### cue-8b-bobs-tent
+
+**Added 2026-12-04 (Kai: "music under 2031").** Under the dialogue in Bob's tent and at the fire, after cue 8 fades
+(cut r4, about 4:21-5:14): two strangers becoming friends in a ruined car park. durationSec 65.
+
+Style:
+
+```
+Instrumental quiet warm-in-the-cold underscore at 66 BPM: a soft fingerpicked nylon guitar and a low muted cello holding long notes, faint rain and a crackling fire texture, a tentative hopeful turn in the second half without getting sweet. Very sparse in the midrange so dialogue sits on top, no lead melody, steady and gentle.
+```
+
+Exclude styles:
+
+```
+vocals, singing, choir, humming, drums, percussion, synth, braams, orchestral swell, piano, epic, cinematic hits, sentimental strings
+```
+
 ## ✅ Generated 2026-09-17 · workspace `camping background music`
 
 All 9 cues as pairs: 18 Creates, 36 takes. Credits went 3,310 → 3,090 (220). Most Creates cost 10. A few read 20, probably the balance being read mid-update (unconfirmed). Every load passed its checks.
@@ -198,3 +232,15 @@ All 9 cues as pairs: 18 Creates, 36 takes. Credits went 3,310 → 3,090 (220). M
 | 9-bad-code | [e44d37f8](https://suno.com/song/e44d37f8-6084-4a58-b12a-5214456d539e) 28s · [f7bae8c3](https://suno.com/song/f7bae8c3-21c4-4d5c-89c1-a7a0406b43ad) 26s | [3d08b4df](https://suno.com/song/3d08b4df-ae4f-46ad-8f2e-e01cdb1148a1) 37s · [ac3b6f74](https://suno.com/song/ac3b6f74-b22c-4ddf-8280-6f21fbd48726) 26s |
 
 ⬜ Nobody has listened yet.
+
+## ✅ Generated 2026-12-04 · cues 2b and 8b (workspace `camping background music`)
+Suno's page had moved the Exclude box into More Options: the first load typed the excludes into Styles; caught by `load`'s
+check, nothing spent. Duration could not be set (slider not found), so Auto. 40 credits (9,446 → 9,406 expected).
+- camping-score-2b-A-v6-w30  2:19  https://suno.com/song/aade6cf4-3149-4e4f-bc53-9df5657dbe61  ✅ picked (0:24-0:31 in the cut)
+- camping-score-2b-A-v6-w30  2:43  https://suno.com/song/086296d1-16b5-45d4-9bf0-e61de3446ec8
+- camping-score-2b-A-v6-w60  3:00  https://suno.com/song/bd6b3663-6ccf-42fe-aaad-c50f696001f4
+- camping-score-2b-A-v6-w60  3:04  https://suno.com/song/2f2e81f3-692c-4888-8727-ffc73b9febf0
+- camping-score-8b-A-v6-w30  3:08  https://suno.com/song/fb6a652b-5bda-4706-aa5a-6ca6f85ad89a
+- camping-score-8b-A-v6-w30  2:58  https://suno.com/song/f72e6c17-0603-485a-85b7-5962c6265645
+- camping-score-8b-A-v6-w60  3:33  https://suno.com/song/bac8bac0-6d5b-47b3-b858-3ea5e0ddb1f3
+- camping-score-8b-A-v6-w60  2:48  https://suno.com/song/810e7a63-4e65-4747-a93e-943cfedb2eab  ✅ picked

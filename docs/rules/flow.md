@@ -632,3 +632,18 @@ side. On 27 Nov they ran together in the same story's helper projects and four o
 names: the files held the pool's start frames (the river throw, the office), with recipe cards describing the prompt that
 never made them. Both jobs reported success. Check every still against its prompt before using it; files found mixed up
 are renamed `*.WRONG-collision.png`, never used. (Two pools at once was already known to close each other's tabs.)
+
+## 2026-12-04: the aspect ratio is a dropdown now
+
+Every still in a 37-job queue failed with `ASPECT_UNAVAILABLE: 16:9`. Flow had moved the aspect ratio out of the
+settings popover's radio buttons into a dropdown: a button labelled `Aspect ratio: 16:9` whose menu holds
+`menuitemradio` rows ("16:9 Widescreen", "21:9 Cinematic" …). Fixed in `packages/flow-mcp/src/flow-client.ts`
+(`ensureImageModeRebuilt`: radio first, then the dropdown). The queue runner is a fresh process, so it picks the fix
+up at once; the session's own `flow_*` tools need `/mcp` → reconnect **flow**.
+
+## 2026-12-04: one pool at a time
+
+Two `pool.mts` runs at once kill each other: both tag their worker tabs `w0`, `w1`, …, so one pool closing or sweeping
+its tabs closes the other's (Bank Robbery 7h: a 6-tab pool and a 3-tab pool started 15 minutes apart; 8 of 9 workers
+died with "Target page, context or browser has been closed", clips already sent to Flow were orphaned). Clips added
+later wait for the running pool to finish, then go in one new pool run (it skips clips already on disk).

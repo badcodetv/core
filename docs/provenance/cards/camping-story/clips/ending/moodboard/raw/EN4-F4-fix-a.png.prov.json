@@ -1,0 +1,24 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/camping-story/clips/ending/moodboard/raw/EN4-F4-fix-a.png",
+ "made": "2026-12-04T19:17:59.860Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (edit)",
+ "prompt": "Using the provided image, change only the surroundings behind and beside the tent: the leafy bushes on the left become open wet tarmac stretching away into the dark, with faint painted parking-bay lines, puddles catching the rain, and two tall car park lamp posts far off glowing dimly under a black night sky. The tent stands on that same wet tarmac. Both men, their poses, the tent and the light stay exactly as in the image. Compose for a 16:9 frame. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "Kai storyboard r2 note, frame 4 (background must be the car park, not a bush); pass 1 added a readable shop sign",
+ "parent": "/home/kai/.cache/badcode-camping-ending/refs/EN3-F4-a.png",
+ "inputs": {
+  "references": [
+   "/home/kai/.cache/badcode-camping-ending/refs/EN3-F4-a.png"
+  ],
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "2cc3f964-f6a6-4b91-860d-94105e5aacef"
+}

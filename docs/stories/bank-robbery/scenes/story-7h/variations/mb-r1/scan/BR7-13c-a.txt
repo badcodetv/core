@@ -1,0 +1,2 @@
+FAIL  BR7-13c-a.jpg  (gemini-3.5-flash)
+   ✗ text: Legible numbers and text markings appear on the banknote bundle. [top-right quarter] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

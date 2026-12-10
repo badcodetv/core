@@ -1,0 +1,1 @@
+PASS  BR7-17-fredo10-b.jpg  (gemini-3.5-flash)

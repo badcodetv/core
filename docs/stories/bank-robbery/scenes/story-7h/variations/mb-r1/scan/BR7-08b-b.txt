@@ -1,0 +1,3 @@
+FAIL  BR7-08b-b.jpg  (gemini-3.5-flash)
+   ✗ diversity: Visible faces belong to a single ethnicity. [center right] → fix: describe the nearest faces one by one with heritage; give the crowd a stated mix
+   ✗ crowd-diversity: Crowd figures show minimal ethnic variation. [whole frame] → fix: name a mixed London crowd (Black, South Asian, East Asian and white faces, all ages); re-roll

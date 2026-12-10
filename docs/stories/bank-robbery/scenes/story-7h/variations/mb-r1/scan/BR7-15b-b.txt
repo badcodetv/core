@@ -1,0 +1,2 @@
+FAIL  BR7-15b-b.jpg  (gemini-3.5-flash)
+   ✗ text: Readable text 'TAKEAWAY' appears on the red shopfront sign. [top-right quadrant] → fix: describe the surface as plain and smooth; blur small marks; re-roll if large

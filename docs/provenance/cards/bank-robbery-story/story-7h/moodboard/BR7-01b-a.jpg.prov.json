@@ -1,0 +1,20 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/bank-robbery-story/story-7h/moodboard/BR7-01b-a.jpg",
+ "made": "2026-12-04T16:18:26.311Z",
+ "by": "claude",
+ "engine": "google-flow",
+ "kind": "image",
+ "tool": "flow_queue (image)",
+ "prompt": "A low, damp brick cellar beneath an English corner shop, crates of empty glass bottles stacked along one wall. The camera is wedged in the far corner behind those crates, 50mm lens at waist height, angled up, blurred crate slats and bottle necks filling the left edge of frame. A bare bulb has just snapped on and swings toward the lens, splashing hard amber light over a bottle-green blackboard on an easel. Chalked on it in white: a row of boxes for a street, a big box for a bank with a front door gap, a small side door square, a round vault underneath, one thick arrow sweeping in at the side. A pink leather glove holds the pull cord at top right. On the floor, a two-bar electric heater glows deep red, lighting the easel from below and throwing the glove's shadow tall up the whitewashed brick. Visible 35mm film grain. Nobody looks at the camera. 16:9. Thanks.",
+ "model": "Nano Banana 2.1",
+ "why": "7h mood board r1, shot 01 plan (draft 7; Kai 2026-12-04)",
+ "inputs": {
+  "character": null
+ },
+ "settings": {
+  "aspect": "16:9",
+  "numOutputs": 2
+ },
+ "source_id": "96341631-1210-406a-86e1-75781904d799"
+}
