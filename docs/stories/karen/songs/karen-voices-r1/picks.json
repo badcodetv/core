@@ -1,0 +1,342 @@
+{
+ "title": "Karen voices",
+ "eyebrow": "Karen track · voice round 1 · Gemini 3.8",
+ "heading": "Find the Karen",
+ "intro": "43 women read one line from the track: \"I worked there for thirty years. I can't believe all they gave me was a fucking Waitrose voucher. Can I please speak to your manager?\" 20 are voices designed from a description (American and British Karen types), 23 are from Google's library. Every take was transcribed to check the words; the weakest designed voices were re-directed up to three times. Scores are an AI listener's, a guide only. ★ is my pick; pick per row and leave notes.",
+ "sections": [
+  {
+   "h": "The 2025 originals",
+   "lede": "Made on Genny (LOVO), now shut down.",
+   "groups": [
+    {
+     "slot": "original",
+     "title": "Genny, July 2025",
+     "line": "two lines from the Ableton set",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "genny-waitrose",
+       "src": "a/orig-waitrose.mp3",
+       "label": "the Waitrose voucher"
+      },
+      {
+       "id": "genny-manager",
+       "src": "a/orig-manager.mp3",
+       "label": "speak to your manager"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The top twelve",
+   "lede": "Everything the listener scored 8 or 9.",
+   "groups": [
+    {
+     "slot": "top",
+     "title": "Best scored",
+     "line": "Pick the Karen",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "lib-en-us-advisor-10",
+       "src": "a/lib-en-us-advisor-10.mp3",
+       "label": "West Coast, 51 · library en-us-advisor-10 · 9/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-gb-training-9",
+       "src": "a/lib-en-gb-training-9.mp3",
+       "label": "Manchester, 37 · library en-gb-training-9 · 9/10",
+       "warn": ""
+      },
+      {
+       "id": "des-queens-alto-50s",
+       "src": "a/des-queens-alto-50s.mp3",
+       "label": "★ my pick · Queens, New York, 50s: the song's Karen · designed · 9/10",
+       "warn": ""
+      },
+      {
+       "id": "des-ohio-40s",
+       "src": "a/des-ohio-40s.mp3",
+       "label": "suburban Ohio, 40s · designed · 9/10",
+       "warn": "pass 2: \"outraged, demanding, sharp\""
+      },
+      {
+       "id": "des-guildford-50s",
+       "src": "a/des-guildford-50s.mp3",
+       "label": "Guildford, Surrey, 50s · designed · 9/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-us-concierge-9",
+       "src": "a/lib-en-us-concierge-9.mp3",
+       "label": "East Coast, 36 · library en-us-concierge-9 · 8/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-us-hali",
+       "src": "a/lib-en-us-hali.mp3",
+       "label": "Midwest, 43 · library en-us-hali · 8/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-gb-assistant-1",
+       "src": "a/lib-en-gb-assistant-1.mp3",
+       "label": "Winchester, 35 · library en-gb-assistant-1 · 8/10",
+       "warn": ""
+      },
+      {
+       "id": "des-committee-50s",
+       "src": "a/des-committee-50s.mp3",
+       "label": "Virginia committee chair, 50s · designed · 8/10",
+       "warn": "pass 2: \"outraged, demanding, sharp\""
+      },
+      {
+       "id": "des-stalbans-50s",
+       "src": "a/des-stalbans-50s.mp3",
+       "label": "St Albans, 50s · designed · 8/10",
+       "warn": "pass 2: \"outraged, demanding, sharp\""
+      },
+      {
+       "id": "des-solihull-50s",
+       "src": "a/des-solihull-50s.mp3",
+       "label": "Solihull, 50s · designed · 8/10",
+       "warn": ""
+      },
+      {
+       "id": "des-morningside-50s",
+       "src": "a/des-morningside-50s.mp3",
+       "label": "Morningside, Edinburgh, 50s · designed · 8/10",
+       "warn": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Everyone else",
+   "lede": "Best first in each row.",
+   "groups": [
+    {
+     "slot": "designed-us",
+     "title": "Designed: American",
+     "line": "",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "des-georgia-50s",
+       "src": "a/des-georgia-50s.mp3",
+       "label": "Georgia, 50s, Southern drawl · designed · 7/10",
+       "warn": "pass 2: \"outraged, demanding, sharp\""
+      },
+      {
+       "id": "des-longisland-40s",
+       "src": "a/des-longisland-40s.mp3",
+       "label": "Long Island, 40s · designed · 6/10",
+       "warn": "pass 2: \"outraged, demanding, sharp\""
+      },
+      {
+       "id": "des-minnesota-40s",
+       "src": "a/des-minnesota-40s.mp3",
+       "label": "Minnesota, 40s · designed · 6/10",
+       "warn": "pass 2: \"outraged, demanding, sharp\""
+      },
+      {
+       "id": "des-winemum-40s",
+       "src": "a/des-winemum-40s.mp3",
+       "label": "Chicago suburbs wine mum, 40s · designed · 6/10",
+       "warn": ""
+      },
+      {
+       "id": "des-orangecounty-50s",
+       "src": "a/des-orangecounty-50s.mp3",
+       "label": "Orange County, 50s · designed · 5/10",
+       "warn": "pass 2: \"outraged, demanding, sharp\""
+      },
+      {
+       "id": "des-texas-50s",
+       "src": "a/des-texas-50s.mp3",
+       "label": "Texas, 50s · designed · 5/10",
+       "warn": "pass 3: \"indignant, firm, fed up\""
+      },
+      {
+       "id": "des-newjersey-60s",
+       "src": "a/des-newjersey-60s.mp3",
+       "label": "New Jersey, 60s, raspy · designed · 4/10",
+       "warn": "listener: cartoonish, flat or sad · pass 3: \"indignant, firm, fed up\""
+      }
+     ]
+    },
+    {
+     "slot": "designed-uk",
+     "title": "Designed: British, Irish, Australian",
+     "line": "",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "des-kensington-40s",
+       "src": "a/des-kensington-40s.mp3",
+       "label": "Kensington, 40s, cut-glass · designed · 7/10",
+       "warn": ""
+      },
+      {
+       "id": "des-harrogate-60s",
+       "src": "a/des-harrogate-60s.mp3",
+       "label": "Harrogate, 60s · designed · 7/10",
+       "warn": "pass 3: \"indignant, firm, fed up\""
+      },
+      {
+       "id": "des-northshore-50s",
+       "src": "a/des-northshore-50s.mp3",
+       "label": "Sydney North Shore, 50s · designed · 7/10",
+       "warn": ""
+      },
+      {
+       "id": "des-cheshire-60s",
+       "src": "a/des-cheshire-60s.mp3",
+       "label": "Alderley Edge, Cheshire, 60s · designed · 6/10",
+       "warn": "pass 3: \"indignant, firm, fed up\""
+      },
+      {
+       "id": "des-brentwood-30s",
+       "src": "a/des-brentwood-30s.mp3",
+       "label": "Brentwood, Essex, late 30s · designed · 6/10",
+       "warn": ""
+      },
+      {
+       "id": "des-foxrock-40s",
+       "src": "a/des-foxrock-40s.mp3",
+       "label": "Foxrock, south Dublin, 40s · designed · 5/10",
+       "warn": ""
+      }
+     ]
+    },
+    {
+     "slot": "library-us",
+     "title": "Library: American and Canadian",
+     "line": "",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "lib-en-us-storyteller-11",
+       "src": "a/lib-en-us-storyteller-11.mp3",
+       "label": "East Coast, 53 · library en-us-storyteller-11 · 7/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-us-concierge-11",
+       "src": "a/lib-en-us-concierge-11.mp3",
+       "label": "Inland Southern, 62 · library en-us-concierge-11 · 7/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-us-storyteller-1",
+       "src": "a/lib-en-us-storyteller-1.mp3",
+       "label": "East Coast, 57 · library en-us-storyteller-1 · 6/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-us-csagent-5",
+       "src": "a/lib-en-us-csagent-5.mp3",
+       "label": "East Coast, 40 · library en-us-csagent-5 · 6/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-us-assistant-14",
+       "src": "a/lib-en-us-assistant-14.mp3",
+       "label": "Inland Southern, 42 · library en-us-assistant-14 · 5/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-us-assistant-8",
+       "src": "a/lib-en-us-assistant-8.mp3",
+       "label": "West Coast, 47 · library en-us-assistant-8 · 5/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-us-fola",
+       "src": "a/lib-en-us-fola.mp3",
+       "label": "Northwest, 37 · library en-us-fola · 5/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-ca-storyteller-6",
+       "src": "a/lib-en-ca-storyteller-6.mp3",
+       "label": "Toronto, 64 · library en-ca-storyteller-6 · 5/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-us-lumi",
+       "src": "a/lib-en-us-lumi.mp3",
+       "label": "Gulf Coast, 61 · library en-us-lumi · 4/10",
+       "warn": "listener: cartoonish, flat or sad"
+      },
+      {
+       "id": "lib-en-us-assistant-12",
+       "src": "a/lib-en-us-assistant-12.mp3",
+       "label": "Midwest, 39 · library en-us-assistant-12 · 3/10",
+       "warn": "listener: cartoonish, flat or sad"
+      }
+     ]
+    },
+    {
+     "slot": "library-uk",
+     "title": "Library: British, Irish, Australian",
+     "line": "",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "lib-en-gb-training-2",
+       "src": "a/lib-en-gb-training-2.mp3",
+       "label": "Winchester, 64 · library en-gb-training-2 · 7/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-au-storyteller-1",
+       "src": "a/lib-en-au-storyteller-1.mp3",
+       "label": "Sydney, 43 · library en-au-storyteller-1 · 6/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-gb-advisor-12",
+       "src": "a/lib-en-gb-advisor-12.mp3",
+       "label": "Newcastle, 43 · library en-gb-advisor-12 · 6/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-gb-csagent-4",
+       "src": "a/lib-en-gb-csagent-4.mp3",
+       "label": "Winchester, 35 · library en-gb-csagent-4 · 5/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-gb-assistant-7",
+       "src": "a/lib-en-gb-assistant-7.mp3",
+       "label": "Liverpool, 47 · library en-gb-assistant-7 · 5/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-gb-advisor-11",
+       "src": "a/lib-en-gb-advisor-11.mp3",
+       "label": "Glasgow, 44 · library en-gb-advisor-11 · 4/10",
+       "warn": "listener: cartoonish, flat or sad"
+      },
+      {
+       "id": "lib-en-ie-techagent-4",
+       "src": "a/lib-en-ie-techagent-4.mp3",
+       "label": "Dublin, 48 · library en-ie-techagent-4 · 4/10",
+       "warn": "listener: cartoonish, flat or sad"
+      },
+      {
+       "id": "lib-en-gb-concierge-11",
+       "src": "a/lib-en-gb-concierge-11.mp3",
+       "label": "Bristol, 36 · library en-gb-concierge-11 · 4/10",
+       "warn": "listener: cartoonish, flat or sad"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

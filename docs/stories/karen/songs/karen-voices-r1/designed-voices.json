@@ -1,0 +1,102 @@
+{
+ "queens-alto-50s": {
+  "id": "voice_9haab79x2s3o",
+  "role": "",
+  "desc": "A mature New York woman in her fifties from Queens with an expressive alto, a rich chest voice and a nasal curl on the ends of her sentences, patronising, polite and certain she is right."
+ },
+ "longisland-40s": {
+  "id": "voice_kzt9snaogil5",
+  "role": "",
+  "desc": "A woman in her late forties from Massapequa on Long Island with a loud, fast New York accent and hard consonants, impatient with everyone."
+ },
+ "newjersey-60s": {
+  "id": "voice_8irw47lbl3qw",
+  "role": "",
+  "desc": "A woman of sixty from Cherry Hill, New Jersey, with a raspy, gravelly voice and a blunt, weary edge."
+ },
+ "ohio-40s": {
+  "id": "voice_rpnx1y5ih2l0",
+  "role": "",
+  "desc": "A woman in her mid-forties from suburban Dayton, Ohio, with a bright, thin voice that falls firmly at the end of every sentence."
+ },
+ "orangecounty-50s": {
+  "id": "voice_z1dyokre0ilf",
+  "role": "",
+  "desc": "A woman in her early fifties from Orange County, California, with a light, slightly nasal voice, chirpy and over-friendly on the surface."
+ },
+ "georgia-50s": {
+  "id": "voice_ijf2rqvwb248",
+  "role": "",
+  "desc": "A woman in her late fifties from Marietta, Georgia, with a honeyed Southern drawl, slow and syrupy, sweet on top and steel underneath."
+ },
+ "minnesota-40s": {
+  "id": "voice_83321gefg8y2",
+  "role": "",
+  "desc": "A woman in her early forties from Edina, Minnesota, with a polite, nasal Upper Midwest accent and a tight, pleasant smile in her voice."
+ },
+ "texas-50s": {
+  "id": "voice_igs97b3dgi63",
+  "role": "",
+  "desc": "A woman in her mid-fifties from Plano, Texas, with a big, forceful, projecting voice and clipped authority."
+ },
+ "winemum-40s": {
+  "id": "voice_2nrvcktrp0z4",
+  "role": "",
+  "desc": "A woman in her mid-forties from Naperville, Illinois, with a warm contralto and a relaxed, breezy, confident manner."
+ },
+ "committee-50s": {
+  "id": "voice_zl9e6h2hlaiz",
+  "role": "",
+  "desc": "A woman in her early fifties from Fairfax, Virginia, who chairs every committee, with a measured, formal voice and precise diction."
+ },
+ "guildford-50s": {
+  "id": "voice_k7ip8hauss0y",
+  "role": "",
+  "desc": "A woman of fifty from Guildford in Surrey with a crisp Home Counties accent, clipped and over-enunciated."
+ },
+ "kensington-40s": {
+  "id": "voice_ncl47koowu5n",
+  "role": "",
+  "desc": "A woman in her late forties from Kensington in west London with a cut-glass accent and a bright, carrying voice used to being obeyed."
+ },
+ "cheshire-60s": {
+  "id": "voice_5pgpxdhh1bkx",
+  "role": "",
+  "desc": "A woman in her early sixties from Alderley Edge in Cheshire with a polished northern accent and long, drawn-out vowels, haughty and easily affronted."
+ },
+ "brentwood-30s": {
+  "id": "voice_lm2lwst0bons",
+  "role": "",
+  "desc": "A woman in her late thirties from Brentwood in Essex with a fast, throaty Essex accent, glamorous and quick to take offence."
+ },
+ "stalbans-50s": {
+  "id": "voice_9bbb7heyglg7",
+  "role": "",
+  "desc": "A woman in her mid-fifties from St Albans in Hertfordshire with a tired middle-class voice that deflates on a sigh."
+ },
+ "harrogate-60s": {
+  "id": "voice_gc1amao0tli4",
+  "role": "",
+  "desc": "A woman in her mid-sixties from Harrogate in North Yorkshire with a prim, precise, refined Yorkshire accent."
+ },
+ "solihull-50s": {
+  "id": "voice_981c2qfm6dc1",
+  "role": "",
+  "desc": "A woman in her fifties from Solihull with a soft, refined Midlands accent, prim and a little nasal, quick to take offence."
+ },
+ "morningside-50s": {
+  "id": "voice_2zzkn9j9ov3h",
+  "role": "",
+  "desc": "A woman in her mid-fifties from Morningside in Edinburgh with a genteel, precise Scottish accent, clipped and disapproving."
+ },
+ "northshore-50s": {
+  "id": "voice_b0icrbnh59ee",
+  "role": "",
+  "desc": "A woman in her early fifties from Sydney's North Shore with a polished Australian accent and a sharp, carrying voice."
+ },
+ "foxrock-40s": {
+  "id": "voice_rsur4dx4l0cb",
+  "role": "",
+  "desc": "A woman in her mid-forties from Foxrock in south Dublin with a polished, posh Dublin accent, breezy and self-assured."
+ }
+}

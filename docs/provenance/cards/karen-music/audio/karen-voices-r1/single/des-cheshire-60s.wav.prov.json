@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-music/audio/karen-voices-r1/single/des-cheshire-60s.wav",
+ "made": "2026-12-10T11:25:57+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.8-flash-tts",
+ "prompt": "I worked there for thirty years. I can't believe all they gave me was a fucking Waitrose voucher. Can I please speak to your manager?",
+ "inputs": {
+  "profile": "",
+  "profile_file": null
+ },
+ "settings": {
+  "voice": "voice_5pgpxdhh1bkx",
+  "style": "affronted, drawn-out disbelief",
+  "channels": 2,
+  "wrapper": "none (plain) + speech_metadata.style"
+ }
+}

@@ -1,0 +1,163 @@
+[
+ {
+  "id": "en-us-storyteller-11",
+  "accent": "East Coast",
+  "gender": "female",
+  "age": 53,
+  "desc": "53-year-old Philosopher from the East Coast. Speaks with an East Coast accent. Voice is light, airy, and precise"
+ },
+ {
+  "id": "en-us-storyteller-1",
+  "accent": "East Coast",
+  "gender": "female",
+  "age": 57,
+  "desc": "57-year-old Storyteller from the East Coast. Speaks with an East Coast accent. Currently sitting next to you on the bus. Voice is warm and engaging."
+ },
+ {
+  "id": "en-us-csagent-5",
+  "accent": "East Coast",
+  "gender": "female",
+  "age": 40,
+  "desc": "40-year-old Customer Service Agent from the East Coast. Speaks with an East Coast accent. Voice is deep, velvety, and unhurried."
+ },
+ {
+  "id": "en-us-concierge-9",
+  "accent": "East Coast",
+  "gender": "female",
+  "age": 36,
+  "desc": "36-year-old Tour Guide from the East Coast. Speaks with an East Coast accent. Voice is highly approachable."
+ },
+ {
+  "id": "en-us-hali",
+  "accent": "Midwest",
+  "gender": "female",
+  "age": 43,
+  "desc": "43-year-old Person Giving Driving Directions from the Midwest. Speaks with a Midwest accent. Voice is comforting someone who is stressed."
+ },
+ {
+  "id": "en-us-assistant-12",
+  "accent": "Midwest",
+  "gender": "female",
+  "age": 39,
+  "desc": "39-year-old Parent from the Midwest. Speaks with a Midwest accent. Currently sitting next to you on an airplane. Sounds confident and clear."
+ },
+ {
+  "id": "en-us-assistant-14",
+  "accent": "Inland Southern",
+  "gender": "female",
+  "age": 42,
+  "desc": "42-year-old Sibling from the Inland South. Speaks with an Inland Southern accent. Currently in an oscar winning film. Tone is professional yet approachable."
+ },
+ {
+  "id": "en-us-concierge-11",
+  "accent": "Inland Southern",
+  "gender": "female",
+  "age": 62,
+  "desc": "62-year-old Executive Assistant from the Inland South. Speaks with an Inland Southern accent. Tone is conversational, slightly dry humor, and warm"
+ },
+ {
+  "id": "en-us-lumi",
+  "accent": "Gulf Coast",
+  "gender": "female",
+  "age": 61,
+  "desc": "61-year-old Teacher from the Gulf Coast. Speaks with a Gulf Coast accent. Currently on the phone. Tone is professional yet approachable."
+ },
+ {
+  "id": "en-us-assistant-8",
+  "accent": "West Coast",
+  "gender": "female",
+  "age": 47,
+  "desc": "47-year-old Parent from the West Coast. Speaks with a West Coast accent. Voice is laid-back, encouraging, and chill."
+ },
+ {
+  "id": "en-us-advisor-10",
+  "accent": "West Coast",
+  "gender": "female",
+  "age": 51,
+  "desc": "51-year-old Researcher from the West Coast. Speaks with a West Coast accent. Currently in an indie film. Sounds confident and clear."
+ },
+ {
+  "id": "en-us-fola",
+  "accent": "Northwest",
+  "gender": "female",
+  "age": 37,
+  "desc": "37-year-old Customer Service Agent from the Northwest. Speaks with a Northwest accent. Voice is clear, medium-pitch, and friendly."
+ },
+ {
+  "id": "en-gb-training-2",
+  "accent": "Winchester English",
+  "gender": "female",
+  "age": 64,
+  "desc": "64-year-old Instructional Video Host from Winchester. Speaks with a Winchester English accent. Voice is natural and clear."
+ },
+ {
+  "id": "en-gb-csagent-4",
+  "accent": "Winchester English",
+  "gender": "female",
+  "age": 35,
+  "desc": "35-year-old Customer Service Agent from Winchester. Speaks with a Winchester English accent. Tone is conversational, slightly dry humor, and warm"
+ },
+ {
+  "id": "en-gb-assistant-1",
+  "accent": "Winchester English",
+  "gender": "female",
+  "age": 35,
+  "desc": "35-year-old Sibling from Winchester. Speaks with a Winchester English accent. Voice is natural and clear."
+ },
+ {
+  "id": "en-gb-training-9",
+  "accent": "Manchester English",
+  "gender": "female",
+  "age": 37,
+  "desc": "37-year-old Cooking Show Host from Manchester. Speaks with a Manchester English accent. Voice is bright, breezy, and youthful."
+ },
+ {
+  "id": "en-gb-advisor-11",
+  "accent": "Glasgow English",
+  "gender": "female",
+  "age": 44,
+  "desc": "44-year-old Lawyer from Glasgow. Speaks with a Glasgow English accent. Currently on npr. Sounds confident and clear."
+ },
+ {
+  "id": "en-ie-techagent-4",
+  "accent": "Dublin English",
+  "gender": "female",
+  "age": 48,
+  "desc": "48-year-old Tech Support Agent from Dublin. Speaks with a Dublin English accent. Voice is laid-back, encouraging, and chill."
+ },
+ {
+  "id": "en-au-storyteller-1",
+  "accent": "Sydney English",
+  "gender": "female",
+  "age": 43,
+  "desc": "43-year-old Philosopher from Sydney Australia. Speaks with a Sydney Australia English accent. Tone is reflective, calm, and reassuring"
+ },
+ {
+  "id": "en-ca-storyteller-6",
+  "accent": "Toronto English",
+  "gender": "female",
+  "age": 64,
+  "desc": "64-year-old Storyteller from Toronto. Speaks with a Toronto English accent. Voice is bright, breezy, and youthful."
+ },
+ {
+  "id": "en-gb-concierge-11",
+  "accent": "Bristol English",
+  "gender": "female",
+  "age": 36,
+  "desc": "36-year-old Executive Assistant from Bristol. Speaks with a Bristol English accent. Currently at an appointment. Tone is professional yet approachable."
+ },
+ {
+  "id": "en-gb-assistant-7",
+  "accent": "Liverpool English",
+  "gender": "female",
+  "age": 47,
+  "desc": "47-year-old Parent from Liverpool. Speaks with a Liverpool English accent. Voice is laid-back, encouraging, and chill."
+ },
+ {
+  "id": "en-gb-advisor-12",
+  "accent": "Newcastle English",
+  "gender": "female",
+  "age": 43,
+  "desc": "43-year-old Lawyer from Newcastle. Speaks with a Newcastle English accent. Voice is engaging and empathic."
+ }
+]

@@ -51,10 +51,13 @@ def main():
     for x in d:
         if x['name'] in have:
             print(f"skip {x['name']} (exists)"); continue
-        r = design(k, f"{a.prefix}-{x['name']}", x['desc'], x.get('gender', a.gender))
+        try:
+            r = design(k, f"{a.prefix}-{x['name']}", x['desc'], x.get('gender', a.gender))
+        except SystemExit as e:  # 2026-12-10: one refusal ("flagged by safety policies") used to stop the whole batch
+            print(f"REFUSED {x['name']}: {str(e)[:200]}", flush=True); continue
         have[x['name']] = {'id': r['id'], 'role': x.get('role', a.role), 'desc': x['desc']}
         out.write_text(json.dumps(have, indent=1, ensure_ascii=False) + '\n')
-        print(x['name'], r['id'])
+        print(x['name'], r['id'], flush=True)
 
 
 if __name__ == '__main__':

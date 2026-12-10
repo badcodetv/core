@@ -1,0 +1,102 @@
+[
+ {
+  "name": "queens-alto-50s",
+  "desc": "A mature New York woman in her fifties from Queens with an expressive alto, a rich chest voice and a nasal curl on the ends of her sentences, patronising, polite and certain she is right.",
+  "style": "patronising, sweetly outraged"
+ },
+ {
+  "name": "longisland-40s",
+  "desc": "A woman in her late forties from Massapequa on Long Island with a loud, fast New York accent and hard consonants, impatient with everyone.",
+  "style": "fast, incredulous, demanding"
+ },
+ {
+  "name": "newjersey-60s",
+  "desc": "A woman of sixty from Cherry Hill, New Jersey, with a raspy, gravelly voice and a blunt, weary edge.",
+  "style": "flat, deadpan, furious"
+ },
+ {
+  "name": "ohio-40s",
+  "desc": "A woman in her mid-forties from suburban Dayton, Ohio, with a bright, thin voice that falls firmly at the end of every sentence.",
+  "style": "sweet, then icy"
+ },
+ {
+  "name": "orangecounty-50s",
+  "desc": "A woman in her early fifties from Orange County, California, with a light, slightly nasal voice, chirpy and over-friendly on the surface.",
+  "style": "smiling through gritted teeth"
+ },
+ {
+  "name": "georgia-50s",
+  "desc": "A woman in her late fifties from Marietta, Georgia, with a honeyed Southern drawl, slow and syrupy, sweet on top and steel underneath.",
+  "style": "sweet as poison"
+ },
+ {
+  "name": "minnesota-40s",
+  "desc": "A woman in her early forties from Edina, Minnesota, with a polite, nasal Upper Midwest accent and a tight, pleasant smile in her voice.",
+  "style": "pleasantly passive-aggressive"
+ },
+ {
+  "name": "texas-50s",
+  "desc": "A woman in her mid-fifties from Plano, Texas, with a big, forceful, projecting voice and clipped authority.",
+  "style": "booming, lecturing, final"
+ },
+ {
+  "name": "winemum-40s",
+  "desc": "A woman in her mid-forties from Naperville, Illinois, with a warm contralto and a relaxed, breezy, confident manner.",
+  "style": "breezy, a little tipsy, entitled"
+ },
+ {
+  "name": "committee-50s",
+  "desc": "A woman in her early fifties from Fairfax, Virginia, who chairs every committee, with a measured, formal voice and precise diction.",
+  "style": "measured, formal, ominous"
+ },
+ {
+  "name": "guildford-50s",
+  "desc": "A woman of fifty from Guildford in Surrey with a crisp Home Counties accent, clipped and over-enunciated.",
+  "style": "icy, perfectly polite"
+ },
+ {
+  "name": "kensington-40s",
+  "desc": "A woman in her late forties from Kensington in west London with a cut-glass accent and a bright, carrying voice used to being obeyed.",
+  "style": "affronted, imperious"
+ },
+ {
+  "name": "cheshire-60s",
+  "desc": "A woman in her early sixties from Alderley Edge in Cheshire with a polished northern accent and long, drawn-out vowels, haughty and easily affronted.",
+  "style": "affronted, drawn-out disbelief"
+ },
+ {
+  "name": "brentwood-30s",
+  "desc": "A woman in her late thirties from Brentwood in Essex with a fast, throaty Essex accent, glamorous and quick to take offence.",
+  "style": "scandalised, rapid"
+ },
+ {
+  "name": "stalbans-50s",
+  "desc": "A woman in her mid-fifties from St Albans in Hertfordshire with a tired middle-class voice that deflates on a sigh.",
+  "style": "weary, tutting, disappointed"
+ },
+ {
+  "name": "harrogate-60s",
+  "desc": "A woman in her mid-sixties from Harrogate in North Yorkshire with a prim, precise, refined Yorkshire accent.",
+  "style": "prim, crushing politeness"
+ },
+ {
+  "name": "solihull-50s",
+  "desc": "A woman in her fifties from Solihull with a soft, refined Midlands accent, prim and a little nasal, quick to take offence.",
+  "style": "wounded, indignant"
+ },
+ {
+  "name": "morningside-50s",
+  "desc": "A woman in her mid-fifties from Morningside in Edinburgh with a genteel, precise Scottish accent, clipped and disapproving.",
+  "style": "clipped, disapproving"
+ },
+ {
+  "name": "foxrock-40s",
+  "desc": "A woman in her mid-forties from Foxrock in south Dublin with a polished, posh Dublin accent, breezy and self-assured.",
+  "style": "breezy, entitled, outraged"
+ },
+ {
+  "name": "northshore-50s",
+  "desc": "A woman in her early fifties from Sydney's North Shore with a polished Australian accent and a sharp, carrying voice.",
+  "style": "sharp, demanding"
+ }
+]

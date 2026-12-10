@@ -67,6 +67,21 @@ production stack, so this section is kept current. ✅ = run on our key; ⬜ = r
   Transcribe every take; re-render a wrong one up to three times and keep the best (retakes fixed 7 of the 16; the other 9 kept a swallowed
   opening or a single slip, shown with a warning).
 
+**Casting a character: the Karen round (10 Dec, 43 women, one line)** — ✅ run; scores from the listen tool, a guide only
+- **`scripts/voice-round.py`** runs a round: every voice renders the line, every take is transcribed, a wrong one is
+  re-rendered up to twice more and the best kept (`qa.json`). Then compile the takes into one numbered file and ask
+  `listen_describe` to score each one: one call scores 20+ takes.
+- **Soft directions come out sad.** "weary, tutting", "sweet as poison", "measured, formal", "smiling through gritted
+  teeth" read as tired, tearful or flat (2-3/10). The same voices re-run with **"outraged, demanding, sharp"** went
+  3→9, 2→8, 2→8. Put the character in the design sentence and keep the style short and active.
+- 🔴 **Google's safety filter refused two voice designs** with "flagged by safety policies": both contained the word
+  "entitled" (guess: that word is the trigger). "relaxed, breezy, confident" and "breezy and self-assured" passed.
+  `aistudio-voice-design.py` now skips a refused design and carries on (it used to stop the batch).
+- ⬜ **A British word may pull the accent.** The listener heard several American designs say "Waitrose" in an English
+  accent, and heard the Texas design as posh English. Untested: try the same voice on a line without a British word.
+- Library voices do well with one shared style ("entitled, indignant, demanding" is fine as a *style*): 23 of 23
+  right first or second take; designed voices vary more.
+
 **Money and limits** (⬜ Google's price page, 10 Dec)
 - 3.8 Flash: about **$0.0135 a minute** of audio until 31 Dec 2026, **double from 1 Jan 2027** ($9 → $18 per million
   output tokens; audio is 25 tokens a second). Flash-Lite about two-thirds of that. Batch/Flex half price.
