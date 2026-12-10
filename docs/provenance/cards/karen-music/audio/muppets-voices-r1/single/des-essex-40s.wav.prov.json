@@ -1,0 +1,21 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-music/audio/muppets-voices-r1/single/des-essex-40s.wav",
+ "made": "2026-12-10T09:50:46+00:00",
+ "by": "claude",
+ "kind": "voice",
+ "engine": "gemini-tts",
+ "tool": "scripts/aistudio-tts.py",
+ "model": "gemini-3.8-flash-tts",
+ "prompt": "It was stupid AI that took my job. Now I'm going to have to speak to the muppets at the job centre.",
+ "inputs": {
+  "profile": "",
+  "profile_file": null
+ },
+ "settings": {
+  "voice": "voice_vj4qdn4nhulz",
+  "style": "bitter, sarcastic, fed up",
+  "channels": 2,
+  "wrapper": "none (plain) + speech_metadata.style"
+ }
+}

@@ -1,6 +1,6 @@
 ---
 title: Google AI Studio — the voice toolkit
-engine: gemini-3.1-flash-tts-preview
+engine: gemini-3.8-flash-tts (3.1 preview still runs older locked voices)
 built: 2026-09-04
 status: 🟢 licence cleared 2026-09-08 — free tier, commercial use, £0, and no training on UK prompts. Strong free engine; the camping narrator went to Hume Octave 2026-09-04, but a second Camping candidate ("Bob", Algenib) was built here 2026-09-08 and is unjudged
 ---
@@ -23,6 +23,63 @@ status: 🟢 licence cleared 2026-09-08 — free tier, commercial use, £0, and 
 > register and Voice Direction they landed on are *that* narrator's, kept here as worked examples.
 > What generalises is the engine behaviour under them (`voice_name` owns timbre, ask for an accent
 > the vendor advertises, name the place never the phonemes, all four fields vote, chunk and check).
+
+## 🆕 THE ENGINE TODAY (2026-12-10) — read this first
+
+**Kai, 2026-12-10: Gemini is BadCode's voice tool** ("this is absolutely what we should use"). NarrationBox was looked at the
+same day and dropped; Genny (LOVO), which made the Karen track's 2025 samples, is shut down. Voice is a core part of the
+production stack, so this section is kept current. ✅ = run on our key; ⬜ = read in Google's docs only.
+
+**Models**
+- ✅ `gemini-3.8-flash-tts` (the main one) and `gemini-3.8-flash-lite-tts` (cheaper), released 23 Sept 2026. Both returned
+  audio on our paid key (`GEMINI_API_KEY`, the webkit-servers project). The 3.1 and 2.5 models are still listed as previews.
+- 🔴 `scripts/aistudio-tts.py` still **defaults to 3.1**: pass `--model gemini-3.8-flash-tts`. The default stays until the
+  stories whose voices were locked on 3.1 (Karen's narrator `Algenib`) are checked on 3.8.
+
+**Three ways to pick a voice**
+1. ✅ **The library: 879 ready-made voices** in `GET /v1beta/voices?page_size=1000` on our key (Google's blog says
+   "2,000+"; why we see fewer is unknown). Each has an id (`en-gb-podcaster-1`), accent, gender, pitch, a persona
+   ("Customer Support Agent", "Storyteller & Narrator"), a context, and a one-line description with an age
+   ("31-year-old Radio Host from Winchester"). English coverage on 10 Dec: en-US 137, en-IN 120, en-GB 117, en-CA 80,
+   en-IE 80, en-AU 44, en-NZ 27. UK accents: Winchester 49, Glasgow 16, Newcastle 16, Manchester 16, Bristol 14,
+   Liverpool 6, Dublin 80. US: East Coast 31, Northwest 27, Inland Southern 23, Gulf Coast 16, West Coast 17, Midwest 12.
+   No London, Essex, Birmingham, Yorkshire or Welsh voice in the library: design those.
+   A library id goes straight into `--voice` (`--voice en-gb-podcaster-1`), checked.
+2. ✅ **Designed voices:** one or two sentences of permanent traits (age, gender, timbre, a named town, baseline mood) →
+   a saved `voice_…` id, kept a year, 200 per project. `scripts/aistudio-voice-design.py` (en-GB, 3.8). The same
+   list call returns our own designed voices (121 on 10 Dec), so `display_name` carries a story prefix.
+   About 25-40 s per design; run them in the background.
+3. ⬜ **Replicated (cloned) voices:** 10-30 s of clean speech **plus a consent recording of the same person** reading
+   Google's statement ("I am the owner of this voice and I consent…"). Synthetic or watermarked audio is refused.
+   So we can clone Kai, Jack or Tom (with their consent recording), never a voice from another AI service. Google's
+   docs say the UK is available on the API; Google's blog says voice replication in AI Studio is not available in the UK.
+   Untried.
+   ⬜ **Remixing** (change a voice with an instruction, `base_voice`) is in the docs; the blog says "coming soon".
+
+**Directing a line**
+- ✅ `--style "bitter, sarcastic, fed up"` (turn-level `speech_metadata.style`): a few words of mood, never age, accent
+  or identity (those belong to the voice).
+- ⬜ Inline sounds in angle brackets: `<laugh>`, `<sigh>`, `<breath>`, `<short pause>`, `<long pause>` and about 40
+  more. `|oh really?|` inside a turn is a backchannel. Two speakers per request with prebuilt voices; designed
+  voices need one request per turn.
+- ✅ **Words drift.** Over 28 voices of one 21-word line, 16 first takes changed a word: "going to" → "gonna"
+  (fine), a swallowed opening ("It was" heard as "He was" / "There was"), "Now" → "and", once "I don't want to".
+  Transcribe every take; re-render a wrong one up to three times and keep the best (retakes fixed 7 of the 16; the other 9 kept a swallowed
+  opening or a single slip, shown with a warning).
+
+**Money and limits** (⬜ Google's price page, 10 Dec)
+- 3.8 Flash: about **$0.0135 a minute** of audio until 31 Dec 2026, **double from 1 Jan 2027** ($9 → $18 per million
+  output tokens; audio is 25 tokens a second). Flash-Lite about two-thirds of that. Batch/Flex half price.
+- Up to 8,192 input tokens and about 11 minutes of audio per request. Every take carries a SynthID watermark.
+
+**Multi-voice lines (the Karen muppets round, 10 Dec)** — ✅ checked by ear with the listen tool
+- **Works:** a two-hander (one person a sentence, 9/10) and lead-and-crowd (one voice, the crowd fading in at 40% under
+  the punchline, 8.5-9/10). A relay (a person per phrase) works once each piece is loudness-matched (8/10).
+- **Doesn't:** many TTS voices saying the line in unison phase and smear, even staggered 0.1-0.6 s (6 voices 4/10,
+  10 voices 6/10). A real crowd needs real timing differences, not offsets.
+- 🔴 faster-whisper reads a raw numpy array as **16 kHz**. Pass 24 kHz audio and every word time is 1.5x late (the
+  relay's first pass cut words in half). Resample to 16 kHz, or pass the file path.
+- The builder: `docs/stories/karen/songs/muppets-voices-r1/build-stacks.py`.
 
 ## 🔑 THE HEADLINE (2026-09-04) — it is the first engine that does not sound like AI
 

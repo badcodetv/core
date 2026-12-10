@@ -59,8 +59,9 @@ Status: LOCKED. Karen's imagery is Jack's, made by hand in Flow; generate only w
 - **The Karen track's spoken samples (2025):** the lines in the Ableton set `Karen_Will_Lead_The_Revolution` ("muppets at the job
   centre", "spiced latte", "Waitrose voucher" and others, made 11 to 15 July 2025) were made on **Genny, by LOVO (lovo.ai)**:
   the set points at `voices/karen/genny/`, and Kai had a paid LOVO account from June 2025. Which Genny voice is not recorded.
-  **Genny is shut down** (Kai, 2026-12-10), so the voice can't be remade there; NarrationBox is the candidate replacement
-  ([docs/rules/voices.md](../../rules/voices.md), "NarrationBox").
+  **Genny is shut down** (Kai, 2026-12-10), so the voice can't be remade there. Its replacement is Gemini 3.8: the line on 28 voices and 6 multi-voice mixes is
+  round `songs/muppets-voices-r1/` (picks page https://claude.ai/artifact/SgN2F89ruhKwo2ovUWJeVM, 2026-12-10; Claude's picks:
+  lead-and-crowd for several voices, the designed Essex man `muppets-estuary-20s` for one). Not picked by Kai yet.
 - **Score:** EMPTY — six cues in [narration/score.md](./narration/score.md); stem-split an accepted song take first.
 - **Coup cue (story film): LOCKED** (Kai, 2026-11-26: "this boom bap definitely. That's a really good feel. I love it"): Suno take https://suno.com/song/d4dcb039-3068-4909-a975-818f10b6d2d5 (the `dark-boom-bap` prompt, round `songs/coup-cue-r1/`, v6, weirdness 30, style 75). Recorded to `_outside/Karen/coup-cue-r1/`; plays from the top as the studio screen flashes on, beat drops on Sean's line, out on Times Square.
 

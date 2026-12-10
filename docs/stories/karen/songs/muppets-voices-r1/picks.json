@@ -1,0 +1,275 @@
+{
+ "title": "Muppets at the job centre: voices",
+ "eyebrow": "Karen track · voice round 1 · Gemini 3.8",
+ "heading": "Who says the muppets line?",
+ "intro": "The 2025 sample was made on Genny (LOVO), now shut down. Here is the same line on Google's Gemini 3.8 voices: 6 versions with several people, 10 voices designed from a description, and 18 from Google's library. Every take was transcribed and re-rendered up to three times to get the words right; scores are an AI listener's, a guide only. ★ is my pick: pick your own on any row and leave a note.",
+ "sections": [
+  {
+   "h": "The original",
+   "lede": "The Genny take from the Ableton set, for comparison.",
+   "groups": [
+    {
+     "slot": "original",
+     "title": "Genny, July 2025",
+     "line": "London/Estuary man, late 20s, bitter",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "genny",
+       "src": "a/original.mp3",
+       "label": "the original"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Several voices",
+   "lede": "Built from the best single takes below.",
+   "groups": [
+    {
+     "slot": "stack",
+     "title": "Pick a multi-voice version",
+     "line": "Best first, by the listener's score",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "lead-and-crowd",
+       "src": "a/stack-lead-and-crowd.mp3",
+       "label": "★ my pick · One Essex man, a crowd joins on \"the muppets at the job centre\" · 8.5/10",
+       "warn": ""
+      },
+      {
+       "id": "two-hander",
+       "src": "a/stack-two-hander.mp3",
+       "label": "A Barnsley man, then an Essex woman answers · 9/10",
+       "warn": ""
+      },
+      {
+       "id": "relay",
+       "src": "a/stack-relay.mp3",
+       "label": "A different person each phrase, all together at the end · 8/10",
+       "warn": "a small level jump at the first hand-off"
+      },
+      {
+       "id": "vox-pop",
+       "src": "a/stack-vox-pop.mp3",
+       "label": "Five people one after another, like a news vox pop · 7/10 (checked in pass 1)",
+       "warn": ""
+      },
+      {
+       "id": "crowd-10",
+       "src": "a/stack-crowd-10.mp3",
+       "label": "Ten people at once, one lead on top · 6/10",
+       "warn": "some phasing behind the lead"
+      },
+      {
+       "id": "crowd-6",
+       "src": "a/stack-crowd-6.mp3",
+       "label": "Six people at once · 4/10",
+       "warn": "phasing smears the middle words"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "One voice",
+   "lede": "Style on every take: \"bitter, sarcastic, fed up\".",
+   "groups": [
+    {
+     "slot": "designed",
+     "title": "Designed voices",
+     "line": "Made from a one-sentence description",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "des-estuary-20s",
+       "src": "a/des-estuary-20s.mp3",
+       "label": "★ my pick · Essex man, late 20s · 9/10",
+       "warn": "heard as: \"That stupid AI…\""
+      },
+      {
+       "id": "des-southlondon-30s",
+       "src": "a/des-southlondon-30s.mp3",
+       "label": "south London man, 30s · 8/10",
+       "warn": ""
+      },
+      {
+       "id": "des-brummie-50s",
+       "src": "a/des-brummie-50s.mp3",
+       "label": "Brummie man, 50s · 8/10",
+       "warn": "heard as: … speak to the moppets at the job centre."
+      },
+      {
+       "id": "des-barnsley-60s",
+       "src": "a/des-barnsley-60s.mp3",
+       "label": "Barnsley man, 60s · 8/10",
+       "warn": ""
+      },
+      {
+       "id": "des-homecounties-40s",
+       "src": "a/des-homecounties-40s.mp3",
+       "label": "Home Counties man, 40s · 5/10",
+       "warn": "listener: over-acted or robotic"
+      },
+      {
+       "id": "des-essex-40s",
+       "src": "a/des-essex-40s.mp3",
+       "label": "Essex woman, 40s · 7/10",
+       "warn": ""
+      },
+      {
+       "id": "des-scouse-20s",
+       "src": "a/des-scouse-20s.mp3",
+       "label": "Scouse woman, 20s · 5/10",
+       "warn": "listener: over-acted or robotic"
+      },
+      {
+       "id": "des-valleys-50s",
+       "src": "a/des-valleys-50s.mp3",
+       "label": "Welsh valleys woman, 50s · 6/10",
+       "warn": ""
+      },
+      {
+       "id": "des-belfast-30s",
+       "src": "a/des-belfast-30s.mp3",
+       "label": "Belfast woman, 30s · 6/10",
+       "warn": ""
+      },
+      {
+       "id": "des-statenisland-50s",
+       "src": "a/des-statenisland-50s.mp3",
+       "label": "Staten Island (New York) woman, 50s · 3/10",
+       "warn": "listener: over-acted or robotic"
+      }
+     ]
+    },
+    {
+     "slot": "library-men",
+     "title": "Google library: men",
+     "line": "Ready-made voices",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "lib-en-gb-podcaster-1",
+       "src": "a/lib-en-gb-podcaster-1.mp3",
+       "label": "Winchester male, 31 (en-gb-podcaster-1) · 9/10",
+       "warn": "heard as: …o speak to the muppet at the job center."
+      },
+      {
+       "id": "lib-en-gb-tutor-8",
+       "src": "a/lib-en-gb-tutor-8.mp3",
+       "label": "Winchester male, 49 (en-gb-tutor-8) · 8/10",
+       "warn": "heard as: \"He was stupid AI…\""
+      },
+      {
+       "id": "lib-en-gb-concierge-3",
+       "src": "a/lib-en-gb-concierge-3.mp3",
+       "label": "Manchester male, 38 (en-gb-concierge-3) · 8/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-gb-csagent-11",
+       "src": "a/lib-en-gb-csagent-11.mp3",
+       "label": "Liverpool male, 36 (en-gb-csagent-11) · 7/10",
+       "warn": "heard as: \"Stupid AI…\""
+      },
+      {
+       "id": "lib-en-gb-tutor-2",
+       "src": "a/lib-en-gb-tutor-2.mp3",
+       "label": "Newcastle male, 42 (en-gb-tutor-2) · 8/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-gb-podcaster-5",
+       "src": "a/lib-en-gb-podcaster-5.mp3",
+       "label": "Glasgow male, 41 (en-gb-podcaster-5) · 7/10",
+       "warn": "heard as: \"There was stupid AI…\""
+      },
+      {
+       "id": "lib-en-gb-advisor-10",
+       "src": "a/lib-en-gb-advisor-10.mp3",
+       "label": "Bristol male, 30 (en-gb-advisor-10) · 7/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-ie-csagent-8",
+       "src": "a/lib-en-ie-csagent-8.mp3",
+       "label": "Dublin male, 28 (en-ie-csagent-8) · 7/10",
+       "warn": "heard as: \"Stupid AI…\""
+      },
+      {
+       "id": "lib-en-us-elio",
+       "src": "a/lib-en-us-elio.mp3",
+       "label": "East Coast male, 45 (en-us-elio) · 7/10",
+       "warn": ""
+      }
+     ]
+    },
+    {
+     "slot": "library-women",
+     "title": "Google library: women",
+     "line": "Ready-made voices",
+     "kind": "audio",
+     "opts": [
+      {
+       "id": "lib-en-gb-concierge-2",
+       "src": "a/lib-en-gb-concierge-2.mp3",
+       "label": "Winchester female, 31 (en-gb-concierge-2) · 7/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-gb-assistant-3",
+       "src": "a/lib-en-gb-assistant-3.mp3",
+       "label": "Manchester female, 45 (en-gb-assistant-3) · 9/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-gb-assistant-7",
+       "src": "a/lib-en-gb-assistant-7.mp3",
+       "label": "Liverpool female, 47 (en-gb-assistant-7) · 9/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-gb-advisor-12",
+       "src": "a/lib-en-gb-advisor-12.mp3",
+       "label": "Newcastle female, 43 (en-gb-advisor-12) · 6/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-gb-advisor-11",
+       "src": "a/lib-en-gb-advisor-11.mp3",
+       "label": "Glasgow female, 44 (en-gb-advisor-11) · 7/10",
+       "warn": "heard as: \"There was stupid AI…\""
+      },
+      {
+       "id": "lib-en-gb-concierge-11",
+       "src": "a/lib-en-gb-concierge-11.mp3",
+       "label": "Bristol female, 36 (en-gb-concierge-11) · 8/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-ie-advisor-5",
+       "src": "a/lib-en-ie-advisor-5.mp3",
+       "label": "Dublin female, 30 (en-ie-advisor-5) · 9/10",
+       "warn": "heard as: \"I was stupid AI…\""
+      },
+      {
+       "id": "lib-en-us-advisor-3",
+       "src": "a/lib-en-us-advisor-3.mp3",
+       "label": "East Coast female, 60 (en-us-advisor-3) · 8/10",
+       "warn": ""
+      },
+      {
+       "id": "lib-en-us-concierge-8",
+       "src": "a/lib-en-us-concierge-8.mp3",
+       "label": "Inland Southern female, 44 (en-us-concierge-8) · 8/10",
+       "warn": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

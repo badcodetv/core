@@ -19,6 +19,17 @@ faster-whisper 1.2.1's file decode (`metadata_errors`); pinned 2026-11-20.
 
 **How to apply:** when a voice needs re-recording (a retake, a faster read to fit a lip-sync, a new casting round), just render it. Never offer "wait for tomorrow" or ration takes for quota. A real 429 is the only evidence of a limit; check the key before believing any doc that says otherwise. The voice-casting skill was corrected the same day. Related: `narration-whole-blocks-never-trim-in-premiere`, `dubbed-talking-clips-recipe`.
 
+## Gemini is the voice tool; NarrationBox dropped, Genny (LOVO) gone (Kai, 2026-12-10)
+
+- **Gemini 3.8 voices are what we use** (Kai: "this is absolutely what we should use"). What the engine does today, and what
+  was learned making the Karen muppets round: [`docs/ai-studio/README.md`](../ai-studio/README.md), "THE ENGINE TODAY".
+  Pass `--model gemini-3.8-flash-tts`; pick from the 879-voice library or design a voice; transcribe every take.
+- **NarrationBox: looked at and dropped** the same day ("I think Gemini is going to do a better job"). If it ever comes
+  back: no public API (enterprise only, on request); plans from $20 a month; commercial use on every plan.
+- **Genny, by LOVO (lovo.ai): shut down.** Made the Karen track's 2025 spoken samples (`docs/stories/karen/badcode.md`, Sound).
+  Its voices can't be cloned onto Gemini: replication needs the speaker's own consent recording.
+- **whisper's `av` pin slipped again** (found 2026-12-10, `av` above 16 broke decoding): `~/.venvs/whisper/bin/pip install "av<16"`.
+
 ## Placing narration on a timeline — cut one file per speaker block at word boundaries outside Premiere, place whole; never split at pauses or trim in Premiere.
 
 When putting narration on a Premiere timeline, cut **one WAV per script block** (a speaker's whole

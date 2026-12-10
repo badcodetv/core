@@ -1,0 +1,17 @@
+{
+ "schema": "badcode.prov/1",
+ "file": "/mnt/d/badcode-videos/karen-music/audio/muppets-voices-r1/stack/lead-and-crowd.wav",
+ "made": "2026-12-10T10:05:39+00:00",
+ "by": "claude",
+ "kind": "cut",
+ "engine": "ffmpeg",
+ "tool": "docs/stories/karen/songs/muppets-voices-r1/build-stacks.py",
+ "why": "multi-voice version of the muppets line (Kai 2026-12-10: 'possibly multiple voices would work better')",
+ "inputs": {
+  "takes": "/mnt/d/badcode-videos/karen-music/audio/muppets-voices-r1/stack/stacks.json",
+  "singles": "/mnt/d/badcode-videos/karen-music/audio/muppets-voices-r1/qa.json"
+ },
+ "settings": {
+  "stack": "lead-and-crowd"
+ }
+}

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "en-gb-podcaster-1",
+  "accent": "Winchester English",
+  "gender": "male",
+  "age": 31,
+  "desc": "31-year-old Radio Host from Winchester. Speaks with a Winchester English accent. Voice is intimate talkshow."
+ },
+ {
+  "id": "en-gb-concierge-2",
+  "accent": "Winchester English",
+  "gender": "female",
+  "age": 31,
+  "desc": "31-year-old Executive Assistant from Winchester. Speaks with a Winchester English accent. Tone is objective, direct, and helpful"
+ },
+ {
+  "id": "en-gb-tutor-8",
+  "accent": "Winchester English",
+  "gender": "male",
+  "age": 49,
+  "desc": "49-year-old Librarian from Winchester. Speaks with a Winchester English accent. Voice is relaxed."
+ },
+ {
+  "id": "en-gb-concierge-3",
+  "accent": "Manchester English",
+  "gender": "male",
+  "age": 38,
+  "desc": "38-year-old Executive Assistant from Manchester. Speaks with a Manchester English accent. Currently on npr. Voice is warm and engaging."
+ },
+ {
+  "id": "en-gb-assistant-3",
+  "accent": "Manchester English",
+  "gender": "female",
+  "age": 45,
+  "desc": "45-year-old Aunt/Uncle from Manchester. Speaks with a Manchester English accent. Voice is comforting someone who is stressed."
+ },
+ {
+  "id": "en-gb-csagent-11",
+  "accent": "Liverpool English",
+  "gender": "male",
+  "age": 36,
+  "desc": "36-year-old Customer Service Agent from Liverpool. Speaks with a Liverpool English accent. Voice is comforting someone who is stressed."
+ },
+ {
+  "id": "en-gb-assistant-7",
+  "accent": "Liverpool English",
+  "gender": "female",
+  "age": 47,
+  "desc": "47-year-old Parent from Liverpool. Speaks with a Liverpool English accent. Voice is laid-back, encouraging, and chill."
+ },
+ {
+  "id": "en-gb-tutor-2",
+  "accent": "Newcastle English",
+  "gender": "male",
+  "age": 42,
+  "desc": "42-year-old Fitness Trainer from Newcastle. Speaks with a Newcastle English accent. Tone is peer-to-peer and curious"
+ },
+ {
+  "id": "en-gb-advisor-12",
+  "accent": "Newcastle English",
+  "gender": "female",
+  "age": 43,
+  "desc": "43-year-old Lawyer from Newcastle. Speaks with a Newcastle English accent. Voice is engaging and empathic."
+ },
+ {
+  "id": "en-gb-podcaster-5",
+  "accent": "Glasgow English",
+  "gender": "male",
+  "age": 41,
+  "desc": "41-year-old Radio Host from Glasgow. Speaks with a Glasgow English accent. Tone is objective, direct, and helpful"
+ },
+ {
+  "id": "en-gb-advisor-11",
+  "accent": "Glasgow English",
+  "gender": "female",
+  "age": 44,
+  "desc": "44-year-old Lawyer from Glasgow. Speaks with a Glasgow English accent. Currently on npr. Sounds confident and clear."
+ },
+ {
+  "id": "en-gb-advisor-10",
+  "accent": "Bristol English",
+  "gender": "male",
+  "age": 30,
+  "desc": "30-year-old Lawyer from Bristol. Speaks with a Bristol English accent. Tone is conversational, slightly dry humor, and warm"
+ },
+ {
+  "id": "en-gb-concierge-11",
+  "accent": "Bristol English",
+  "gender": "female",
+  "age": 36,
+  "desc": "36-year-old Executive Assistant from Bristol. Speaks with a Bristol English accent. Currently at an appointment. Tone is professional yet approachable."
+ },
+ {
+  "id": "en-ie-csagent-8",
+  "accent": "Dublin English",
+  "gender": "male",
+  "age": 28,
+  "desc": "28-year-old Sales Associate from Dublin. Speaks with a Dublin English accent. Currently sitting next to you on the bus. Tone is professional yet approachable."
+ },
+ {
+  "id": "en-ie-advisor-5",
+  "accent": "Dublin English",
+  "gender": "female",
+  "age": 30,
+  "desc": "30-year-old Doctor from Dublin. Speaks with a Dublin English accent. Currently brainstorming in a meeting. Voice is warm and engaging."
+ },
+ {
+  "id": "en-us-elio",
+  "accent": "East Coast",
+  "gender": "male",
+  "age": 45,
+  "desc": "45-year-old Lawyer from the East Coast. Speaks with an East Coast accent. Voice is comforting someone who is stressed."
+ },
+ {
+  "id": "en-us-advisor-3",
+  "accent": "East Coast",
+  "gender": "female",
+  "age": 60,
+  "desc": "60-year-old Financial Advisor from the East Coast. Speaks with an East Coast accent. Voice is engaging and empathic."
+ },
+ {
+  "id": "en-us-concierge-8",
+  "accent": "Inland Southern",
+  "gender": "female",
+  "age": 44,
+  "desc": "44-year-old Tour Guide from the Inland South. Speaks with an Inland Southern accent. Currently sitting on couch. Sounds confident and clear."
+ }
+]

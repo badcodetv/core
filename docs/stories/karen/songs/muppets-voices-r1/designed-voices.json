@@ -1,0 +1,52 @@
+{
+ "estuary-20s": {
+  "id": "voice_mkqrzq5gq7sg",
+  "role": "",
+  "desc": "A man in his late twenties from Romford in Essex with a thin, slightly raspy Estuary accent and dropped t's, dry and bitter, talking like he's had a rubbish week."
+ },
+ "southlondon-30s": {
+  "id": "voice_v28b9bvtrs71",
+  "role": "",
+  "desc": "A man in his mid-thirties from Peckham in south London with a relaxed multicultural London accent and a mid-low voice, sardonic and unimpressed."
+ },
+ "brummie-50s": {
+  "id": "voice_308n5s9ftucj",
+  "role": "",
+  "desc": "A heavy-set man in his fifties from Birmingham with a broad Brummie accent and a gravelly, weary voice that grumbles rather than shouts."
+ },
+ "barnsley-60s": {
+  "id": "voice_8k2ysnn3n7nq",
+  "role": "",
+  "desc": "A retired factory worker in his sixties from Barnsley in South Yorkshire with flat vowels and a gruff, blunt voice, unimpressed by everything."
+ },
+ "homecounties-40s": {
+  "id": "voice_amdj6rxlkrrv",
+  "role": "",
+  "desc": "A man in his forties with a clipped Home Counties private-school accent, newly out of a City job, indignant and put-upon."
+ },
+ "essex-40s": {
+  "id": "voice_vj4qdn4nhulz",
+  "role": "",
+  "desc": "A woman in her forties from Basildon in Essex with a strong Estuary accent and a slightly nasal voice, sharp, sarcastic and fed up."
+ },
+ "scouse-20s": {
+  "id": "voice_uax4jvaz0gmd",
+  "role": "",
+  "desc": "A woman in her mid-twenties from Liverpool with a broad Scouse accent, quick and lively, exasperated rather than sad."
+ },
+ "valleys-50s": {
+  "id": "voice_bj8i1l0qhwsx",
+  "role": "",
+  "desc": "A woman in her fifties from the Rhondda valley in South Wales with a sing-song Welsh accent and a warm voice gone sour with irritation."
+ },
+ "belfast-30s": {
+  "id": "voice_n8luzkmbuafc",
+  "role": "",
+  "desc": "A woman in her thirties from Belfast with a strong Northern Irish accent, fast, blunt and dry."
+ },
+ "statenisland-50s": {
+  "id": "voice_0vs19pf5blzh",
+  "role": "",
+  "desc": "A woman in her fifties from Staten Island, New York, with a strong New York accent and a raspy smoker's voice, entitled and complaining."
+ }
+}
