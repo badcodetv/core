@@ -3,6 +3,13 @@
 Every ruling and every weekly review, newest first. One entry per event, a few lines each.
 Format: `## YYYY-MM-DD — what` then who said what, in their words where possible.
 
+## 2026-12-10 — Kai: Bob is shut down; keep the notes
+
+Kai: "I've shut down Bob for BadCode … Let's not completely delete it. It might be the case we add it later,
+but at the minute it [is] shut down." Marketing runs on Claude Code and git only. The Bob plans (moving the chief
+of staff into a Bob worker, the parked shared session memory) stay written down, marked shut down, for if
+it comes back.
+
 ## 2026-11-12 — Kai: YouTube first; one release tool later
 
 Kai: "let's stick to YouTube for the moment … once we come to it, we will build a release tool that will

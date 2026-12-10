@@ -68,6 +68,9 @@ staff's own prompt is the [`chief-of-staff` skill](../../../.claude/skills/chief
 
 ## How it moves to Agent Bob later
 
+> **⏹ Bob is shut down for BadCode (Kai, 2026-12-10).** Nothing below is live or planned. It is kept,
+> not deleted, in case Bob comes back; until then the chief of staff runs in Claude Code only.
+
 Every piece above is a plain file, so the same pieces become a Bob project without rewriting:
 
 | Here (Claude Code) | In Bob |
